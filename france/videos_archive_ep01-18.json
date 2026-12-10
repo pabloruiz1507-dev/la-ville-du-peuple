@@ -1,0 +1,391 @@
+[
+{
+"n": 1,
+"t": "2026-11-15 16:54",
+"media": "18134275492744428",
+"lien": "https://www.instagram.com/reel/DfxJgEyBjMx/",
+"type": "lancement"
+},
+{
+"n": 2,
+"t": "2026-11-15 19:16",
+"media": "18171427294464011",
+"lien": "https://www.instagram.com/reel/DfxZ2c6NiWq/",
+"type": "regle_abonnes_v2"
+},
+{
+"n": 3,
+"t": "2026-11-16 12:16",
+"media": "18499881517104975",
+"lien": "https://www.instagram.com/reel/DfzOgd4BkYv/",
+"type": "jour3"
+},
+{
+"n": 4,
+"t": "2026-11-16 20:58",
+"media": "18103285742409746",
+"lien": "https://www.instagram.com/reel/Df0JPPdB46J/",
+"type": "jour4",
+"defi": {
+"top_comment_bonus": 5,
+"likes_objectif": 250
+},
+"defi_resultat": {
+"top": "Poitiers (rgrm.86, 15 likes) +5",
+"likes": 79,
+"objectif_250": "raté"
+}
+},
+{
+"n": 5,
+"t": "2026-11-17 13:05",
+"media": "18134748541815011",
+"lien": "https://www.instagram.com/reel/Df13Xr4NcJi/",
+"type": "jour5",
+"defi": {
+"top_comment_bonus": 5,
+"likes_objectif": 150,
+"recompense": "+10 maisons pour la 2e ville"
+},
+"defi_resultat": {
+"top": "Poitiers (krb_86laz, 9 likes) +5",
+"likes": 26,
+"objectif_150": "raté"
+}
+},
+{
+"n": 6,
+"t": "2026-11-17 18:45",
+"media": "17968750971198920",
+"lien": "https://www.instagram.com/reel/Df2eQGYB_fY/",
+"type": "jour6",
+"defi": {
+"region_plus_forte_progression": 20,
+"regions_avant": {
+"Normandie": 19,
+"Occitanie": 61,
+"Auvergne-Rhône-Alpes": 98,
+"Île-de-France": 29,
+"Nouvelle-Aquitaine": 139,
+"Grand Est": 99,
+"Hauts-de-France": 28,
+"Bretagne": 32,
+"Provence-Alpes-Côte d'Azur": 16,
+"Bourgogne-Franche-Comté": 28,
+"Pays de la Loire": 24,
+"Centre-Val de Loire": 16,
+"Corse": 3
+}
+},
+"chateau": "Saint-Bonnet-le-Château",
+"defi_resultat": {
+"egalite": "Nouvelle-Aquitaine, Grand Est, Auvergne-Rhône-Alpes à +3",
+"departage": "likes des commentaires",
+"gagnant": "Nouvelle-Aquitaine +20 maisons -> Poitiers",
+"likes": 20
+}
+},
+{
+"n": 7,
+"t": "2026-11-18 12:18",
+"media": "18080215580764444",
+"lien": "https://www.instagram.com/reel/Df4YTYKxcEw/",
+"type": "jour7",
+"defi": {
+"top_comment_bonus": 5,
+"course": "Poitiers 100 (monument) vs Nancy 50 (boulangerie)",
+"likes_objectif": 30
+},
+"defi_resultat": {
+"top": "Poitiers (_uriel.henrique_, 9 likes) +5",
+"likes": 28,
+"objectif_30": "raté (28)"
+}
+},
+{
+"n": 8,
+"t": "2026-11-18 22:45 Paris",
+"media": "18121949060285031",
+"lien": "https://www.instagram.com/reel/Df5fEJfMz95/",
+"defi": {
+"vote_ABC": {
+"A": "tempete Poitiers -10 maisons",
+"B": "Nancy +15 maisons",
+"C": "on laisse faire"
+},
+"top_comment_bonus": 5,
+"resultat": {
+"vote_ABC": {
+"A": 1,
+"B": 4,
+"C": 21
+},
+"top_comment": "@rgrm.86 C Poitiers (6 likes) -> Poitiers +5"
+}
+}
+},
+{
+"n": 9,
+"t": "2026-11-19 18:18 Paris",
+"media": "18000475520868418",
+"lien": "https://www.instagram.com/reel/Df7mSMyM9NC/",
+"defi": {
+"vote_ABC": {
+"A": "Futuroscope géant",
+"B": "tour Eiffel à Poitiers",
+"C": "statue géante du fondateur"
+},
+"objet": "monument de Poitiers à 100 maisons",
+"top_comment_bonus": 5,
+"resultat": {
+"vote_ABC": {
+"A": 5,
+"B": 0,
+"C": 0
+},
+"note": "camille.haider \"À Poitiers\" ambigu non compté",
+"top_comment": "@flvn_08 / @rgrm.86 / @raphgireme Poitiers A (7 likes, égalité) -> Poitiers +5",
+"monument": "Futuroscope géant à Poitiers"
+}
+}
+},
+{
+"n": 10,
+"t": "2026-11-20 11:17 Paris",
+"media": "17912956569563914",
+"lien": "https://www.instagram.com/reel/Df9a3IBBCUU/",
+"heberge": "branch claude/project-thread-fwhmd7 france/ep10.mp4 @072a5ad",
+"defi": {
+"vote_ABC": {
+"A": "Poitiers fonce vers le stade (250)",
+"B": "Nancy +5 maisons (= boulangerie à 50)",
+"C": "château pour Loudes (43124)"
+},
+"objet": "prochain chantier",
+"top_comment_bonus": 5,
+"resultat": {
+"vote_ABC": {
+"A": 7,
+"B": 2,
+"C": 4
+},
+"top_comment": "@flvn_08 'Poitiers A' 12 likes -> Poitiers +5",
+"gagnant": "A Poitiers fonce vers le stade",
+"compte_le": "2026-11-22"
+}
+}
+},
+{
+"n": 11,
+"t": "2026-11-22 11:17 Paris",
+"media": "18136225930706213",
+"lien": "https://www.instagram.com/reel/DgCkb5fgKBY/",
+"heberge": "branch claude/project-thread-qjd359 france/ep11.mp4 @1d018f0",
+"defi": {
+"vote_ABC": {
+"A": "Nancy +5 maisons (= boulangerie)",
+"B": "Lyon +5 maisons",
+"C": "Clermont-Ferrand +5 maisons"
+},
+"objet": "qui peut arrêter Poitiers : la ville gagnante reçoit 5 maisons",
+"top_comment_bonus": 5,
+"resultat": {
+"vote_ABC": {
+"A": 4,
+"B": 0,
+"C": 1
+},
+"top_comment": "@raphgireme 'Poitiers' 58 likes -> Poitiers +5",
+"gagnant": "A Nancy +5 maisons (boulangerie a 50)",
+"compte_le": "2026-11-23"
+}
+}
+},
+{
+"n": 12,
+"t": "2026-11-23 11:17 Paris",
+"media": "18119601665114544",
+"lien": "https://www.instagram.com/reel/DgFJQoeoFEH/",
+"heberge": "branch claude/project-thread-2zfoir france/ep12.mp4 @b41f1f9",
+"defi": {
+"vote_ABC": {
+"A": "château pour Loudes (43124)",
+"B": "Poitiers +5 vers le stade",
+"C": "tempête : Poitiers -5, Nancy +5"
+},
+"objet": "que faire face à Poitiers",
+"top_comment_bonus": 5,
+"resultat": {
+"vote_ABC": {
+"A": 1,
+"B": 12,
+"C": 4
+},
+"top_comment": "@flvn_08 'Poitiers B' 39 likes -> Poitiers +5",
+"gagnant": "B Poitiers +5 maisons vers le stade",
+"compte_le": "2026-11-24"
+}
+}
+},
+{
+"n": 13,
+"t": "2026-11-24 11:16 Paris",
+"media": "18128114914897723",
+"lien": "https://www.instagram.com/reel/DgHuCPAtaHu/",
+"heberge": "branch claude/project-thread-q6r1nv france/ep13.mp4 @63cade9",
+"defi": {
+"vote_ABC": {
+"A": "château pour Loudes (43124)",
+"B": "Poitiers +5 vers le stade",
+"C": "Châtellerault (86066) +5 maisons"
+},
+"objet": "Loudes en colère vs Poitiers",
+"top_comment_bonus": 5,
+"resultat": {
+"vote_ABC": {
+"A": 2,
+"B": 28,
+"C": 0
+},
+"top_comment": "@fluffy_huskao 'B Poitiers' 52 likes -> Poitiers +5",
+"gagnant": "B Poitiers +5 maisons vers le stade",
+"compte_le": "2026-12-04"
+}
+}
+},
+{
+"n": 14,
+"t": "2026-12-04 14:22 Paris",
+"media": "18003473508052939",
+"lien": "https://www.instagram.com/reel/DghzWS1Bn8E/",
+"heberge": "branch claude/project-thread-yyiit2 france/ep14.mp4 @4e3cfc1",
+"voix": "edge fr-CH-FabriceNeural +12%",
+"defi": {
+"vote_ABC": {
+"A": "coup d'État : Loudes (43124) +5 + château, Poitiers -5",
+"B": "Poitiers +5 vers le stade",
+"C": "Nancy (54395) +5"
+},
+"objet": "coup d'État de Loudes contre Poitiers",
+"top_comment_bonus": 5,
+"resultat": {
+"vote_ABC": {
+"A": 0,
+"B": 11,
+"C": 0
+},
+"top_comment": "@max86doreau 'Poitiers b' 8 likes -> Poitiers +5",
+"gagnant": "B Poitiers +5 maisons vers le stade",
+"compte_le": "2026-12-04 soir"
+}
+}
+},
+{
+"n": 15,
+"t": "2026-12-04 19:03 Paris",
+"media": "18135019142479173",
+"lien": "https://www.instagram.com/reel/DgiTVOvteAg/",
+"heberge": "branch claude/project-thread-tugycj france/ep15.mp4 @bb477f3",
+"voix": "edge fr-CH-FabriceNeural +12%",
+"defi": {
+"vote_ABC": {
+"A": "Poitiers (86194) +5, passe les 200",
+"B": "Clermont-Ferrand (63113) +5, dépasse Lyon",
+"C": "Nancy (54395) +5"
+},
+"objet": "Poitiers 200 / Clermont vs Lyon",
+"top_comment_bonus": 5,
+"resultat": {
+"vote_ABC": {
+"A": 6,
+"B": 0,
+"C": 0
+},
+"top_comment": "@max86doreau 'Poitiers a' 8 likes -> Poitiers +5",
+"gagnant": "A Poitiers +5, passe les 200",
+"compte_le": "2026-12-05 matin"
+}
+}
+},
+{
+"n": 16,
+"t": "2026-12-05 11:16 Paris",
+"media": "18121933504792912",
+"lien": "https://www.instagram.com/reel/DgkCqU3B1Zm/",
+"heberge": "branch claude/project-thread-f97z11 france/ep16.mp4 @82b979f",
+"voix": "edge fr-CH-FabriceNeural +12%",
+"defi": {
+"vote_ABC": {
+"A": "Loudes (43124) château + 5 maisons",
+"B": "Poitiers (86194) +5 vers le stade",
+"C": "Clermont-Ferrand (63113) +5, dépasse Lyon"
+},
+"objet": "Château de Loudes / stade Poitiers / Clermont vs Lyon",
+"top_comment_bonus": 5,
+"resultat": {
+"vote_ABC": {
+"A": 0,
+"B": 5,
+"C": 0
+},
+"top_comment": "@flvn_08 'Poitiers B' 7 likes -> Poitiers +5",
+"gagnant": "B Poitiers +5 vers le stade",
+"compte_le": "2026-12-05 soir"
+}
+}
+},
+{
+"n": 17,
+"t": "2026-12-05 19:02 Paris",
+"media": "18123442270763789",
+"lien": "https://www.instagram.com/reel/Dgk4Dijyqge/",
+"heberge": "branch claude/project-thread-xulxlr france/ep17.mp4 @76026ab",
+"voix": "edge fr-CH-FabriceNeural +12%",
+"defi": {
+"vote_ABC": {
+"A": "Loudes (43124) château + 5 maisons",
+"B": "Poitiers (86194) +5 vers le stade",
+"C": "Bordeaux (33063) +5, rivalité Nouvelle-Aquitaine"
+},
+"objet": "Coup d'État raté de Loudes / Bordeaux se réveille",
+"top_comment_bonus": 5,
+"resultat": {
+"vote_ABC": {
+"A": 0,
+"B": 5,
+"C": 0
+},
+"top_comment": "@raphgireme 'B Poitiers' 5 likes -> Poitiers +5",
+"gagnant": "B Poitiers +5 vers le stade",
+"compte_le": "2026-12-06 matin"
+}
+}
+},
+{
+"n": 18,
+"t": "2026-12-06 11:18 Paris",
+"media": "18123795850947844",
+"lien": "https://www.instagram.com/reel/DgmnvJJBbBI/",
+"heberge": "branch claude/project-thread-rduang france/ep18.mp4 @871737c",
+"voix": "edge fr-CH-FabriceNeural +12%",
+"defi": {
+"vote_ABC": {
+"A": "Poitiers (86194) +5 vers le stade",
+"B": "Loudes (43124) château + 5 maisons",
+"C": "Nancy (54395) +5"
+},
+"objet": "Loudes a truqué ? / capitale de la semaine dimanche soir",
+"top_comment_bonus": 5,
+"resultat": {
+"vote_ABC": {
+"A": 7,
+"B": 0,
+"C": 0
+},
+"top_comment": "@mathis.12_15 'À Poitiers' 17 likes -> Poitiers +5",
+"gagnant": "A Poitiers +5 vers le stade",
+"compte_le": "2026-12-06 soir"
+}
+}
+}
+]
