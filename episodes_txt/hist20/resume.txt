@@ -1,0 +1,22 @@
+Type : HISTOIRE — numéro 20 (soir du Jour 21, jeudi 10/12/2026, vidéo de 20h00). Tâche automatique de 18h23. PUBLIÉ (programmé).
+Habitants : 352 (compteur gardé ; Metricool TikTok renvoie 0). Interface : JOUR 21. Commentaires : aucun nouveau fichier → improvisation (suite du Jour 21).
+Ce qui s'est passé : 20h dépouillement. Cadenas de l'urne intact, détecteur de stylo bleu jamais sonné, mais 704 bulletins pour 352 habitants :
+la moitié au stylo bleu, tous pour MONSIEUR A. Le banquier (toujours en pyjama) crie à la triche. Sous l'urne : un trou dans le plancher =
+4e branche du tunnel (BUREAU DE VOTE) ; les bulletins bleus montaient par en dessous. Dans le trou : le talkie n°2 (un des 2 disparus).
+Voix : « Bien joué, monsieur le maire. Mais demain à midi, cette ville sera à moi. » ATCHOUM dans le talkie ET au même moment dans la salle.
+3 suspects présents : le banquier (fait semblant de lire son journal), le cordonnier (répare une chaussure pointure 46), Arsène (mouchoir rose).
+Porte fermée à clé ; lumières éteintes (CLAC) ; au retour de la lumière le talkie a disparu de la main du maire.
+Bulletins bleus annulés : le vrai résultat de l'élection = votes des commentaires du Jour 21 (A maire / B banquier / C Monsieur A), annoncé demain midi.
+Vote : qui a éternué ? A le banquier / B le cordonnier / C Arsène.
+Fils ouverts : résultat de l'élection (Jour 22) ; qui est Monsieur A / la voix du talkie ; qui a pris le talkie dans le noir (et qui a coupé la lumière) ;
+3e talkie encore manquant ; 4e tunnel sous le bureau de vote ; Alphonse en cellule ; 11 clés copiées ; anniversaire du maire (code).
+Voix : Edge fr-BE-GerardNeural +8 %, 255 mots, 106,7 s. Fin silencieuse (-91 dB).
+Vidéo : histoire20_dyn.mp4 (99,9 s) = version publiée. SHAKE="ATCHOUM" BANDEAU="Je soulève l'urne".
+Dynamiser --hook "704 BULLETINS\nPOUR 352 HABITANTS" --cta "COMMENTE A, B OU C" --cta2 "TAGUE TON ENQUETEUR" --teaser "ATTENDS LA FIN...". Images vérifiées.
+Stockage du projet plein : montage dans /tmp ; script, plan, légende, résumé (episodes_txt/hist20/) et outils/draw_hist20.py dans git.
+Décors réutilisables : outils/draw_hist20.py (fond_salle_vote, pile_bulletins, trou_plancher, mouchoir, journal, chaussure46).
+Hébergement : https://raw.githubusercontent.com/pabloruiz1507-dev/la-ville-du-peuple/723dad06f1cf4f489a75adead343ed4dd210f807/episodes/histoire20.mp4 (206 OK ; branche claude/project-thread-8gohyg)
+Publication : TikTok programmé le 10/12/2026 à 20h00 (Metricool post 462777477, uuid 108325361824710959).
+Planner : https://app.metricool.com/planner/calendar?blogId=8039635&openWithPostUuid=108325361824710959
+Instagram : à publier par l'utilisateur avec la vidéo raw ci-dessus + legende.txt.
+Suite : Jour 22 (11/12 midi) : résultat de l'élection selon les commentaires du Jour 21 + qui a éternué.
