@@ -1,0 +1,23 @@
+Type : JOUR — numéro 21 (jeudi 10/12/2026, vidéo de 12h00). Tâche automatique de 10h23. PUBLIÉ (programmé).
+Habitants : 352 (compteur gardé). Commentaires : aucun nouveau fichier → improvisation (suite Histoire 19).
+Ce qui s'est passé : accroche « Je suis enfermé dans un coffre-fort… le jour de l'élection. » Nuit dans le coffre sous la banque avec le banquier
+en pyjama (il a mangé l'unique sandwich). 7h toc toc ; 8h toc toc de l'autre côté : ARSÈNE ouvre, sac de bonbons roses, il livre ici chaque nuit,
+« cette nuit le client n'a pas ouvert » ; le client signe toujours au stylo bleu « le futur maire » (bon de livraison 300 bonbons roses).
+Retour en courant par le tunnel vers la mairie.
+Caisse 5 720 + 3 520 = 9 240 €. Construit : poignée à l'intérieur du coffre 700 €, cadenas sur l'urne 300 €, détecteur de stylo bleu à l'entrée
+du bureau de vote 900 €. RESTE 7 340 €.
+Midi, bureau de vote : panneaux maire + banquier + un 3e panneau apparu cette nuit : « MONSIEUR A », affiche VOTEZ POUR MOI avec le masque du maire
+à la place de la tête. Dans l'urne cadenassée : déjà un bulletin écrit au stylo bleu.
+Vote (= l'élection) : qui doit être maire ? A le maire / B le banquier / C Monsieur A.
+Fils ouverts : identité de Monsieur A / voix du talkie (stylo bleu, bonbons roses, « le futur maire », 2 talkies disparus, pointure 46) ;
+comment le bulletin est entré dans l'urne fermée ; résultat de l'élection (selon les commentaires) ; Alphonse en cellule ; 11 clés copiées ;
+qui connaît l'anniversaire du maire.
+Voix : Edge fr-BE-GerardNeural +8 %, 276 mots, 115,9 s. Fin silencieuse (-91 dB).
+Vidéo : jour21_dyn.mp4 (108,5 s) = version publiée. SHAKE="Toc" BANDEAU="Bon. Les comptes".
+Dynamiser --hook "QUI M'A ENFERME\nDANS LE COFFRE ?" --cta "VOTE A, B OU C" --cta2 "TAGUE TON ENQUETEUR" --teaser "ATTENDS LA FIN...". Images vérifiées.
+Stockage du projet plein : montage fait dans /tmp ; script, plan, légende, résumé et outils/draw_jour21.py sont dans git (branche ci-dessous, episodes_txt/ep21/).
+Hébergement : https://raw.githubusercontent.com/pabloruiz1507-dev/la-ville-du-peuple/ffabe51c1ca0825fbf09bac12a89a95de292f839/episodes/jour21.mp4 (200 ; branche claude/project-thread-qaiujj)
+Publication : TikTok programmé le 10/12/2026 à 12h00 (Metricool post 462107236).
+Planner : https://app.metricool.com/planner/calendar?blogId=8039635&openWithPostUuid=-7552637092946948952
+Instagram : à publier par l'utilisateur avec la vidéo raw ci-dessus + legende.txt.
+Suite : Histoire 20 ce soir (20h) : qui a glissé le bulletin bleu dans l'urne ? qui est Monsieur A ?
