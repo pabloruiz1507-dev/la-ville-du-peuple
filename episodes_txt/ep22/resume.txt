@@ -1,0 +1,20 @@
+Type : JOUR — numéro 22 (vendredi 11/12/2026, vidéo de 12h00). Tâche automatique de 10h23. PUBLIÉ (programmé).
+Habitants : 352 (compteur gardé ; Metricool TikTok renvoie 0). Commentaires : aucun nouveau fichier → improvisation.
+Ce qui s'est passé : résultat de l'élection (bulletins bleus annulés, votes des commentaires) : banquier 3 % (surtout sa maman),
+Monsieur A 4 % (stylo bleu), le MAIRE 93 % → il reste maire. Le banquier quitte enfin son pyjama, bon perdant.
+Midi, cérémonie : l'ÉCHARPE TRICOLORE du maire a disparu du bureau ; à sa place un bonbon rose + mot au stylo bleu
+« Tu as gagné l'élection. Moi, je vais gagner la mairie. Signé : A. »
+Caisse 7 340 + 3 520 = 10 860 €. Construit : bouchon en béton sur le 4e tunnel 1 500 €, lampe de secours du bureau de vote 400 €,
+SALLE DES FÊTES 2 000 €. RESTE 6 960 €.
+Ce soir fête de la victoire à la salle des fêtes ; sur la liste des invités, ajouté au stylo bleu : « Monsieur A. + 1 » (il ne vient pas seul).
+Vote : qui a volé l'écharpe ? A le banquier / B le cordonnier / C Arsène.
+Fils ouverts : qui a éternué (vote Histoire 20) ; écharpe volée ; Monsieur A + son « +1 » à la fête (Histoire 21 = la fête) ;
+talkie repris dans le noir, 3e talkie manquant ; Alphonse en cellule ; 11 clés copiées ; anniversaire du maire (code).
+Voix : Edge fr-BE-GerardNeural +8 %, 254 mots, 109,8 s. Vidéo jour22_dyn.mp4 (102,2 s) = publiée. Fin silencieuse (-84 dB).
+SHAKE="Disparue" BANDEAU="Bon. D'abord, les comptes". Dynamiser --hook "ON M'A VOLE\nMON ECHARPE !" --cta "COMMENTE A, B OU C" --cta2 "TAGUE TON ENQUETEUR".
+Stockage du projet plein : montage dans /tmp ; script/plan/légende/résumé dans git episodes_txt/ep22/, décors outils/draw_jour22.py
+(réutilisables : echarpe, bouchon_beton, lampe_secours, salle_des_fetes, guirlande, liste_invites). Dépend de draw_hist19/20, draw_jour21 (autres branches).
+Hébergement : https://raw.githubusercontent.com/pabloruiz1507-dev/la-ville-du-peuple/ccc7479a5209516c3c7e2e4fb33836ab4a9c7c3d/episodes/jour22.mp4 (206 OK ; branche claude/project-thread-0bkh1p)
+Publication : TikTok programmé le 11/12/2026 à 12h00 (Metricool post 463644667).
+Planner : https://app.metricool.com/planner/calendar?blogId=8039635&openWithPostUuid=2188377762609252453
+Instagram : à publier par l'utilisateur avec la vidéo raw ci-dessus + legende.txt.
