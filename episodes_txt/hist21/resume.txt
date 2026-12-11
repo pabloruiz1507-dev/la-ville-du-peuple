@@ -1,0 +1,19 @@
+Type : HISTOIRE — numéro 21 (soir du Jour 22, vendredi 11/12/2026, vidéo de 20h00). Tâche automatique de 18h23. PUBLIÉ (programmé).
+Habitants : 352 (compteur gardé). Interface : JOUR 22. Commentaires : aucun nouveau fichier → improvisation (suite du Jour 22).
+Ce qui s'est passé : fête de la victoire à la SALLE DES FÊTES. Banquier danse avec sa maman, Arsène distribue des bonbons roses, la police vérifie la liste.
+21h, toc toc toc : « Monsieur A. + 1 » = deux silhouettes avec MASQUES DU MAIRE. Le GRAND porte l'écharpe tricolore volée ; le PETIT flotte dans
+des chaussures pointure 46. Pendant ce temps : banquier « aux toilettes », Arsène « parti chercher des bonbons », Alphonse « en cellule… normalement ».
+Le grand prend le micro AVEC LA VOIX DU MAIRE : « Demain, je vous présente le vrai maire. » ATCHOUM sous le masque (même éternuement que le talkie).
+Le maire attrape le petit, CLAC noir, mais lampe de secours : sous le petit masque = le CORDONNIER (revenu de « vacances »), payé en bonbons roses,
+n'a jamais vu le visage de Monsieur A. Le grand s'enfuit par la porte de derrière AVEC l'écharpe ; laisse un gâteau à UNE bougie + mot au stylo bleu
+« Joyeux anniversaire, monsieur le maire. Demain, c'est ta fête… et ton dernier jour. » Demain = anniversaire du maire = code de la serrure de la mairie.
+Vote : qui est sous le masque de Monsieur A ? A le banquier / B Arsène / C Alphonse.
+Fils ouverts : identité de Monsieur A (grand, imite la voix du maire, éternue) ; écharpe toujours volée ; Jour 23 (12/12) = anniversaire du maire,
+« dernier jour » → menace sur la mairie (code = date d'anniversaire, à changer ?) ; talkie repris dans le noir + 3e talkie ; Alphonse en cellule (vraiment ?) ; 11 clés copiées.
+Voix : Edge fr-BE-GerardNeural +8 %, 263 mots, 120,1 s. Vidéo histoire21_dyn.mp4 (112,3 s) = publiée. Fin silencieuse (-91 dB).
+SHAKE="ATCHOUM" BANDEAU="Clac ! Les lumières". Dynamiser --hook "2 INVITÉS AVEC\nMA TÊTE !" --cta "COMMENTE A, B OU C" --cta2 "TAGUE TON ENQUETEUR". Images vérifiées.
+Décors : outils/draw_hist21.py (réutilisables : fond_salle_fetes, masque_sur, micro, gateau_bougie, calendrier) ; dépend de draw_hist19/20, draw_jour21/22 (copiés aussi sur cette branche).
+Hébergement : https://raw.githubusercontent.com/pabloruiz1507-dev/la-ville-du-peuple/0841c8dd98d23ea883a8f80f9d47bb775067284d/episodes/histoire21.mp4 (206 OK ; branche claude/project-thread-0psjtu)
+Publication : TikTok programmé le 11/12/2026 à 20h00 (Metricool post 464264462, uuid 535345840786194617).
+Planner : https://app.metricool.com/planner/calendar?blogId=8039635&openWithPostUuid=535345840786194617
+Instagram : à publier par l'utilisateur avec la vidéo raw ci-dessus + legende.txt.
