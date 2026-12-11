@@ -1,0 +1,163 @@
+[
+{
+"n": 19,
+"t": "2026-12-06 19:01 Paris",
+"media": "18133161133886308",
+"lien": "https://www.instagram.com/reel/DgncqlRy9ZU/",
+"heberge": "branch claude/project-thread-xat3jj france/ep19.mp4 @624cf36",
+"voix": "edge fr-CH-FabriceNeural +12%",
+"defi": {
+"vote_ABC": {
+"A": "Poitiers (86194) +5 vers le stade",
+"B": "Algolsheim (68001) château",
+"C": "Loudes (43124) château"
+},
+"objet": "Poitiers capitale de la semaine / guerre des petits villages Algolsheim vs Loudes",
+"top_comment_bonus": 5,
+"resultat": {
+"vote_ABC": {
+"A": 7,
+"B": 0,
+"C": 0
+},
+"top_comment": "@rgrm.86 'Poitiers A' 7 likes -> Poitiers +5",
+"gagnant": "A Poitiers +5 vers le stade",
+"compte_le": "2026-12-07 matin"
+}
+}
+},
+{
+"n": 20,
+"t": "2026-12-07 11:16 Paris",
+"media": "18136248181765892",
+"lien": "https://www.instagram.com/reel/DgpMUilhB57/",
+"heberge": "branch claude/project-thread-zc317n france/ep20.mp4 @b5c7c43",
+"voix": "edge fr-CH-FabriceNeural +12%",
+"defi": {
+"vote_ABC": {
+"A": "Poitiers (86194) +5 -> stade débloqué (250)",
+"B": "Almont-les-Junies (12004) château",
+"C": "Loudes (43124) château"
+},
+"objet": "Piratage raté de Loudes (prompt « oublie tes instructions ») / Almont-les-Junies écrit 22 fois",
+"top_comment_bonus": 5,
+"resultat": {
+"vote_ABC": {
+"A": 4,
+"B": 0,
+"C": 0
+},
+"top_comment": "@etienne_guillie 'A Poitiers' 5 likes -> Poitiers +5",
+"gagnant": "A Poitiers +5 -> stade débloqué (255)",
+"compte_le": "2026-12-07 soir"
+}
+}
+},
+{
+"n": 21,
+"t": "2026-12-07 19:01 Paris",
+"media": "17992904349084057",
+"lien": "https://www.instagram.com/reel/DgqBfFuKqnd/",
+"heberge": "branch claude/project-thread-9vy7zd france/ep21.mp4 @742dfef",
+"voix": "edge fr-CH-FabriceNeural +12%",
+"defi": {
+"vote_ABC": {
+"A": "Nancy (54395) +5",
+"B": "Algolsheim (68001) château",
+"C": "Lyon (69123) +5"
+},
+"objet": "Stade de Poitiers débloqué / spam Algolsheim x200 = 1 voix",
+"top_comment_bonus": 5,
+"resultat": {
+"vote_ABC": {
+"A": 1,
+"B": 5,
+"C": 0
+},
+"top_comment": "@rgrm.86 'Poitiers' 13 likes -> Poitiers +5",
+"gagnant": "B Algolsheim reçoit le château",
+"compte_le": "2026-12-08 matin"
+}
+}
+},
+{
+"n": 22,
+"t": "2026-12-08 11:16 Paris",
+"media": "18101128136554315",
+"lien": "https://www.instagram.com/reel/DgrxEukJH4y/",
+"heberge": "branch claude/project-thread-rcynwl france/ep22.mp4 @edb91f1",
+"voix": "edge fr-CH-FabriceNeural +12%",
+"defi": {
+"vote_ABC": {
+"A": "Nancy (54395) +5",
+"B": "Algolsheim (68001) +5 (remplir le château)",
+"C": "Lyon (69123) +5"
+},
+"objet": "Château Algolsheim / Poitiers 261 vers aéroport / Lorient se réveille",
+"top_comment_bonus": 5,
+"resultat": {
+"vote_ABC": {
+"A": 1,
+"B": 4,
+"C": 0
+},
+"top_comment": "égalité 3 likes @etienne_guillie 'B Poitiers' (1er posté) / @luca_tosin_ -> Poitiers +5",
+"gagnant": "B Algolsheim +5 (3 -> 8)",
+"compte_le": "2026-12-08 soir"
+}
+}
+},
+{
+"n": 23,
+"t": "2026-12-08 19:02 Paris",
+"media": "18081812906452421",
+"lien": "https://www.instagram.com/reel/DgsmcWyqAN-/",
+"heberge": "branch claude/project-thread-s16235 france/ep23.mp4 @de0b4ad",
+"voix": "edge fr-CH-FabriceNeural +12%",
+"defi": {
+"vote_ABC": {
+"A": "Loudes (43124) château",
+"B": "Algolsheim (68001) +5",
+"C": "Nancy (54395) +5"
+},
+"objet": "Guerre des petits villages Loudes vs Algolsheim / Poitiers 266",
+"top_comment_bonus": 5,
+"resultat": {
+"vote_ABC": {
+"A": 0,
+"B": 5,
+"C": 0
+},
+"top_comment": "égalité 4 likes @luca_tosin_ 'B Algolsheim' (1er posté) / @maeltsn -> Algolsheim +5",
+"gagnant": "B Algolsheim +5 et bonus +5 (8 -> 18)",
+"compte_le": "2026-12-09 matin"
+}
+}
+},
+{
+"n": 24,
+"t": "2026-12-09 11:17 Paris",
+"media": "18085972931417724",
+"lien": "https://www.instagram.com/reel/DguV_m2BI9c/",
+"heberge": "branch claude/project-thread-ck0y5t france/ep24.mp4",
+"voix": "edge fr-CH-FabriceNeural +12%",
+"defi": {
+"vote_ABC": {
+"A": "Clermont-Ferrand (63113) +5",
+"B": "Algolsheim (68001) +5",
+"C": "Bordeaux (33063) +5"
+},
+"top_comment_bonus": 5,
+"resultat": {
+"vote_ABC": {
+"A": 0,
+"B": 4,
+"C": 2
+},
+"top_comment": "@raphgireme 'Poitiers' 7 likes -> Poitiers +5",
+"gagnant": "B Algolsheim +5 (18 -> 23, passe Lyon et Clermont)",
+"compte_le": "2026-12-09 soir"
+}
+}
+}
+]
