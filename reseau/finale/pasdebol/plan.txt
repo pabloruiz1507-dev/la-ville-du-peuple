@@ -1,0 +1,16 @@
+coupe:-
+stade:wave
+tactique:-
+but1:-
+but2:-
+mitemps:-
+comm_boy:-
+but3:-
+score:-
+real:-
+recette:-
+caisse:-
+prochain:-
+vote:-
+tague:-
+stade:wave
