@@ -1,0 +1,20 @@
+Type : JOUR — numéro 23 (samedi 12/12/2026, vidéo de 12h00). Tâche automatique de 10h23. PUBLIÉ (programmé).
+Habitants : 352 (compteur gardé ; Metricool TikTok renvoie 0). Commentaires : aucun nouveau fichier → improvisation (suite de l'Histoire 21).
+Ce qui s'est passé : ANNIVERSAIRE du maire (« ton dernier jour »). Rappel : petit masque = cordonnier, le grand s'est enfui avec l'écharpe.
+Vote Histoire 21 (qui est Monsieur A) : « personne n'est d'accord » (non tranché). Code mairie = date d'anniversaire (12/12) → NOUVEAU CODE secret.
+Caisse 6 960 + 3 520 = 10 480 €. Construit : nouvelle serrure à code 300 €, DÉTECTEUR D'ÉTERNUEMENTS (« détecteur d'atchoum ») dans toute la ville 900 €,
+KARAOKÉ 2 000 € (ajouté à BATIMENTS de draw_ville.py, jour 23). RESTE 7 280 €.
+Midi : la ville chante joyeux anniversaire ; banquier « parti chercher mon cadeau », Arsène « parti chercher des bonbons », Alphonse chante faux en cellule.
+Livreur : cadeau géant, étiquette stylo bleu « De la part de A. » ; dedans l'ÉCHARPE pliée repassée + le 3e TALKIE :
+« Joyeux anniversaire. Ce soir, à minuit, je deviens toi. » Puis BIP BIP BIP : le détecteur d'atchoum sonne, lumière rouge DANS LE BUREAU DU MAIRE (vide).
+Vote : qui se cache dans mon bureau ? A le banquier / B Arsène / C Alphonse.
+Fils ouverts : qui est dans le bureau (Histoire 22 ce soir = minuit, « je deviens toi ») ; identité de Monsieur A (grand, imite la voix, éternue) ;
+nouveau code secret (qui peut le connaître ?) ; 11 clés copiées ; Alphonse en cellule.
+Voix : Edge fr-BE-GerardNeural +8 %, 277 mots, 125,1 s. Vidéo jour23_dyn.mp4 (117 s) publiée.
+SHAKE="bip bip bip" BANDEAU="Bon. Les comptes". Dynamiser --hook "MON DERNIER\nJOUR ?!" --cta "COMMENTE A, B OU C" --cta2 "TAGUE TON ENQUETEUR". Images vérifiées.
+Décors : outils/draw_jour23.py (réutilisables : detecteur_atchoum, karaoke, cadeau, note_musique, nez) ; dépend de draw_hist19/20/21, draw_jour21/22 (sur cette branche) ;
+village.jpg/mairie.jpg copiés de episodes/ep19/scenes.
+Hébergement : https://raw.githubusercontent.com/pabloruiz1507-dev/la-ville-du-peuple/a26fb0c26039caa127a58f57e67e3bcc9a9630ff/episodes/jour23.mp4 (200 OK ; branche claude/project-thread-qo2xyn)
+Publication : TikTok programmé le 12/12/2026 à 12h00 (Metricool post 465007273).
+Planner : https://app.metricool.com/planner/calendar?blogId=8039635&openWithPostUuid=1581549008413540858
+Instagram : à publier par l'utilisateur avec la vidéo raw ci-dessus + legende.txt.
