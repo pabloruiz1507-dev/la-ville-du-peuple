@@ -20,5 +20,9 @@ Construire dans /tmp (stockage du projet plein), jamais de mp3/mp4 dans /mnt/pro
 ## Voix par compte
 - Ville du Peuple : qwen + charon. France à repeupler : chatterbox + iapetus.
 - Ski et clubs de foot : qwen + refs/<compte>.wav (copie de leur ancienne voix Gemini).
-- Max : narrateur qwen-petit + charon ; personnages : qwen + refs/max_<perso>.wav si présent, sinon Edge.
+- Max : géré directement par max/outils/anim.py (moteur par défaut MOTEUR_VOIX=clone, voir anim.CLONE) :
+  narrateur qwen-petit + charon ; Max/Inès/Mamie/Momo = qwen + refs/max_max|max_ines|max_mamie|max_momo.wav
+  (8-11 s copiés de leurs anciennes voix Gemini Fenrir/Leda/Gacrux/Algenib) ; Kylian et nouveaux persos = Edge.
+  anim.py appelle /tmp/qwv/bin/python /tmp/voix_clone/clone_lignes.py (toutes les répliques en un lot, modèles chargés une fois,
+  chaque réplique relue par Whisper, cache c_*.wav/json dans max/cache_voix). Secours : MOTEUR_VOIX=edge.
 Nouvelle référence : 7-10 s de voix propre (phrases entières), texte exact dans refs/textes.json.
