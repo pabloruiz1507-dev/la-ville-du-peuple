@@ -1,0 +1,16 @@
+tacos:-
+stade:wave
+comm_oyan:-
+livreur:-
+but1:-
+but2:-
+mitemps:-
+but3:-
+chat:-
+score:-
+recette:-
+caisse:-
+prochain:-
+vote:-
+tague:-
+stade:wave
