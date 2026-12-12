@@ -1,0 +1,10 @@
+{"dom":"olympique.de.la.sieste","ext_":"as.pas.de.bol","score":[4,3],"journee":6,"buts":[{"min":5,"club":"olympique.de.la.sieste","num":7,"nom":"x_yanis.dz_x","txt":"SANS CAFÉ !"},{"min":24,"club":"as.pas.de.bol","num":20,"nom":"snow_1.o","txt":"CHAT NOIR !"},{"min":43,"club":"olympique.de.la.sieste","num":9,"nom":"ilyas.n81","txt":"ILYAS !"},{"min":47,"club":"olympique.de.la.sieste","num":7,"nom":"x_yanis.dz_x","txt":"CAFÉ !"},{"min":50,"club":"olympique.de.la.sieste","num":3,"nom":"natgito4","txt":"CAFÉ !"},{"min":73,"club":"as.pas.de.bol","num":7,"nom":"jormiche_theking","txt":"BUT !"},{"min":90,"club":"as.pas.de.bol","num":4,"nom":"lefebvre.titouan","txt":"DE LA TÊTE !"}],
+ "spectateurs":74,"mitemps":"MI-TEMPS\nILS BOIVENT 3 CAFÉS",
+ "classement":[["fc.genou.en.vrac",13,4],["as.pas.de.bol",10,4],["olympique.de.la.sieste",9,0],["real.madrimanche",3,-8]],
+ "comms":{"comm_jormiche":["jormiche_theking","VENEZ SOUTENIR","PAS DE BOL EN FINALE","MESSAGE AU REAL"]},
+ "cartes":{"arbitre":{"titre":"18 JOURS SANS MATCH ?","lignes":["L'ARBITRE DORMAIT","CHEZ LA SIESTE"],"bas":"ÉVIDEMMENT","fond":"nuit"},
+  "tactique":{"titre":"TACTIQUE A","lignes":["À FOND","ÉQUIPE TYPE"],"bas":"MAILLOTS CHAT NOIR","fond":"stade"},
+  "chat":{"titre":"4 - 1","lignes":["LE CHAT NOIR","A TRAVERSÉ","2 FOIS"],"bas":"PAS DE BOL","fond":"nuit"},
+  "caisse":{"titre":"CAISSE DU CLUB","lignes":["710 + 370","= 1080 EUROS"],"bas":"UN SPEAKER ?","fond":"violet"},
+  "vote":{"titre":"LA FINALE : ON FAIT QUOI ?","choix":["ÉQUIPE TYPE À FOND","TOUT POUR SNOW","TA PROPRE IDÉE"],"bas":"UNE LETTRE EN COMMENTAIRE"},
+  "tague":{"titre":"TAGUE UN POTE","lignes":["QUI N'A JAMAIS","DE BOL"],"bas":"EN COMMENTAIRE","fond":"stade"}}}

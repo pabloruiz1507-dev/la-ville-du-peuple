@@ -1,0 +1,12 @@
+{"dom":"olympique.de.la.sieste","ext_":"as.pas.de.bol","score":[4,3],"journee":6,"buts":[{"min":5,"club":"olympique.de.la.sieste","num":7,"nom":"x_yanis.dz_x","txt":"SANS CAFÉ !"},{"min":24,"club":"as.pas.de.bol","num":20,"nom":"snow_1.o","txt":"CHAT NOIR !"},{"min":43,"club":"olympique.de.la.sieste","num":9,"nom":"ilyas.n81","txt":"ILYAS !"},{"min":47,"club":"olympique.de.la.sieste","num":7,"nom":"x_yanis.dz_x","txt":"CAFÉ !"},{"min":50,"club":"olympique.de.la.sieste","num":3,"nom":"natgito4","txt":"CAFÉ !"},{"min":73,"club":"as.pas.de.bol","num":7,"nom":"jormiche_theking","txt":"BUT !"},{"min":90,"club":"as.pas.de.bol","num":4,"nom":"lefebvre.titouan","txt":"DE LA TÊTE !"}],
+ "spectateurs":23,"mitemps":"MI-TEMPS\n3 CAFÉS CHACUN",
+ "classement":[["fc.genou.en.vrac",13,4],["as.pas.de.bol",10,4],["olympique.de.la.sieste",9,0],["real.madrimanche",3,-8]],
+ "comms":{"comm_ilyas":["ilyas.n81","TU REPOSTE","QUANDDDDD ?","C'EST MAINTENANT"]},
+ "cartes":{"cafe":{"titre":"LE CAFÉ A MARCHÉ","lignes":["2 BUTS","EN 3 MINUTES"],"bas":"APRÈS LA MI-TEMPS","fond":"nuit"},
+  "arbitre":{"titre":"18 JOURS SANS MATCH ?","lignes":["L'ARBITRE A FAIT","LA SIESTE CHEZ NOUS"],"bas":"ON L'A RÉVEILLÉ","fond":"nuit"},
+  "tactique":{"titre":"TACTIQUE A","lignes":["ON ATTAQUE","APRÈS LE CAFÉ"],"bas":"VOTRE VOTE","fond":"stade"},
+  "quatreun":{"titre":"4 - 1 !","lignes":["47E YANIS","50E NAT"],"bas":"MERCI LE CAFÉ","fond":"violet"},
+  "fin":{"titre":"PLUS DE CAFÉ...","lignes":["73E JORMICHE","90E TITOUAN","4 - 3"],"bas":"DÉFENSE ALLONGÉE","fond":"nuit"},
+  "caisse":{"titre":"CAISSE DU CLUB","lignes":["93 + 115","= 208 EUROS"],"bas":"UNE 4E CAFETIÈRE ?","fond":"violet"},
+  "vote":{"titre":"ET MAINTENANT ?","choix":["4E CAFETIÈRE","UN REMPLAÇANT RÉVEILLÉ","TA PROPRE IDÉE"],"bas":"UNE LETTRE EN COMMENTAIRE"},
+  "tague":{"titre":"TAGUE UN POTE","lignes":["QUI MARQUE","APRÈS SON CAFÉ"],"bas":"EN COMMENTAIRE","fond":"stade"}}}
