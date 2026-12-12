@@ -1,0 +1,15 @@
+dodo:-
+stade:wave
+comm_yanis:-
+capitaine:-
+finale:-
+but1:-
+but2:-
+but3:-
+score:-
+abonnes:-
+prochain:-
+dimanche:-
+vote:-
+tague:-
+stade:wave
