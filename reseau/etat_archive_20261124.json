@@ -1,0 +1,1168 @@
+{
+ "maj": "2026-11-24 soir",
+ "ski": {
+  "handle": "votre_station",
+  "jour": 12,
+  "skieurs": 50,
+  "caisse": 1140,
+  "construit": [
+   {
+    "jour": 2,
+    "quoi": "tire-fesses maison (corde 30 € + moteur de tondeuse 10 €, 1 km/h, mamie tire quand le moteur cale)",
+    "demande_par": "cupdom._suisse"
+   },
+   {
+    "jour": 3,
+    "quoi": "tire-fesses amélioré : 5 manches à balai comme perches (20 €), moteur de mobylette (45 €, 3 km/h, escargot battu), klaxon (5 €) ; mamie a refait un tour",
+    "demande_par": "ethan.grph"
+   },
+   {
+    "jour": 4,
+    "quoi": "buvette à chocolat chaud : cabane 3 palettes + bâche (40 €), casserole géante (25 €), chocolat (80 €) ; mamie touille avec le moteur de mobylette ; tasse 2 €, gratuite à vie pour Ethan ; cadenas sur le chocolat",
+    "demande_par": "ethan.grph (giom123__ voulait un canon à neige, 4 000 € trop cher)"
+   },
+   {
+    "jour": 5,
+    "quoi": "piste de luge pour le yéti : pelle 15 €, 4 plateaux de cantine 8 €, porte de grange (luge taille yéti) 30 €, bottes de paille 40 €, panneau 7 € ; mamie 1er essai, finie dans la buvette",
+    "demande_par": "benjamin_mrll"
+   },
+   {
+    "jour": 6,
+    "quoi": "patinoire sur la mare gelée derrière le chalet (gratuit, -10 °C) : 20 vieux pneus en bordure 40 €, 10 paires de patins d'occasion 80 €, serpillière accrochée derrière mamie = surfaceuse 15 €, guirlande de Noël 12 € ; mamie 3 pirouettes puis dans les pneus",
+    "demande_par": "personne (aucun comm midi) -> choix d'Yvon"
+   },
+   {
+    "jour": 7,
+    "quoi": "toit de la buvette réparé (tôle ondulée 35 €, clouée par mamie avec sa chaussure) + canon à neige maison (souffleur de feuilles 40 € + vieux frigo 60 € + 10 sacs de glaçons 10 €) ; la neige part sur mamie -> bonhomme de neige, « encore ! »",
+    "demande_par": "personne (aucun vote construction) -> choix d'Yvon"
+   },
+   {
+    "jour": 8,
+    "quoi": "télésiège maison : 6 chaises de jardin 48 €, 200 m de câble 150 €, 3 échafaudages comme pylônes 210 €, moteur de la mobylette ; 1er essai mamie, moteur calé, suspendue à 10 m, elle tricote",
+    "demande_par": "guiral15 (2 likes)"
+   },
+   {
+    "jour": 9,
+    "quoi": "mur de neige anti-bulldozer 3 m x 50 m : 20 pelles 60 €, 100 seaux de plage (moules à briques) 100 €, arrosoir pour glacer 10 €, panneau « interdit aux bulldozers » 15 € ; neige du canon maison (gratuite) ; mamie démoule, Yvon empile ; le petit yéti en a fait un toboggan. + bulldozer n°3 repeint en DAMEUSE (peinture blanche 40 €, vote Histoire 7 A de benjamin_mrll)",
+    "demande_par": "personne (aucun vote construction) -> choix d'Yvon (A)"
+   },
+   {
+    "jour": 10,
+    "quoi": "catapulte à boules de neige : vieille balançoire 50 €, élastiques de vélo 40 €, pelle à pizza 20 € ; munitions = boules crachées par le trou de Goudron ; 1er tir de mamie retombé sur le toit de la buvette (le toit tient), « encore ! »",
+    "demande_par": "personne (aucun vote construction) -> choix d'Yvon (A)"
+   },
+   {
+    "jour": 11,
+    "quoi": "location de motoneiges : motoneige d'occasion 400 €, 2 casques 40 €, panneau 10 € ; gérant mathys_sanchez15 ; 1re cliente mamie a sauté par-dessus le mur de neige, atterrie devant la buvette, « encore ! »",
+    "demande_par": "mathys_sanchez15 (idée C, 0 like)"
+   },
+   {
+    "jour": 12,
+    "quoi": "restaurant de Mathis : vieille caravane 300 €, gaufrier 40 €, 4 tables de camping 60 €, panneau 10 € ; 1er plat gaufres au chocolat, le petit yéti en a mangé 12",
+    "demande_par": "mathis74643 (A, égalité 1-1 avec C de mathys_sanchez15)"
+   }
+  ],
+  "histoire": "Histoire 1 (14/11 soir) : à 3 h le tire-fesses démarre seul ; empreintes de yéti taille 58 (Yvon chausse du 42) ; mot sur un sapin « merci pour le tire-fesses, je reviens demain soir avec ma famille » ; voiture de M. Goudron (propriétaire qui veut un parking) garée en bas. Vote : vrai yéti / M. Goudron déguisé / quelqu'un d'autre. Suite = Histoire 2 demain soir. Commentaire top midi pour demain : ethan.grph « améliore le tire-fesses » (2 likes). | Histoire 2 (15/11 soir) : piège thermos de chocolat chaud (idée d'Ethan) vidé ; 3 h klaxon, 3 ombres (1 grande, 2 petites) sur les balais ; empreintes taille 58 + taille 12 ; fermeture éclair avec poils + porte-clés « Goudron Travaux Publics » ; fin : bruit « grrr » derrière le chalet. Vote : vrai yéti ou M. Goudron en costume. Suite = Histoire 3 demain soir. | Histoire 3 (16/11 soir) : derrière le chalet, M. Goudron coincé dans la bâche, en costume de yéti (fermeture éclair) ; démasqué (bravo benjamin_mrll, ethan.grph) ; il voulait faire fuir les skieurs pour le parking ; a bu 2 casseroles de chocolat -> puni vaisselle de la buvette. Mais à 3 h, pendant qu'il faisait la vaisselle devant Yvon, klaxon + 3 ombres (1 grande, 2 petites) sur le tire-fesses : il y a une VRAIE famille yéti (empreintes 58 et 12). Vote : A on les invite / B on les laisse tranquilles. Suite = Histoire 4 demain soir. | Histoire 4 (17/11 soir) : à 3 h la famille yéti vient à la buvette ; le petit (taille 12) avait pris l'invitation (c'était le rire) ; maman puis papa (58) ; Goudron fait tomber les tasses ; papa boit la casserole géante d'une gorgée ; le petit fait la luge sur un plateau ; papa sur la porte de grange traverse la paille et aplatit la voiture de Goudron ; cadeau : boule de neige qui ne fond jamais ; départ vers le sommet à 6 h. Cliffhanger : nouvelle empreinte TAILLE 90 devant la buvette (grand-père ?). Vote : A on l'invite aussi / B on se cache dans la buvette. Suite = Histoire 5. | Histoire 5 (18/11 soir) : à 3 h la montagne tremble ; grand yéti taille 90 plus haut que le sapin, boit la très grande tasse à la paille par la fenêtre ; met un patin sur chaque orteil (les 10 paires), la patinoire casse -> piscine ; mamie le sort avec le tire-fesses + serpillière ; il s'assoit dans la buvette, le toit part ; il sort de sa fourrure un PERMIS DE CONSTRUIRE un parking ici même signé M. Goudron, travaux lundi avec 3 bulldozers (trouvé sur un chantier Goudron T.P. en haut de la montagne). Vote : A le grand yéti garde la station la nuit / B on va voir M. Goudron avec le papier. Suite = Histoire 6. | Histoire 6 (19/11 soir) : 39 skieurs (+18 ; thibau_d2012 arrivé, guiral15 veut un télésiège -> demain). Bureau Goudron fermé ; traces de chenilles -> hangar Goudron T.P. : 3 bulldozers neufs, Goudron dort dans le 1er en costume de yéti (pyjama), carte de la station avec la buvette entourée en rouge. Mamie prend les 3 clés et les cache dans la boule de neige qui ne fond jamais. À 3 h : un bulldozer monte la piste phares allumés SANS CLÉ, au volant quelqu'un de tout petit et poilu. Vote : A le petit yéti / B un complice de Goudron / C le bulldozer roule tout seul. Suite = Histoire 7. | Histoire 7 (20/11 soir) : 48 skieurs. Vote A confirmé (benjamin_mrll) : le petit yéti (taille 12) était au volant mais ne touche pas les pédales ; papa yéti POUSSE le bulldozer et fait « vroum » avec la bouche (d'où sans clé, sans moteur) ; les phares = 2 lampes de poche tenues par thibau_d2012 (son comm : « c'est moi qui l'ai amené jusqu'ici »), il l'avait trouvé abandonné en haut de la montagne phares allumés ; descendu devant la buvette, à l'abri. Goudron n'a plus que 2 bulldozers. Cliffhanger : talkie-walkie dans la cabine, voix de Goudron « Bulldozer trois, vous me recevez ? Demain, on passe au plan B. » Vote : A on le repeint en dameuse / B on le rend à Goudron / C on le cache sous la neige. Suite = Histoire 8. | Histoire 8 (21/11 soir) : 49 skieurs (+1). Le trou derrière le mur crache des boules de neige toutes les 10 s ; piège thermos de chocolat ; un gant orange « Goudron T.P. » sort, mamie tire et sort M. Goudron (casque de mineur, petite pelle). Plan B = passer PAR-DESSOUS le mur : tunnel du bas de la piste jusqu'à la buvette. Il boit le chocolat, rigole « le tunnel, ce n'est pas pour moi » ; la neige tremble, moteur, 2 phares au fond du tunnel = les 2 derniers bulldozers arrivent par-dessous. Lundi dans 2 jours. Vote : A boucher le tunnel au canon à neige / B le remplir de chocolat chaud qui gèle / C le grand yéti s'assoit dessus. Suite = Histoire 9 (le vote construction du midi 22 reste A catapulte / B cabine en caddie / C ton idée). | Histoire 9 (22/11 soir) : 50 skieurs (+1). Vote B (cupdom._suisse) : mamie verse 10 casseroles de chocolat dans le tunnel, -10 °C, crac : bouchon gelé, les 2 bulldozers coincés dans un glaçon au chocolat ; mamie danse sur le toit de la buvette. À 3 h : slurp, le petit yéti lèche le bouchon de l'intérieur, langue collée, moitié mangée, phares qui approchent ; talkie Goudron « merci pour le chocolat, petit yéti. On arrive. » Lundi 23/11 = bulldozers. Comms midi : mathys_sanchez15 veut gérer une location de motoneiges, mathis74643 veut son restaurant (notés). Vote : A décoller la langue du petit yéti / B reverser 10 casseroles / C réveiller le grand yéti. Suite = Histoire 10. Vote construction demain midi reste A cabine en caddie / B hôtel igloo / C ton idée. | Histoire 10 (23/11 soir) : 50 skieurs. Lundi : à 20 h on creuse sous la buvette ; bulldozer 1 sort au milieu de la buvette (casserole géante sur la tête), au volant M. Goudron moustache en chocolat « on est lundi, le parking commence ! » ; mamie lui sert une tasse (poli) ; en reculant il retombe dans son trou, chenilles dans le vide. Bulldozer 2 sort derrière le mur et fonce vers la GROTTE de la famille yéti ; grand yéti dort, petit yéti mal au ventre ; mamie saute dans le n°3 (dameuse) : pas de moteur. Devant la grotte une voix : « on commence par ici ». Comms midi 23 : mathis74643 vote A restaurant, gbn.thlmn veut une piste de ski cross avec méga sauts, mathys_sanchez15 C. Vote : A on pousse la dameuse tous ensemble / B on réveille le grand yéti / C la catapulte. Suite = Histoire 11. Vote construction demain midi : A restaurant de Mathis / B hôtel igloo / C cabine en caddie (+ idée ski cross). | Histoire 11 (24/11 soir) : 50 skieurs. Traces de bottes de chantier taille 36 jusque dans la grotte ; au fond le grand yéti ronfle et GÉRARD, neveu de M. Goudron (gilet orange, tasse vide) tremble : « mon oncle m'a forcé, moi je voulais juste skier » ; mamie lui sert un chocolat, il pleure dedans. Comm mathis74643 « je peux venir skier » -> bienvenue. Dans la poche de Gérard : plan du parking, croix rouge sur la grotte + mot TRÉSOR ; « mon oncle veut ce qu'il y a sous la grotte » ; le grand yéti ouvre un œil. Vote : A Gérard moniteur de ski / B on le rend à son oncle / C on creuse pour le trésor. Suite = Histoire 12. Vote construction demain midi : A piste de ski cross / B hôtel igloo / C cabine en caddie.",
+  "publications": {
+   "2026-11-13 soir": "DfsUdOoCBoo",
+   "2026-11-14 midi": "DfuDReMk0y-",
+   "2026-11-14 soir": "DfuwXZaAqfa",
+   "2026-11-15 midi": "DfwpPq5ic_f",
+   "2026-11-15 soir": "DfxUYqPCXeH",
+   "2026-11-16 midi": "DfzND8aFZX3",
+   "2026-11-16 soir": "Df0DplyAPb9",
+   "2026-11-17 midi": "Df11B1uFQ-w",
+   "2026-11-17 soir": "Df2sjnQFBz1",
+   "2026-11-18 midi": "Df4ZyECgIGM",
+   "2026-11-18 soir": "Df5NSn1EmLu",
+   "2026-11-19 midi": "Df6-h5kjXqe",
+   "2026-11-19 soir": "Df7yEnhge_Y",
+   "2026-11-20 midi": "Df9jWPHDBIe",
+   "2026-11-20 soir": "Df-Wzi4gejs",
+   "2026-11-21 midi": "DgAIGkkjKbu",
+   "2026-11-21 soir": "DgA7m4MAdN8",
+   "2026-11-22 midi": "DgCs9KKk57J",
+   "2026-11-22 soir": "DgDgcpiFPtB",
+   "2026-11-23 midi": "DgFTI3Dgbo-",
+   "2026-11-23 soir": "DgGFNUNkVwu",
+   "2026-11-24 midi": "DgH2tv6gIIe",
+   "2026-11-24 soir": "DgIqAojgXhy"
+  },
+  "casiers": {
+   "1": "cupdom._suisse",
+   "2": "thibau_d2012"
+  },
+  "midi_15": "Teaser : le yéti devait revenir cette nuit avec sa famille -> réponse ce soir (Histoire 2). Choix du jour : piste de luge / canon à neige / chocolat chaud.",
+  "midi_16": "Teaser : 1er client de la buvette avait des poils partout ; cadenas car quelqu'un boit le chocolat la nuit ; commentaires du 15 soir accusent M. Goudron (benjamin_mrll, ethan.grph) -> réponse ce soir (Histoire 3). Choix demain : piste de luge / cabine en caddie / ta propre idée.",
+  "soir_16": "Commentaire midi 16 : benjamin_mrll « une piste de luge pour le yéti » (0 like) -> candidat pour demain midi.",
+  "midi_17": "Vote Histoire 3 = A on les invite (ethan.grph). Invitation écrite (ce soir 3 h à la buvette, chocolat offert) puis DISPARUE du sapin ; petit rire derrière les sapins -> Histoire 4 ce soir : la famille yéti vient-elle ? Choix demain : cabine en caddie / patinoire / ta propre idée.",
+  "soir_17": "Pas de commentaire nouveau sur le midi 17 (0 comm). Choix demain midi déjà annoncé : cabine en caddie / patinoire / ta propre idée.",
+  "midi_18": "Vote Histoire 4 = A on invite le grand yéti (benjamin_mrll « on l'invite comme d'hab »). Nouvelle invitation « cher grand yéti taille 90, ce soir 3 h, buvette » avec très grande tasse. 2e empreinte taille 90 au bord de la patinoire, direction buvette ; la glace a fait CRAC toute seule quand Yvon a allumé la guirlande -> Histoire 5 ce soir. Choix demain : cabine en caddie / canon à neige maison / ta propre idée.",
+  "soir_18": "Aucun commentaire sur le midi 18. Patinoire cassée + toit de la buvette arraché (à réparer ?). Choix demain midi déjà annoncé : cabine en caddie / canon à neige maison / ta propre idée.",
+  "midi_19": "21 skieurs (-1, qui est parti ?), Goudron absent à la vaisselle. Vote Histoire 5 = B (benjamin_mrll « voir Mr Goudron »). Bureau Goudron T.P. fermé, mot « parti acheter des bulldozers, signé G. » -> Yvon retourne le chercher ce soir (Histoire 6). Caisse 228+210=438 -35 -110 = 293. Choix demain : A cabine en caddie / B mur de neige anti-bulldozer / C ton idée. Bulldozers lundi 23/11.",
+  "soir_19": "Comms midi 19 : guiral15 « un télésiège » (2 likes), mathis74643 « cabine », thibau_d2012 « moi nouveau dans ta station ». Choix demain midi déjà annoncé : A cabine en caddie / B mur de neige anti-bulldozer / C ton idée (télésiège = idée C de guiral15).",
+  "midi_20": "48 skieurs (+9 depuis le soir 19). Vote Histoire 6 = A le petit yéti (benjamin_mrll). Teaser : ce matin un bulldozer garé devant la buvette, moteur chaud, petite tasse de chocolat vide sur le siège + poils -> réponse ce soir (Histoire 7). Caisse 293+480=773-408=365. Choix demain : A mur de neige anti-bulldozer / B cabine en caddie / C ton idée. Bulldozers lundi 23/11 (2 + celui devant la buvette).",
+  "soir_20": "Comm midi 20 : thibau_d2012 (1 like) proposait que c'est lui qui a amené le bulldozer -> intégré. Choix demain midi déjà annoncé : A mur de neige anti-bulldozer / B cabine en caddie / C ton idée. Bulldozer n°3 garé devant la buvette (à nous).",
+  "midi_21": "48 skieurs (+0). Vote Histoire 7 = A (benjamin_mrll) : bulldozer n°3 repeint en dameuse par mamie. Caisse 365+480=845-225=620. Mur de neige construit. TEASER pour Histoire 8 ce soir : ce matin, derrière le mur, un TROU tout rond (+ boules de neige) -> qui creuse sous la neige ? (lien avec le « plan B » de Goudron au talkie). Choix demain : A catapulte à boules de neige / B cabine en caddie / C ton idée. Bulldozers lundi 23/11.",
+  "soir_21": "Comms midi 21 : aucun. Histoire 8 publiée (tunnel de Goudron). Choix construction demain midi déjà annoncé : A catapulte à boules de neige / B cabine en caddie / C ton idée.",
+  "midi_22": "49 skieurs (+1). Caisse 620+490=1110-110=1000. Comm cupdom._suisse sur Histoire 8 « bouchons-la de chocolat chaud » = vote B -> CE SOIR (Histoire 9) on verse 10 casseroles de chocolat dans le tunnel, est-ce que ça gèle ? Bulldozers lundi 23/11. Choix demain : A cabine en caddie / B hôtel igloo / C ton idée.",
+  "soir_22": "Histoire 9 publiée. Comms midi 22 : mathys_sanchez15 (location motoneiges), mathis74643 (restaurant). Pas de vote construction encore.",
+  "midi_23": "50 skieurs (=). Aucun vote Histoire 9 -> choix d'Yvon A : langue du petit yéti décollée avec une tasse de chocolat tiède, il va bien (chocolat jusqu'aux oreilles). Bouchon à moitié mangé, bulldozers attendent derrière (lundi). Caisse 1000+500=1500-450=1050. Teaser ce soir 20 h : que font les bulldozers sous la neige ? Vote construction demain : A restaurant de mathis74643 / B hôtel igloo / C cabine en caddie.",
+  "soir_23": "Histoire 10 publiée (bulldozers sortis, l'un coincé dans la buvette avec Goudron, l'autre devant la grotte des yétis). Comms midi 23 : mathis74643 A (restaurant), gbn.thlmn ski cross + méga sauts, mathys_sanchez15 C.",
+  "midi_24": "50 skieurs (=). Vote Histoire 10 = C catapulte (cupdom._suisse) : boule dans le pot d'échappement du bulldozer 2, moteur calé à 1 m de la grotte, grand yéti dort. Idée cupdom : repeindre les bulldozers en dameuses -> mamie a repeint en blanc le bulldozer 1 coincé dans la buvette AVEC Goudron dedans (tout blanc, « pas d'accord »). Caisse 1050+500=1550-410=1140. TEASER Histoire 11 ce soir : porte du bulldozer 2 ouverte, traces de pas qui ENTRENT dans la grotte (qui conduisait ?). Vote construction demain : A piste de ski cross (gbn.thlmn) / B hôtel igloo / C cabine en caddie.",
+  "soir_24": "Histoire 11 publiée (Gérard le neveu, plan « trésor »). Comm midi 24 : mathis74643 veut venir skier. Vote construction demain midi déjà annoncé : A ski cross (gbn.thlmn) / B hôtel igloo / C cabine en caddie."
+ },
+ "clubs": {
+  "real.madrimanche": {
+   "jour": 12,
+   "joueurs": 87,
+   "abonnes_dernier_match": 87,
+   "pts": 3,
+   "bp": 6,
+   "bc": 12,
+   "titulaires": [
+    [
+     1,
+     "bmbxsarr (gardien titulaire, duel gagné)"
+    ],
+    [
+     2,
+     "tom_g333"
+    ],
+    [
+     3,
+     "mbrxr1234"
+    ],
+    [
+     4,
+     "anto._.nius"
+    ],
+    [
+     5,
+     "diag.ana9"
+    ],
+    [
+     6,
+     "elegant_bnd"
+    ],
+    [
+     7,
+     "mat_jg7"
+    ],
+    [
+     8,
+     "jules17gg"
+    ],
+    [
+     9,
+     "milano_lh9"
+    ],
+    [
+     10,
+     "faye_7_sn"
+    ],
+    [
+     11,
+     "4mir_sae"
+    ],
+    [
+     5,
+     "fillioneli (Éli, frère de Noah, défenseur central recruté 20/11)"
+    ]
+   ],
+   "caisse": 1093,
+   "remplacants": [
+    [
+     12,
+     "imrane.elhamdi1 (transat à côté du banc)"
+    ],
+    [
+     12,
+     "studiotest_yt"
+    ],
+    [
+     13,
+     "cesaire_flo (\"Mbappé\" signé pour 0 €)"
+    ],
+    [
+     14,
+     "rpn_gaetan"
+    ],
+    [
+     15,
+     "fillionnoah"
+    ],
+    [
+     16,
+     "claudel.nathan"
+    ]
+   ],
+   "supporters": 66,
+   "gags_jour2": "6 joueurs veulent le n°9, 5 veulent être gardien; tactique au vote: 4-3-3 ou tous en attaque",
+   "publications": {
+    "2026-11-14 midi": "DfuDzueSKH3",
+    "2026-11-14 soir": "DfuxFORMKhI",
+    "2026-11-15 midi": "Dfwn6XxOB0r",
+    "2026-11-15 soir": "DfxTdR9AHG3",
+    "2026-11-16 midi": "DfzNuhHz916",
+    "2026-11-16 soir": "Df0EyVFunNZ",
+    "2026-11-17 midi": "Df12MzbsTY2",
+    "2026-11-17 soir": "Df2ofqGOlO4",
+    "2026-11-18 midi": "Df4a3oEB8iu",
+    "2026-11-18 soir": "Df5OnEKC0yU",
+    "2026-11-19 midi": "Df6_5eQBD20",
+    "2026-11-19 soir": "Df7zYtPhTVr",
+    "2026-11-20 midi": "Df9kc_ahK2I",
+    "2026-11-20 soir": "Df-X8r5NygM",
+    "2026-11-21 midi": "DgAJQW1i0dH",
+    "2026-11-21 soir": "DgA8wn6ht8y",
+    "2026-11-22 midi": "DgCuWsKTkxq",
+    "2026-11-22 soir": "DgDhyueN45l",
+    "2026-11-23 midi": "DgFR1eAhIuG",
+    "2026-11-23 soir": "DgGGWu3BAz4",
+    "2026-11-24 midi": "DgH3_amof6h",
+    "2026-11-24 soir": "DgIrQXxhVsm"
+   },
+   "veille": "Milano (comm le plus liké) confirmé n°9, veut 4-3-3 ; Gaëtan n°14 veut aussi le 9 ; ektjonathan voulait le banc -> transat à côté du banc ; causerie : on court, on marque, saucisse",
+   "jour3": "4-3-3 voté (elegant_bnd 5 likes, s'autoproclame capitaine, brassard sur la tête) ; Faye promet un triplé ; Milano remercie ; Jonathan (ektjonathan) sur son transat vise banc puis titulaire. Tactique match J1 = 4-3-3.",
+   "achat_au_vote": "Avec la recette (420 €), vote en commentaire : vrai gardien / crampons en or / plus gros barbecue (le commentaire le plus liké du reel du 15 soir décide au prochain Jour)",
+   "jour4": "Vote achat = vrai gardien (elegant_bnd 4 likes). bmbxsarr (« Sarr ») recruté gardien : transfert 1 kebab 7 € + gants 20 € -> caisse 393 €. Duel des gardiens Imrane vs Sarr CE SOIR (vainqueur joue mardi). Gaëtan veut Milano sur le banc, Milano jure fidélité ; fillionnoah (Noah) promet 2 passes + 1 but s'il est titulaire. Vote : Milano titulaire ou Noah à sa place.",
+   "gardien_candidat": "bmbxsarr (Sarr)",
+   "veille_j2": "Duel gardiens : Sarr 4/5, Imrane 3/5 -> Sarr titulaire. Vote (elegant_bnd 3 likes) : Milano titulaire, Noah (fillionnoah) le remplace à la mi-temps. Césaire veut entrer à la 79e. studiotest_yt « je quitte le club » (joue aussi à Genou). Gaëtan « je vais les faire dormir ». Croissance depuis dimanche : Real +0, Sieste +7. Vote tactique J2 : A 4-3-3 prudent / B tous en attaque (offensif).",
+   "jour5": "83 abonnés (-1, suspect studiotest_yt « vous allez perdre »). Vote : Milano titulaire, Noah à la mi-temps ; Milano promet un doublé ; Sarr gardien, Imrane transat. fillioneli (frère de Noah) voulait être coach -> porte les bouteilles d'eau ; cyril_jnx10 range les plots. Personne n'a voté la tactique -> président choisit A 4-3-3 prudent (tactiqueOff=0). Pronostic en commentaire.",
+   "match_j2": "Victoire 4-2 vs Sieste : Milano doublé (3', 8'), Faye 9', Noah 84' (entré à la mi-temps). Sarr 6 arrêts. Recette 415 €. Vote achat : A vrai bus / B crampons en or / C statue de Milano.",
+   "jour6": "Vote achat = bus (elegant_bnd 5 likes) : bus scolaire de 1987, 450 € ; peintre manque de place -> « REAL MADRIM… ». Milano (statue 2 likes) a eu une statue en saucisse sur le barbecue, mangée à midi par le président. jules_occhipenti = préparateur des gardiens ; cyril_jnx10 range les plots (dans le bus) ; jormiche_theking (PdB) « refuse notre offre de transfert » (il n'y en avait pas) ; ektjonathan prêt depuis son transat. Croissance depuis J2 : Real +1 (83->84), Genou +1. Vote tactique J3 : A 4-3-3 prudent / B Noah titulaire n°8 avec Milano, on attaque (offensif).",
+   "staff": "jules_occhipenti = préparateur des gardiens + préparateur physique (1er exercice : pousser le bus) ; fillionnoah porte les bouteilles d'eau à la place d'Éli ; cyril_jnx10 = plots ; ektjonathan enfin sur le banc (transat troué)",
+   "veille_j3": "Jormiche accuse le président de l'avoir approché -> « jamais d'offre, pas même un kebab » ; président doit 1 saucisse à Milano (statue mangée) ; Milano+Noah s'entraînent dans le bus (« excellent duo ») ; Noah veut son frère Éli (porte les bouteilles) ; deal Cyril : si +3 buts d'écart, il joue les 5 dernières min. Vote tactique en tête : A 4-3-3 prudent (elegant_bnd 5 likes). Croissance : Real +0, Genou +3 -> avantage Genou.",
+   "jour7": "Jour de match. elegant_bnd (6 likes, reel soir 18) change d'avis : « tous en attaque, je reste avec Sarr pour défendre » -> tactique B offensive (tactiqueOff=1) : Noah n°8 avec Milano, tous devant sauf Elegant + Sarr. Jormiche « vous m'avez proposé des saucisses » -> « une saucisse n'est pas une offre, c'est un apéritif ». Cyril veut être titulaire (non, plots). rpn_gaetan « fais tourner le banc » -> Jonathan a tourné son transat. Vote pronostic A Real / B nul / C Genou.",
+   "match_j3": "Défaite 0-3 vs Genou (tous en attaque, seuls Elegant+Sarr derrière) : Jerem 21' (anniv), studiotest_yt 74' (ex-Real, lucarne), Rayan 80'. Sarr 5 arrêts. Jonathan a troué son transat. Recette 84x5=420 -> 778 €. Dernier. Vote achat : A vrai défenseur / B mur d'entraînement / C plus gros barbecue.",
+   "jour8": "Vote achat A vrai défenseur (ektjonathan 2 likes) : fillioneli (Éli) signe n°5 DC, transfert = crampons 40 € -> caisse 738. Jonathan monte sur le banc. Cyril reste aux plots. Promis à cesaire_flo et rpn_gaetan : ils jouent samedi. studiotest_yt « cheh ». Match J4 SAMEDI (exceptionnel) vs PdB. Vote tactique J4 : A on gare le bus devant notre but (prudent, tactiqueOff=0) / B on attaque avec Éli derrière (offensif=1).",
+   "veille_j4": "83 abonnés (-1 depuis J3). kylnss (PdB) prétend avoir refusé un contrat XXL du Real -> président : jamais d'offre, « ni XXL ni taille S, pas même une saucisse » (2e offre fantôme après Jormiche) ; kylnss a écrit « vive l'AS PdB » chez nous. Vote en tête : A (elegant_bnd 3 likes) on gare le vrai bus de 1987 devant nos cages, Elegant + Milano restent devant pour les contres. Noah refuse les gourdes : les frères Fillion (Noah 8, Éli 5) jouent ensemble samedi, Cyril prend les gourdes ET entre en jeu samedi (ultimatum « un match ou je quitte le club »). Jonathan prêt dans la tête. Croissance Real -1 vs PdB +0 -> avantage PdB. Tactique J4 probable A (tactiqueOff=0).",
+   "jour9": "Jour de match J4 (chez PdB). Tactique A (elegant_bnd 4 likes) : bus de 1987 garé devant nos cages, Elegant + Milano devant pour les contres (tactiqueOff=0). Frères Fillion Noah 8 + Éli 5 ensemble. cyril_jnx10 « j'ai refusé Monaco » -> Monaco n'a jamais appelé, mais il entre en jeu ce soir (après les plots). l_sprz = coach adjoint avec Jules (sifflet en plastique). ektjonathan prêt dans la tête. kylnss encore « vive l'AS PdB » chez nous -> « pas même une saucisse ». Croissance Real +0 vs PdB +1 -> avantage PdB. Vote pronostic A Real / B nul / C PdB.",
+   "match_j4": "Défaite 0-2 chez PdB : le bus de 1987 n'a pas démarré (cyril_jnx10 l'a poussé seul, après les plots) ; 6' snow_1.o avant que le bus soit garé, 28' tilio.dmg (passe de Kanty) SOUS le bus entre les roues. Mi-temps : 7 saucisses (record). 2e MT Sarr arrête tout, Milano tire sur notre propre bus. elegant_bnd « parole de capitaine » -> on en reparle. ektjonathan avait pronostiqué A. Recette 420 € -> caisse 1158 € (plus riches et derniers). Vote achat : A bus qui démarre / B coach des attaquants / C ton idée. Lundi 23/11 chez la Sieste.",
+   "jour10": "Vote achat B coach des attaquants (ektjonathan ; les 35 A de studiotest_yt refusés, il joue à Genou) : M. Lucarne, ancien attaquant, 1 but en 1990, 300 € + 1 saucisse par but -> caisse 858. 1er exercice : tirer dans le but pas dans le bus. rpn_gaetan (« que des plots ») titulaire lundi ; cesaire_flo veut casser son contrat (0 €, impossible) mais promet la victoire -> joue lundi. Vote tactique J5 chez la Sieste : A attaque avec Lucarne (offensif=1) / B bus devant les cages (prudent=0).",
+   "soir_22": "Veille J5 : marietherique engagée coach des défenseurs pour 3 saucisses ; diag.ana9 'coach' (pas de place) ; studiotest_yt (joue à Genou) ; Lucarne 1 tir sur 100 dans la lucarne. Avantage Real +1 vs Sieste +0. Aucun vote tactique encore (A attaque Lucarne / B bus).",
+   "jour11": "Jour de match J5 (chez la Sieste). Tactique B (égalité 3-3 rpn_gaetan bloc bas+contre / elegant_bnd bus + moi seul en 9) : bus devant nos cages + Elegant seul en pointe (offensif=0). marietherique voulait attaquer avec Lucarne (0 like) -> Lucarne sur le banc avec sa saucisse. cyril_jnx10 veut être gardien -> garde les plots (Sarr gardien). diag.ana9 « je sens que vous perdez » -> il est titulaire. Croissance Real 84->87 (+3) vs Sieste 16->23 (+7) -> avantage Sieste. Vote pronostic A Real / B nul / C Sieste.",
+   "match_j5": "Défaite 1-3 chez la Sieste : elegant_bnd 11' seul en 9 (promesse), puis Yanis 12' et 33', Ilyas 29' ; 2e mi-temps la Sieste dort sur la pelouse et le Real ne marque pas ; diag.ana9 « je sens que vous perdez » -> arrête de sentir. Recette 435 €, caisse 1293. Éliminé de la finale. Vote achat : A un vrai attaquant / B des lits (pour comprendre la Sieste) / C ta propre idée.",
+   "jour12": "Jour 12 (veille J6 chez Genou) : elegant_bnd (2 likes) veut 4-4-2 avec lui + Milano devant et de vrais défenseurs ; marietherique « D on achète des vrais joueurs ». Aucun défenseur n'a répondu -> 4 mannequins d'entraînement 200 € (0 sprint, 0 carton rouge), caisse 1093. Scandale : halal_guy2.0 (4 likes, chez PdB) se dit agent d'Elegant -> pas à vendre, ni pour des céréales ni pour une saucisse. natgito4 (Sieste) écrit « allez la Sieste » chez nous. Croissance Real 87->87 (+0) vs Genou 35->36 (+1). Vote tactique J6 : A 4-4-2 Elegant+Milano (offensif=1) / B bus (0) / C ton idée.",
+   "soir_24": "Veille J6 : loris.gaba recruté défenseur (0 geste technique), ektjonathan quitte son transat pour gérer la défense, rpn_gaetan balance que Césaire veut partir à PdB comme Elegant (vestiaire fermé à clé), Gaëtan veut le 9 -> banc. Votes tactique : A = marietherique + elegant_bnd (2), bus 0."
+  },
+  "as.pas.de.bol": {
+   "jour": 12,
+   "joueurs": 81,
+   "abonnes_dernier_match": 80,
+   "pts": 10,
+   "bp": 11,
+   "bc": 6,
+   "titulaires": [
+    [
+     1,
+     "maximedebelder (gardien, « t'es le goat »)"
+    ],
+    [
+     3,
+     "dydy_jd_2 (latéral gauche)"
+    ],
+    [
+     4,
+     "lefebvre.titouan (DC)"
+    ],
+    [
+     5,
+     "tiago_nov (milieu)"
+    ],
+    [
+     8,
+     "lil_douxs_09"
+    ],
+    [
+     10,
+     "elouenq29 (milieu)"
+    ],
+    [
+     7,
+     "jormiche_theking (ailier)"
+    ],
+    [
+     9,
+     "leonardariportmann (capitaine)"
+    ],
+    [
+     20,
+     "snow_1.o (« le meilleur »)"
+    ],
+    [
+     14,
+     "tilio.dmg (à côté de Snow, vote OUI)"
+    ],
+    [
+     17,
+     "leo10grd (DC à côté de Titouan, comm 9 likes)"
+    ]
+   ],
+   "caisse": 710,
+   "gags_jour2": "2 joueurs vs 9 plots, les plots ont gagné; chat noir revenu puis reparti; vote: défense totale ou on prie",
+   "publications": {
+    "2026-11-14 midi": "DfuFCLajuzN",
+    "2026-11-14 soir": "DfuykgiEc6d",
+    "2026-11-15 midi": "DfwoyJGglXI",
+    "2026-11-15 soir": "DfxT7A0jmUM",
+    "2026-11-16 midi": "DfzN9HhGRdO",
+    "2026-11-16 soir": "Df0GHnQGYtW",
+    "2026-11-17 midi": "Df13K4uJQ39",
+    "2026-11-17 soir": "Df2p0hBFSQx",
+    "2026-11-18 midi": "Df4cFRNgg0L",
+    "2026-11-18 soir": "Df5QApgHBjj",
+    "2026-11-19 midi": "Df7BDAfAevr",
+    "2026-11-19 soir": "Df72DXOgJ3B",
+    "2026-11-20 midi": "Df9lmCRmR4u",
+    "2026-11-20 soir": "Df-ZF_1nyzI",
+    "2026-11-21 midi": "DgAKeJYD_y_",
+    "2026-11-21 soir": "DgA95HlDqZ6",
+    "2026-11-22 midi": "DgCvqYrHOMg",
+    "2026-11-22 soir": "DgDjKiCgT7L",
+    "2026-11-23 midi": "DgFV1oAFWWL",
+    "2026-11-23 soir": "DgGJyhtF8G0",
+    "2026-11-24 midi": "DgH5QMFDERo"
+   },
+   "veille": "capitaine Leonard : « on prie bien fort » (seul avis tactique) ; nuage volontaire gardien ; fer à cheval tombé sur le pied",
+   "remplacants": [
+    [
+     11,
+     "rayan_t1k"
+    ],
+    [
+     12,
+     "kylnss (gardien)"
+    ],
+    [
+     13,
+     "joa_2502"
+    ],
+    [
+     15,
+     "st_ephane7341"
+    ],
+    [
+     16,
+     "emlin.mo"
+    ],
+    [
+     18,
+     "boylitlleking (Kanty, 15 ans, milieu)"
+    ],
+    [
+     6,
+     "lekers971 (1er remplaçant depuis le 18/11, laisse sa place à Léo)"
+    ]
+   ],
+   "supporters": 26,
+   "staff": "m.tsalazi = « Pep Math », coach des attaquants (tiki-taka) depuis le 18/11",
+   "jour3": "6 -> 42 abonnés (x7). 3 joueurs du Real (milano_lh9, mbrxr1234, claudel.nathan) voulaient jouer chez nous : refusé. Tactique : on prie bien fort. Chat noir revenu ce matin. Joueur mystère remplacé par Maxime au but.",
+   "achat_au_vote": "Avec la recette (280 €), vote en commentaire : parapluie / fer à cheval / vrais maillots (le commentaire le plus liké du reel du 15 soir décide au prochain Jour)",
+   "jour4": "Vote achat = vrais maillots (jormiche_theking, dydy, snow). 16 maillots x 15 € = 240 € -> caisse 40 € (gardée sous un parapluie). Gag : un bol de céréales imprimé au lieu du logo (« pas de bol » sur le bon de commande). Plan de Jormiche : centre pour tête de Snow + enroulé lucarne dédié au coach. Tilio veut jouer à côté de Snow ; Kylnss attend sa chance. Vote : Tilio titulaire à côté de Snow oui/non.",
+   "veille_j2": "Vote OUI : Tilio titulaire à côté de Snow (rayan_t1k passe remplaçant). snow_1.o (6 likes) veut jouer faux 9 et vise le triplé ; st_ephane7341 milieu offensif ; dydy caviar côté gauche ; jormiche_theking baisse son salaire (0 € -> 0 €) ; lucaristmatique = ultra (drapeau torchon sur balai) ; lefebvre.titouan : aucun but. Croissance : PdB +8, Genou +2 (avantage PdB). Vote tactique J2 : A tout pour Snow en faux 9 (offensif) / B on prie bien fort.",
+   "jour5": "Vote A gagné : tout pour Snow en faux 9 (tactiqueOff=1). leo10grd recruté n°17 DC banc. Promesses : Snow triplé, Stéphane 2 passes D, Élouen 1, Dydy caviar ; Jormiche célébration spéciale secrète ; Titouan : aucun but encaissé. Sponsor (question kylnss) : seule réponse = marque de parapluies. Vote : combien de buts pour Snow.",
+   "match_j2": "Victoire 4-1 vs Genou : Snow triplé (16', 17', 49'), Jormiche 48' (+ passe D, célébration ultras céréales). Snow promet sponsor Snowatch (montres). Léo entré en 2e MT en défense. Recette 360 €. 1er du classement. Vote achat : A plus grand stade / B bus / C montres.",
+   "sponsor": "Snowatch (marque de montres de snow_1.o) : 3 caisses de montres (toutes arrêtées sur 4 h 01) + 100 € ; logo à côté du bol de céréales sur le maillot",
+   "jour6": "Snow tient parole : Snowatch sponsor, +100 € -> caisse 500 €. leo10grd titulaire DC (9 likes + come.manga2k, lucas_.martignoni, lefebvre.titouan) ; lekers971 1er remplaçant. Pep Math coach attaquants. kylnss veut les cages : pas encore (reçoit une montre arrêtée). st_ephane7341 demande pourquoi il n'a pas joué. Croissance depuis J2 : PdB +2 (72->74, 2.8 %), Sieste +1 (15->16, 6.7 %). Vote tactique J3 : A tiki-taka de Pep Math (offensif) / B on prie bien fort.",
+   "veille_j3": "Kylian (kylnss) arrive 1er/repart dernier -> banc avec des gants ; Léo promet un but de la tête ; Snow : montres arrêtées faites exprès, vote A ; Jormiche maintient avoir refusé l'offre du Real (mystère) ; Pep Math (m.tsalazi) 300 passes au tableau ; Stéphane entre à la mi-temps (milieu offensif). Vote en tête : A tiki-taka (Jormiche, Snow, Léonard). Croissance PdB +3 (4 %), Sieste +1 (7 %) -> avantage Sieste en %.",
+   "jour7": "Jour de match. Jormiche a parié avec le coach Roupillon : si PdB perd, il achète des lits + oreillers à toute la Sieste ; il prédit 8-0 (Snow 3, Jormiche 2, Léo, Tilio, Dydy). Snow veut tous les coups francs + 2e triplé ; Tilio corners sur la tête de Léo ; ultras Céréales ; Kylian a un lit dans la salle de sport (banc + gants) ; natgito4 (Sieste) « jeudi la Sieste va gagner ». Tactique A tiki-taka (tactiqueOff=1). Vote pronostic A/B/C.",
+   "match_j3": "Défaite 1-2 vs Sieste (tiki-taka) : fumax2005 16', snow_1.o 44' (coup franc lucarne), nz.elk 88' (yeux ouverts). Gardien Sieste arrête les yeux fermés ; Kanty entré, Stéphane 20 passes 0 décisive. PARI PERDU : jormiche_theking doit 16 lits + 16 oreillers à la Sieste. Recette 77x5=385 -> 885 €. Toujours 1er (6 pts, +3) à égalité avec Genou. Vote achat : A fer à cheval géant / B plus grand stade / C nouveau chat noir.",
+   "jour8": "Vote achat B plus grand stade (st_ephane7341) : tribune Céréales 40 places, 400 €, en forme de bol ; le nuage du coach a plu dedans -> céréales sur place. Caisse 485. Jormiche a livré les lits à la Sieste (« on perd plus, vive l'AS PdB ») ; Léo « on reviendra plus fort » ; Pep Math veut Snow en faux 9 comme Messi ; Snow veut un nouveau chat noir ; Kanty (boylitlleking) promet 1 but + 2 PD s'il est titulaire. Vote tactique J4 vs Real : A tiki-taka avec Kanty titulaire (offensif=1) / B on prie bien fort (prudent=0).",
+   "veille_j4": "77 abonnés (+0). kylnss a refusé un contrat XXL du Real (« cœur jaune et noir ») ; le Real nie -> 2 offres fantômes (Jormiche, Kylian), qui ment ? Vote en tête A tiki-taka avec Kanty titulaire (dydy, st_ephane7341, lefebvre.titouan) ; snow_1.o a voté C (inexistant) : tout pour Snow + Jormiche en 10, 2 buts chacun ; tilio = « Neymar sur l'aile » ; leo10grd promet une retournée lucarne ; Titouan « ils ont payé les arbitres » (il n'y a pas d'arbitre) ; studiotest_yt (Genou) a voté B x7. Croissance PdB +0 vs Real -1 -> petit avantage PdB. Tactique J4 probable A (tactiqueOff=1).",
+   "jour9": "Jour de match J4 (à domicile vs Real). Tactique A tiki-taka (tilio.dmg 3 likes « le Real aura des mauvais souvenirs ») + Kanty (boylitlleking) titulaire 1re fois ; nuage promet de ne pas pleuvoir. jormiche_theking (marque de vêtements avec Snow) = sponsor manche gauche (manche droite = bol de céréales). Pep Math compte sur Snow (« I am Messi »). lucaristmatique prédit 1ers buts de Tilio + MVP. elegant_bnd (capitaine Real) venu dire « Real meilleur, parole de capitaine » -> rappel 2-1 J1. Croissance PdB +1 vs Real +0 -> avantage PdB. Vote pronostic A PdB / B nul / C Real.",
+   "sponsor_manche": "marque de vêtements de jormiche_theking (+ snow_1.o), manche gauche, depuis le 21/11",
+   "match_j4": "Victoire 2-0 vs Real : tiki-taka + Kanty (boylitlleking) titulaire 1re fois ; le bus du Real ne démarrait pas. 6' snow_1.o (passe jormiche_theking, « I am Messi »), 28' tilio.dmg (passe de Kanty) sous le bus entre les roues ; lucaristmatique avait prédit 1er but + MVP de Tilio. Mi-temps : le nuage est parti (1re fois). maximedebelder 0 but encaissé. elegant_bnd : 2 matchs 2 défaites vs nous. Marque de Jormiche (manche gauche) 1re victoire. Recette 395 € -> caisse 880 €. 1ers à 9 pts (égalité Genou). Vote achat : A nouveau chat noir mascotte / B toit tribune Céréales / C ton idée. Lundi 23/11 chez Genou (choc des 1ers).",
+   "jour10": "Vote achat B toit tribune Céréales (kylnss 2 likes) : toit en forme de cuillère géante 250 € -> caisse 630. Nuage revenu, pleut mais plus sur les céréales. snow_1.o offre 10 montres aux ultras (4 h 01). Snow et Jormiche veulent le brassard -> 2 brassards (Jormiche gauche, Snow droite). tilio.dmg : trio offensif imbattable. Vote tactique J5 chez Genou (choc des 1ers, 9-9) : A tiki-taka trio Snow-Jormiche-Tilio (offensif=1) / B on prie (0).",
+   "soir_22": "Veille J5 : m.tsalazi s'autoproclame entraîneur adjoint (0 € + bol de céréales) ; achat 20 plots + 10 ballons 80 € (caisse 630->550) ; tilio.dmg vote A ; boylitlleking reste titulaire. 0-0 en abonnés vs Genou.",
+   "jour11": "Jour de match J5 (chez Genou, choc des 1ers 9-9). Tactique A partout : tiki-taka trio Jormiche-Snow-Tilio (jormiche_theking 3 likes « la JST », offensif=1). st_ephane7341 veut le milieu, prédit 5-2 ; snow_1.o triplé + plongée devant leur coach (béquille) ; dydy_jd_2 titulaire latéral gauche ; kylnss gardien remplaçant (« chez Genou tout le monde se blesse ») ; m.tsalazi « Pep Guardiola des maths », a fait un tableau. Croissance 79->79 vs Genou 35->35 (0-0). Vote pronostic A PdB / B nul / C Genou.",
+   "match_j5": "Nul 2-2 chez Genou : snow_1.o 42' + plongée devant le coach Béquille, lefebvre.titouan 85' tête sur corner de Jormiche (annoncé en comm) ; chat noir a traversé le terrain. Reste 1er. EN FINALE vendredi vs Genou. Recette 400 €, caisse 950 (sous le parapluie). Vote achat : A matériel pour Pep Math (m.tsalazi) / B un nouveau fer à cheval / C ta propre idée.",
+   "jour12": "Jour 12 (veille J6 chez la Sieste, 1re place en jeu) : vote achat C snow_1.o (5 likes) = 16 maillots chat noir x 15 € = 240 €, caisse 710 ; nuage du coach x2. tilio.dmg (4 likes) « on a maintenu la tête ». jormiche_theking (3 likes) : s'entraîner à fond, match Sieste = entraînement, amical vs Real jeudi (« on verra »). st_ephane7341 speaker pour ultras céréales (noté). Agent halal_guy2.0 propose Elegant -> offre : un bol de céréales. Croissance PdB 80->81 (+1) vs Sieste 24->24 -> avantage PdB. Vote tactique J6 : A à fond pour finir 1ers (offensif=1) / B on fait tourner (0) / C ton idée."
+  },
+  "olympique.de.la.sieste": {
+   "jour": 12,
+   "joueurs": 24,
+   "abonnes_dernier_match": 24,
+   "pts": 6,
+   "bp": 10,
+   "bc": 11,
+   "titulaires": [
+    [
+     1,
+     "theo_dltt (gardien)"
+    ],
+    [
+     2,
+     "48iss.am"
+    ],
+    [
+     3,
+     "natgito4 (a pris le poste qui reste)"
+    ],
+    [
+     4,
+     "mat_jnvr"
+    ],
+    [
+     6,
+     "raphaelpoujade (« moi je suis 6 »)"
+    ],
+    [
+     8,
+     "fumax2005 (n°10 BIS)"
+    ],
+    [
+     9,
+     "ilyas.n81"
+    ],
+    [
+     10,
+     "wsm74200"
+    ],
+    [
+     11,
+     "nz.elk"
+    ],
+    [
+     5,
+     "? (abonné muet, dort)"
+    ],
+    [
+     7,
+     "? (abonné muet, dort)"
+    ]
+   ],
+   "caisse": 93,
+   "gags_jour2": "contrat signé en pyjama; vote: tous en défense ou attaque après la sieste",
+   "publications": {
+    "2026-11-14 midi": "DfuFpPpD0XX",
+    "2026-11-14 soir": "DfuyRlZgna-",
+    "2026-11-15 midi": "DfwoVCPj0H_",
+    "2026-11-15 soir": "DfxUiJvgAER",
+    "2026-11-16 midi": "DfzOMlPnJT4",
+    "2026-11-16 soir": "Df0He0bgq95",
+    "2026-11-17 midi": "Df126lGjC2B",
+    "2026-11-17 soir": "Df2rIvWgNVA",
+    "2026-11-18 midi": "Df4dLXoj_xv",
+    "2026-11-18 soir": "Df5RajWjAr_",
+    "2026-11-19 midi": "Df7CME_DaUz",
+    "2026-11-19 soir": "Df73YeHD9Cn",
+    "2026-11-20 midi": "Df9mzp8jFPb",
+    "2026-11-20 soir": "Df-aPL2nI18",
+    "2026-11-21 midi": "DgALiGrDL4V",
+    "2026-11-21 soir": "DgA_C6_iqOH",
+    "2026-11-22 midi": "DgCxCnRk5Ss",
+    "2026-11-22 soir": "DgDkiXdldMr",
+    "2026-11-23 midi": "DgFXGdrFaDj",
+    "2026-11-23 soir": "DgGHfi7gaK1",
+    "2026-11-24 midi": "DgH6k4zgtE8"
+   },
+   "veille": "x_yanis.dz_x (attaque) et william_lnt5 (ailier droit) ont commenté mais pas abonnés -> invités à s'abonner pour jouer ; Ilyas se dit Ilyès ; plan : dormir jusqu'à la mi-temps",
+   "jour3": "Tactique votée par Ilyas : attaque après la sieste (offensive) ; Ilyas dort à 19h15 ; Ilyas a provoqué Genou en commentaire (« on va gagner 🤫 »).",
+   "achat_au_vote": "Avec la recette (25 €), vote en commentaire : oreiller / réveil / café (le commentaire le plus liké du reel du 15 soir décide au prochain Jour)",
+   "jour4": "Vote achat B = réveil (ilyas.n81) 12 € -> caisse 13 € (sous l'oreiller du coach). Réveil a sonné à 7 h, tout le monde a fait pause 9 fois. 4 nouveaux abonnés (9 joueurs, noms inconnus), il manque 2 titulaires : appel à écrire son poste en commentaire. Avantage croissance (5->9) vs Real (84->85).",
+   "veille_j2": "12 abonnés = 11 titulaires pour la 1re fois. wsm74200 n°10, fumax2005 n°10 bis, natgito4 poste restant. milano_lh9 (Real) veut venir chez nous -> « reviens après le match ». Réveil réglé 3 pauses max. Croissance : Sieste +7, Real +0 (avantage Sieste). Vote tactique J2 : A attaque après la sieste (offensif) / B dodo jusqu'à la mi-temps.",
+   "jour5": "Vote (ilyas.n81) : sieste -> B dodo jusqu'à la mi-temps (tactiqueOff=0). Raphaël n°6, Natgito passe n°3. 14 abonnés = 3 remplaçants (qui dorment). Ilyas demande si c'est le même qui gère Genou et Madrimanche -> « je gère à peine mon réveil ». 15e abonné = oreiller VIP.",
+   "match_j2": "Défaite 2-4 vs Real : Ilyas 30' (en dormant), Nz 81' (passe D Natgito). yo.mbl07 = 15e abonné, oreiller VIP. Recette 75 €. Vote achat : A 2e réveil / B café / C lits pour le banc.",
+   "jour6": "Vote achat = café (ilyas.n81, natgito4) : cafetière 25 € + café 8 € + réveil sans bouton pause 12 € -> caisse 43 € (sous l'oreiller). Ilyas : « faut arrêter de dormir » ; coach s'endort en attendant le café. x_yanis.dz_x veut l'attaque (si 16e abonné = remplaçant attaquant). Natgito promet la victoire jeudi. Avantage croissance Sieste (+7 % vs +3 %). Vote tactique J3 : A attaque après le café (offensif) / B dodo jusqu'à la mi-temps.",
+   "veille_j3": "Réveil indestructible collé au sol (idée Ilyas), sonne tout l'après-midi ; votes A attaque après le café (Ilyas, Natgito) ; Nz veut être titulaire (il l'est, 2 buts en dormant) ; Jormiche : « jeudi on va vous massacrer ». Avantage croissance Sieste pour la 1re fois.",
+   "jour7": "Jour de match. Promesse de Jormiche : lits neufs si la Sieste gagne. fumax2005 : A + 1 but 1 passe D ; natgito4 : 2 passes D ; Nz titulaire, promet de marquer les yeux ouverts. Réveil collé sonne depuis hier. Tactique A attaque après le café (tactiqueOff=1). Vote pronostic A/B/C.",
+   "match_j3": "1re VICTOIRE 2-1 à Pas de Bol (attaque après le café, 3 tasses chacun ; réveil collé sonne tout l'échauffement) : fumax2005 16' (passe natgito4), snow 44', nz.elk 88' (passe natgito4, yeux ouverts). Promesses tenues. Ilyas a crié si fort qu'il a réveillé le réveil. Jormiche doit 16 lits + 16 oreillers. Recette 16x5=80 -> 123 €. 3e (3 pts). Vote achat : A pyjamas officiels / B plus de café / C 2e réveil.",
+   "jour8": "Jormiche a livré 16 lits + 16 oreillers (« c'est cadeau »). Vote achat B plus de café (nz.elk, natgito4) : 5 kg café 30 € + 2e cafetière 25 € -> caisse 68 € sous l'oreiller. Personne n'a dormi (lits neufs + café) sauf le coach, endormi en réunion. fumax2005 « c'est que le début » ; raphaelpoujade « bon coach » ; x_yanis.dz_x invité à s'abonner = 17e joueur. Vote tactique J4 vs Genou : A attaque après le café (offensif=1) / B dodo dans les lits neufs jusqu'à la mi-temps (prudent=0).",
+   "veille_j4": "16 abonnés (+0). x_yanis.dz_x s'est abonné -> attaquant remplaçant, lit n°17. Votes A attaque après le café (ilyas.n81, natgito4) : 3 tasses chacun comme jeudi. Personne ne dort dans les lits neufs sauf le coach (endormi en écrivant). On veut un but en dormant (Ilyas) et un les yeux ouverts (Nz). fumax2005 « c'est que le début ». Croissance Sieste +0 vs Genou +1 -> avantage Genou. Tactique J4 probable A (tactiqueOff=1).",
+   "jour9": "Jour de match J4 (chez Genou). Tactique A attaque après le café, 3 tasses chacun (raphaelpoujade, natgito4, ilyas). ilyas.n81 inquiet d'avoir un remplaçant -> reste titulaire, x_yanis.dz_x remplaçant lit n°17. Lits neufs : personne dedans sauf le coach (en réunion). fumax2005 « c'est que le début ». Caisse 68 € sous l'oreiller. Croissance Sieste +0 vs Genou +3 -> avantage Genou. Vote pronostic A Sieste / B nul / C Genou.",
+   "match_j4": "Défaite 1-2 chez Genou : 8' penalty david.932z (Théo bâillait), 52' goat_rayan_10 du genou ; mi-temps 3 tasses chacun (coach 4) ; le café fait effet : 71' ilyas.n81 (passe natgito4, 1 des 2 passes promises). Ilyas qui craignait un remplaçant marque. fumax2005 « bien sûr qu'on va gagner » -> c'est que le début. Recette 80 € -> caisse 148 € sous l'oreiller. 3es, 3 pts. Vote achat : A encore plus de café / B des réveils / C ton idée. Lundi 23/11 on reçoit le Real.",
+   "jour10": "Vote achat A encore plus de café (natgito4, fumax2005) : 3e cafetière 25 € + 5 kg café 30 € -> caisse 93 sous l'oreiller. x_yanis.dz_x « bravo Ilyas ». Gardien 1 tasse = 3 arrêts yeux fermés. raphaelpoujade promet une passe D lundi. Vote tactique J5 vs Real : A attaque après le café (offensif=1) / B dodo jusqu'à la mi-temps (0).",
+   "soir_22": "Veille J5 : x_yanis.dz_x entre demain à côté d'ilyas.n81 ; natgito4 promet les passes ; 3 cafetières au bord du terrain, le gardien a bu la 1re (3 tours du stade en dormant). Caisse 93. Real +1 = avantage Real.",
+   "jour11": "Jour de match J5 (à domicile vs Real). 23 abonnés (+7, fans de Yanis : spidzaks, rabbit.792473, rrtt64477, dragon.1949853, 3omara23, aura49730). x_yanis.dz_x titulaire « je vais pas vous décevoir » -> ce soir tu restes éveillé. Tactique A (fumax2005, natgito4) attaque après le café (offensif=1) : Nat passes, Ilyas + Yanis buts, 3 cafetières. Croissance Sieste 16->23 (+7, 43.75 %) vs Real 84->87 (+3) -> AVANTAGE SIESTE (1re fois). Eux un bus, nous des lits. Vote pronostic A Sieste / B nul / C Real.",
+   "match_j5": "Victoire 3-1 vs Real (1re à domicile) : x_yanis.dz_x n°7 12' et 33', ilyas.n81 29' (passe natgito4) ; plus de café à la mi-temps, toute l'équipe dort en 2e MT, même le gardien. Tactique A (fumax2005, natgito4). Recette 120 €, caisse 213. Trop tard pour la finale. Vote achat : A des lits pour la mi-temps / B 3 cafetières de plus / C ta propre idée.",
+   "jour12": "Jour 12 (veille J6, reçoit PdB) : fans de Yanis en folie ; ilyas.n81 « ya quoi avec Yanis ? » -> toi aussi tu as marqué ; fcpignelavaur avait prédit le duo Ilyas+Yanis. Vote achat égalité A lits (natgito4) / B café (ilyas) -> les deux : lit de camp 60 + 3 cafetières 60, caisse 93 (lit mi-temps, café 2e MT). elegant_bnd « je vous ferai votre fête » -> on attend. Croissance Sieste 24->24 vs PdB +1 -> avantage PdB. Vote tactique J6 : A attaque après le café (offensif=1) / B défense allongée (0) / C ton idée."
+  },
+  "fc.genou.en.vrac": {
+   "jour": 12,
+   "joueurs": 36,
+   "abonnes_dernier_match": 35,
+   "pts": 10,
+   "bp": 11,
+   "bc": 9,
+   "titulaires": [
+    [
+     1,
+     "ibrahim_tktt (gardien)"
+    ],
+    [
+     2,
+     "leoyvon15"
+    ],
+    [
+     3,
+     "fut_nb_ontop_"
+    ],
+    [
+     4,
+     "benjip648 (DC)"
+    ],
+    [
+     5,
+     "oyan_fp (DC avec Benji)"
+    ],
+    [
+     6,
+     "jerem64160"
+    ],
+    [
+     7,
+     "goat_rayan_10 (apte, retournée interdite)"
+    ],
+    [
+     8,
+     "srnne2.1"
+    ],
+    [
+     9,
+     "little_boys_du_18"
+    ],
+    [
+     10,
+     "david.932z (vote)"
+    ],
+    [
+     11,
+     "a4ron.ptrs"
+    ]
+   ],
+   "caisse": 424,
+   "gags_jour2": "vote: 4-3-3 ou défendre assis",
+   "publications": {
+    "2026-11-14 midi": "DfuEZNGEhA2",
+    "2026-11-14 soir": "DfuxkaBjhYs",
+    "2026-11-15 midi": "DfwpDNDF8iN",
+    "2026-11-15 soir": "DfxUEp5jnyF",
+    "2026-11-16 midi": "DfzOdSfleS0",
+    "2026-11-16 soir": "Df0Ix_fAt3M",
+    "2026-11-17 midi": "Df13EB3AIVL",
+    "2026-11-17 soir": "Df2t2JrnOvg",
+    "2026-11-18 midi": "Df4eTtFDrFO",
+    "2026-11-18 soir": "Df5Stz8HJdU",
+    "2026-11-19 midi": "Df7DVRNDP_-",
+    "2026-11-19 soir": "Df70uqriWoz",
+    "2026-11-20 midi": "Df9n4aXjcU8",
+    "2026-11-20 soir": "Df-bYYKHBWw",
+    "2026-11-21 midi": "DgAMrd_gRPn",
+    "2026-11-21 soir": "DgBALWtlfi2",
+    "2026-11-22 midi": "DgCycXyCCSN",
+    "2026-11-22 soir": "DgDl560ktyI",
+    "2026-11-23 midi": "DgFUgB1FfIT",
+    "2026-11-23 soir": "DgGInz2lQGB",
+    "2026-11-24 midi": "DgH72CFFMWd"
+   },
+   "veille": "causerie glace sur les genoux ; blessé index peut liker pas jouer ; Gabriel + little_boys tous deux avant-centre",
+   "note_titulaires": "7 nouveaux = les 7 commentateurs du Jour 2 (supposé, l'API ne donne pas la liste des abonnés)",
+   "remplacants": [
+    [
+     12,
+     "studiotest_yt (a quitté le Real, 100 % Genou)"
+    ],
+    [
+     19,
+     "gabriel1224701 (joker, buteur J1)"
+    ],
+    [
+     14,
+     "david.932z (voulait le 10)"
+    ],
+    [
+     17,
+     "falloukane217 (« mielleux de terrain »)"
+    ]
+   ],
+   "supporters": 9,
+   "jour3": "4-3-3 voté (studiotest_yt 6 likes). Ilyas (Sieste) provocation.",
+   "achat_au_vote": "Avec la recette (130 €), vote en commentaire : genouillères / kiné / vrai ballon (le commentaire le plus liké du reel du 15 soir décide au prochain Jour)",
+   "jour4": "Vote achat C = vrai ballon en cuir 30 € (studiotest_yt) -> caisse 100 € (pour la pharmacie). Premier tir : goat_rayan_10 blessé (attend dans le couloir, infirmerie complète). Studiotest veut David (david.932z) au 10 à la place de Gabriel (buteur dimanche) -> vote Gabriel ou David. Demandes : nolan.kart.2013 n°99 attaquant, oyan_fp DC avec Benji, antoine_grard n°20 milieu, falloukane217 n°15 capitaine.",
+   "veille_j2": "Vote (benjip648 2 likes + studiotest) : David n°10, Oyan DC avec Benji, Gabriel joker. Rayan sorti de l'infirmerie, a tenté une retournée et est retombé sur le kiné (kiné à l'infirmerie) ; Rayan apte mais retournée interdite. Caisse 100 € gardée pour la pharmacie. Croissance : Genou +2, PdB +8 (avantage PdB). Vote tactique J2 : A 4-3-3 / B on défend assis.",
+   "jour5": "Vote B : défendre assis (benjip648 + jerem64160 contre studiotest 4-3-3) -> tactiqueOff=0. Achat : 4 chaises de camping 40 € + coussin pour Ibrahim 5 € -> caisse 55 € (pharmacie). Rayan promet pas de retournée. Kiné a mis un casque.",
+   "match_j2": "Défaite 1-4 à PdB : défense assis ; Gabriel joker 79' (prédit par benjip648). Studiotest avait prédit 4-1 pour nous. Rayan 0 retournée 0 blessure. Recette 145 €. Vote achat : A transat gardien / B genouillères / C vrai kiné.",
+   "jour6": "Vote achat = B genouillères (studiotest_yt 2 likes, antoine_grard) : 11 paires x 6 € = 66 € -> caisse 134 € (pharmacie). Kiné les met sur genoux, coudes et tête (par-dessus son casque). studiotest : « on défend DEBOUT » ; fut_nb_ontop_ s'entraîne debout (2 chutes, 0 bobo). Mercato proposé par studiotest : k.nsley94 (ailier G), keke_94800 (finition), p.aguyyy (DC 2 m) -> banc s'ils s'abonnent. Croissance depuis J2 : Genou +1 (29->30, 3.4 %), Real +1 (1.2 %). Vote tactique J3 : A défendre debout en 4-3-3 (offensif) / B défendre assis + genouillères.",
+   "veille_j3": "goat.cherki10 = jumeau de Rayan, milieu défensif -> banc, retournée interdite (génétique) ; studiotest vote avec 35 A ; mercato studiotest Kinsley/Keke/Paguy (banc s'ils s'abonnent) ; Oyan + Antoine : A défendre debout -> A en tête ; chaises de camping au vestiaire (Ibrahim a pleuré). Croissance Genou +3 vs Real +0 -> avantage Genou.",
+   "jour7": "Jour de match, anniversaire de jerem64160 (veut petits ponts + 1 but) ; kiné offre une poche de glace. benjip648 24 A (record studiotest 35). goat.cherki10 A. Tactique A défendre debout 4-3-3 + genouillères (tactiqueOff=1). Jormiche vient narguer (« on vous a mélangés »). Vote pronostic A/B/C.",
+   "match_j3": "Victoire 3-0 au Real (défendre debout 4-3-3 + genouillères) : jerem64160 21' (petit pont, anniv ; a mangé la poche de glace du kiné), studiotest_yt 74' (entré, enroulé lucarne vs son ancien club), goat_rayan_10 80' (sans retournée). Ibrahim clean sheet, 0 blessé, kiné s'ennuie. benjip648 avait prédit. Recette 32x5=160 -> 294 €. 2e (6 pts). Vote achat : A gâteau pour Jérémy / B vrai kiné / C crampons neufs.",
+   "jour8": "Vote achat C crampons neufs (studiotest_yt 2 likes) : 11 paires x 15 = 165 € -> caisse 129 (pharmacie) ; trop pointus, le kiné met des genouillères dessus. fut_nb_ontop_ (2 likes) félicite la défense. Jérémy voulait une enceinte : le kiné a chanté. david.932z tirera le 1er penalty samedi. Vote tactique J4 vs Sieste : A défendre debout 4-3-3 (offensif=1) / B défendre assis (prudent=0).",
+   "veille_j4": "33 abonnés (+1). mr_raphael_6938 veut jouer avec 2 genoux en vrac (croisés + tendon) = meilleur CV -> lit à l'infirmerie s'il s'abonne. Vote A défendre debout 4-3-3 + genouillères (oyan_fp, goat_rayan_10, studiotest_yt ~1000 A, antoine_grd1005). jerem64160 voulait défendre la tête à l'envers (kiné : non). studiotest -> david.932z tirera le 1er penalty. benjaminpaqq veut acheter Messi + Neves (caisse 129, Messi n'a pas répondu). Croissance Genou +1 vs Sieste +0 -> avantage Genou. Tactique J4 probable A (tactiqueOff=1).",
+   "jour9": "Jour de match J4 (à domicile vs Sieste). mr_raphael_6938 arrivé à l'infirmerie (2 genoux en vrac), ailier gauche ou n°10 (remplaçant) ; kiné « bienvenue chez toi ». Tactique A défendre debout 4-3-3 + genouillères (antoine_grd1005, goat_rayan_10, oyan_fp, studiotest_yt ~1000 A). Jérémy tête à l'envers : toujours non. benjip648 prédit 4-1 avec but de David ; david.932z tire le 1er penalty. benjaminpaqq voulait Messi + Neves (ignoré). Croissance Genou +3 vs Sieste +0 -> avantage Genou. Vote pronostic A Genou / B nul / C Sieste.",
+   "match_j4": "Victoire 2-1 vs Sieste : défendre debout 4-3-3 + genouillères. 8' david.932z penalty (comme promis), 52' goat_rayan_10 du genou (retournée interdite), 71' ilyas.n81 pour la Sieste ; fin du match tous debout, même le kiné. benjip648 avait dit 4-1 avec but de David. mr_raphael_6938 entré à la fin, sorti sur civière mais souriant. Recette 175 € -> caisse 304 € (pharmacie). 9 pts, 2es à la diff derrière PdB. Vote achat : A 2e infirmerie / B un vrai médecin / C ton idée. Lundi 23/11 on reçoit PdB (choc des 1ers).",
+   "jour10": "Vote achat C soirée foot (jerem64160) : pizza géante 40 € + drap blanc écran 10 € -> caisse 254 ; règle : tout le monde assis. mr_raphael_6938 « je vais revenir », kiné « tu reviens toujours ». studiotest_yt voulait blesser Snow -> refusé ; gabriel1224701 titulaire lundi. Vote tactique J5 vs PdB (choc des 1ers) : A défendre debout 4-3-3 (offensif=1) / B défendre assis (0).",
+   "soir_22": "Veille J5 : oyan_fp veut marquer de la tête -> casque ; votes A (benjip648 2 likes, studiotest_yt, mr_raphael_6938, jerem64160) = défendre debout 4-3-3 (offensif=1) ; jerem prédit 5-0 avec panenka du gardien, qui s'est tordu la cheville. 0-0 en abonnés vs PdB.",
+   "jour11": "Jour de match J5 (à domicile vs PdB, choc des 1ers, revanche du 4-1). Tactique A partout : défendre debout 4-3-3 (offensif=1). benjip648 (2 likes) prédit 3-1, tête d'oyan_fp sur centre de Benji (casque). Gardien cheville tordue (panenka) ; jerem64160 veut le remplacer -> reste au milieu, le gardien joue avec la béquille du coach. studiotest_yt « parole de capitaine » -> remplaçant. Croissance 35->35 vs PdB 79->79. Vote pronostic A Genou / B nul / C PdB.",
+   "match_j5": "Nul 2-2 vs PdB : gardien avec la béquille du coach ; oyan_fp 32' tête sur centre de Benji (casque, 0 blessure), studiotest_yt 78' entré ailier gauche « c'est moi le capitaine ». QUALIFIÉ POUR LA FINALE vendredi vs PdB. Recette 175 €, caisse 429. Vote achat : A une vraie béquille pour le gardien / B un 2e kiné / C ta propre idée.",
+   "jour12": "Jour 12 (veille J6, reçoit Real, 1re place en jeu) : vote achat C studiotest_yt = coach adjoint (0 € + sifflet 5 €), caisse 424 ; il veut aussi être capitaine -> pas les deux. oyan_fp but de la tête sans blessure (casque). mr_raphael_6938 joue mercredi. goat_rayan_10 ultimatum « si mon frère ne joue pas on quitte le club » -> son frère joue mercredi, on lui a demandé QUI c'est en commentaire. Croissance Genou 35->36 (+1) vs Real +0 -> avantage Genou. Vote tactique J6 : A défendre debout 4-3-3 (offensif=1) / B ménager les genoux (0) / C ton idée."
+  }
+ },
+ "calendrier": {
+  "2026-11-15": [
+   [
+    "real.madrimanche",
+    "as.pas.de.bol"
+   ],
+   [
+    "olympique.de.la.sieste",
+    "fc.genou.en.vrac"
+   ]
+  ],
+  "2026-11-17": [
+   [
+    "real.madrimanche",
+    "olympique.de.la.sieste"
+   ],
+   [
+    "as.pas.de.bol",
+    "fc.genou.en.vrac"
+   ]
+  ],
+  "2026-11-19": [
+   [
+    "real.madrimanche",
+    "fc.genou.en.vrac"
+   ],
+   [
+    "as.pas.de.bol",
+    "olympique.de.la.sieste"
+   ]
+  ],
+  "2026-11-21": [
+   [
+    "as.pas.de.bol",
+    "real.madrimanche"
+   ],
+   [
+    "fc.genou.en.vrac",
+    "olympique.de.la.sieste"
+   ]
+  ],
+  "2026-11-23": [
+   [
+    "olympique.de.la.sieste",
+    "real.madrimanche"
+   ],
+   [
+    "fc.genou.en.vrac",
+    "as.pas.de.bol"
+   ]
+  ],
+  "2026-11-25": [
+   [
+    "fc.genou.en.vrac",
+    "real.madrimanche"
+   ],
+   [
+    "olympique.de.la.sieste",
+    "as.pas.de.bol"
+   ]
+  ],
+  "2026-11-27": "FINALE 1er contre 2e"
+ },
+ "resultats": [
+  {
+   "date": "2026-11-15",
+   "journee": 1,
+   "matchs": [
+    {
+     "dom": "real.madrimanche",
+     "ext": "as.pas.de.bol",
+     "score": "1-2",
+     "buts": [
+      "45' faye_7_sn (Real)",
+      "46' snow_1.o (PdB)",
+      "61' snow_1.o (PdB)"
+     ],
+     "croissance_utilisee": "depuis le 14 soir : Real 71->84 (18.3 %), PdB 6->56 (833 %, plafonné 15), tactiques offensives 0/0 (4-3-3 = option non offensive vs 'tous en attaque', 'on prie')"
+    },
+    {
+     "dom": "olympique.de.la.sieste",
+     "ext": "fc.genou.en.vrac",
+     "score": "2-3",
+     "buts": [
+      "2' little_boys_du_18 (Genou)",
+      "25' ilyas.n81 (Sieste)",
+      "28' gabriel1224701 (Genou)",
+      "33' goat_rayan_10 (Genou)",
+      "78' nz.elk (Sieste)"
+     ],
+     "croissance_utilisee": "depuis le 14 soir : Sieste 2->5 (150 %), Genou 9->26 (189 %), tactiques offensives 1/1 (attaque après la sieste, 4-3-3 vs défendre assis)"
+    }
+   ],
+   "recettes": {
+    "real.madrimanche": "84 spectateurs x 5 € = 420 €",
+    "as.pas.de.bol": "56 spectateurs x 5 € = 280 €",
+    "olympique.de.la.sieste": "5 spectateurs x 5 € = 25 €",
+    "fc.genou.en.vrac": "26 spectateurs x 5 € = 130 €"
+   },
+   "buteurs_inventes": "Le score vient de match.py ; les buteurs sont choisis par Claude parmi les titulaires (cohérent avec les commentaires : Faye promettait un triplé, Snow un doublé)."
+  },
+  {
+   "date": "2026-11-17",
+   "journee": 2,
+   "matchs": [
+    {
+     "dom": "real.madrimanche",
+     "ext": "olympique.de.la.sieste",
+     "score": "4-2",
+     "buts": [
+      "3' milano_lh9 (Real)",
+      "8' milano_lh9 (Real)",
+      "9' faye_7_sn (Real)",
+      "30' ilyas.n81 (Sieste)",
+      "81' nz.elk (Sieste)",
+      "84' fillionnoah (Real)"
+     ],
+     "croissance_utilisee": "Real 84->83 (-1.19 %), Sieste 5->15 (200 %), tactiques 0/0"
+    },
+    {
+     "dom": "as.pas.de.bol",
+     "ext": "fc.genou.en.vrac",
+     "score": "4-1",
+     "buts": [
+      "16' snow_1.o (PdB)",
+      "17' snow_1.o (PdB)",
+      "48' jormiche_theking (PdB)",
+      "49' snow_1.o (PdB)",
+      "79' gabriel1224701 (Genou)"
+     ],
+     "croissance_utilisee": "PdB 56->72 (28.6 %), Genou 26->29 (11.5 %), tactiques 1/0"
+    }
+   ],
+   "recettes": {
+    "real.madrimanche": "83 x 5 = 415 €",
+    "olympique.de.la.sieste": "15 x 5 = 75 €",
+    "as.pas.de.bol": "72 x 5 = 360 €",
+    "fc.genou.en.vrac": "29 x 5 = 145 €"
+   }
+  },
+  {
+   "date": "2026-11-19",
+   "journee": 3,
+   "matchs": [
+    {
+     "dom": "real.madrimanche",
+     "ext": "fc.genou.en.vrac",
+     "score": "0-3",
+     "buts": [
+      "21' jerem64160 (Genou)",
+      "74' studiotest_yt (Genou)",
+      "80' goat_rayan_10 (Genou)"
+     ],
+     "croissance_utilisee": "Real 83->84 (1.20 %), Genou 29->32 (10.34 %), tactiques 1/1"
+    },
+    {
+     "dom": "as.pas.de.bol",
+     "ext": "olympique.de.la.sieste",
+     "score": "1-2",
+     "buts": [
+      "16' fumax2005 (Sieste)",
+      "44' snow_1.o (PdB)",
+      "88' nz.elk (Sieste)"
+     ],
+     "croissance_utilisee": "PdB 72->77 (6.94 %), Sieste 15->16 (6.67 %), tactiques 1/1"
+    }
+   ],
+   "recettes": {
+    "real.madrimanche": "84 x 5 = 420 €",
+    "fc.genou.en.vrac": "32 x 5 = 160 €",
+    "as.pas.de.bol": "77 x 5 = 385 €",
+    "olympique.de.la.sieste": "16 x 5 = 80 €"
+   }
+  },
+  {
+   "date": "2026-11-21",
+   "journee": 4,
+   "matchs": [
+    {
+     "dom": "as.pas.de.bol",
+     "ext": "real.madrimanche",
+     "score": "2-0",
+     "buts": [
+      "6' snow_1.o (PdB)",
+      "28' tilio.dmg (PdB)"
+     ],
+     "croissance_utilisee": "PdB 77->79 (2.60 %), Real 84->84 (0 %), tactiques 1/0"
+    },
+    {
+     "dom": "fc.genou.en.vrac",
+     "ext": "olympique.de.la.sieste",
+     "score": "2-1",
+     "buts": [
+      "8' david.932z (Genou, pen.)",
+      "52' goat_rayan_10 (Genou)",
+      "71' ilyas.n81 (Sieste)"
+     ],
+     "croissance_utilisee": "Genou 32->35 (9.38 %), Sieste 16->16 (0 %), tactiques 1/1"
+    }
+   ],
+   "recettes": {
+    "real.madrimanche": "84 x 5 = 420 €",
+    "as.pas.de.bol": "79 x 5 = 395 €",
+    "olympique.de.la.sieste": "16 x 5 = 80 €",
+    "fc.genou.en.vrac": "35 x 5 = 175 €"
+   }
+  },
+  {
+   "date": "2026-11-23",
+   "journee": 5,
+   "matchs": [
+    {
+     "dom": "olympique.de.la.sieste",
+     "ext": "real.madrimanche",
+     "score": "3-1",
+     "buts": [
+      "11' elegant_bnd (Real)",
+      "12' x_yanis.dz_x (Sieste)",
+      "29' ilyas.n81 (Sieste, passe natgito4)",
+      "33' x_yanis.dz_x (Sieste)"
+     ],
+     "croissance_utilisee": "Sieste 16->24 (50 %, plafonné 15), Real 84->87 (3.57 %), tactiques 1/0"
+    },
+    {
+     "dom": "fc.genou.en.vrac",
+     "ext": "as.pas.de.bol",
+     "score": "2-2",
+     "buts": [
+      "32' oyan_fp (Genou, tête sur centre benjip648)",
+      "42' snow_1.o (PdB, plongée devant le coach)",
+      "78' studiotest_yt (Genou, entré ailier gauche)",
+      "85' lefebvre.titouan (PdB, tête sur corner de jormiche)"
+     ],
+     "croissance_utilisee": "Genou 35->35 (0 %), PdB 79->80 (1.27 %), tactiques 1/1"
+    }
+   ],
+   "recettes": {
+    "olympique.de.la.sieste": "24 x 5 = 120 €",
+    "real.madrimanche": "87 x 5 = 435 €",
+    "fc.genou.en.vrac": "35 x 5 = 175 €",
+    "as.pas.de.bol": "80 x 5 = 400 €"
+   }
+  }
+ ],
+ "abonnes_14_soir": {
+  "votre_station": 7,
+  "real.madrimanche": 71,
+  "as.pas.de.bol": 6,
+  "olympique.de.la.sieste": 2,
+  "fc.genou.en.vrac": 9
+ },
+ "hebergement_14_soir": "branche claude/project-thread-6utg5l, URL raw par SHA de commit (l'URL par nom de branche renvoyait 404 juste après le push)",
+ "abonnes_15_midi": {
+  "votre_station": 7,
+  "real.madrimanche": 82,
+  "as.pas.de.bol": 42,
+  "olympique.de.la.sieste": 5,
+  "fc.genou.en.vrac": 23
+ },
+ "hebergement_15_midi": "branche claude/project-thread-f9k2o3, reseau/*_ep03.mp4, URL raw par SHA",
+ "regles": {
+  "recette_match": "Règle utilisateur (15/11) : chaque jour de match, chaque club gagne 5 € par spectateur. Spectateurs = nombre d'abonnés du club au moment du match. Ajouter à la caisse du club et le montrer à l'écran dans la vidéo du match (ex. « 82 spectateurs × 5 € = 410 € de recette »).",
+  "croissance_match": "Croissance utilisée pour match.py : % d'abonnés depuis le dernier match (J1 : depuis le 14 soir, faute de match précédent ; abonnes_dernier_match = abonnés au coup d'envoi)."
+ },
+ "classement_apres_J1": [
+  [
+   "fc.genou.en.vrac",
+   3,
+   "3-2"
+  ],
+  [
+   "as.pas.de.bol",
+   3,
+   "2-1"
+  ],
+  [
+   "olympique.de.la.sieste",
+   0,
+   "2-3"
+  ],
+  [
+   "real.madrimanche",
+   0,
+   "1-2"
+  ]
+ ],
+ "abonnes_15_soir": {
+  "votre_station": 14,
+  "real.madrimanche": 84,
+  "as.pas.de.bol": 56,
+  "olympique.de.la.sieste": 5,
+  "fc.genou.en.vrac": 26
+ },
+ "hebergement_15_soir": "branche claude/project-thread-hiv0dx, reseau/*_ep03_soir.mp4, URL raw par SHA",
+ "abonnes_16_midi": {
+  "votre_station": 19,
+  "real.madrimanche": 85,
+  "as.pas.de.bol": 56,
+  "olympique.de.la.sieste": 9,
+  "fc.genou.en.vrac": 28
+ },
+ "hebergement_16_midi": "branche claude/project-thread-s6glw0, reseau/*_ep04.mp4, URL raw par SHA",
+ "abonnes_16_soir": {
+  "votre_station": 20,
+  "real.madrimanche": 84,
+  "as.pas.de.bol": 64,
+  "olympique.de.la.sieste": 12,
+  "fc.genou.en.vrac": 28
+ },
+ "hebergement_16_soir": "branche claude/project-thread-wm8qzh, reseau/*_ep04_soir.mp4, URL raw par SHA",
+ "note_J2": "Pour match.py le 17/11 : croissance depuis abonnes_dernier_match (Real 84, PdB 56, Sieste 5, Genou 26). Option OFFENSIVE (tactiqueOff=1) si le commentaire le plus liké choisit : Real = B (tous en attaque), PdB = A (tout pour Snow), Sieste = A (attaque après la sieste), Genou = A (4-3-3, comme J1 face à « défendre assis »).",
+ "abonnes_17_midi": {
+  "votre_station": 21,
+  "real.madrimanche": 83,
+  "as.pas.de.bol": 68,
+  "olympique.de.la.sieste": 14,
+  "fc.genou.en.vrac": 29
+ },
+ "hebergement_17_midi": "branche claude/project-thread-fhb56q, reseau/*_ep05.mp4, URL raw par SHA",
+ "tactiques_J2": {
+  "real.madrimanche": 0,
+  "olympique.de.la.sieste": 0,
+  "as.pas.de.bol": 1,
+  "fc.genou.en.vrac": 0,
+  "note": "décidé au midi 17/11 d'après les commentaires ; à revérifier avec les commentaires du reel de midi si un nouveau vote apparaît"
+ },
+ "classement_apres_J2": [
+  [
+   "as.pas.de.bol",
+   6,
+   "6-2"
+  ],
+  [
+   "real.madrimanche",
+   3,
+   "5-4"
+  ],
+  [
+   "fc.genou.en.vrac",
+   3,
+   "4-6"
+  ],
+  [
+   "olympique.de.la.sieste",
+   0,
+   "4-7"
+  ]
+ ],
+ "abonnes_17_soir": {
+  "votre_station": 22,
+  "real.madrimanche": 83,
+  "as.pas.de.bol": 72,
+  "olympique.de.la.sieste": 15,
+  "fc.genou.en.vrac": 29
+ },
+ "hebergement_17_soir": "branche claude/project-thread-gn2r4t, reseau/*_ep05_soir.mp4, URL raw par SHA",
+ "note_J3": "Match J3 jeudi 19/11 : Real vs Genou, PdB vs Sieste. Croissance depuis abonnes_dernier_match (Real 83, PdB 72, Sieste 15, Genou 29).",
+ "abonnes_18_midi": {
+  "votre_station": 22,
+  "real.madrimanche": 84,
+  "as.pas.de.bol": 74,
+  "olympique.de.la.sieste": 16,
+  "fc.genou.en.vrac": 30
+ },
+ "hebergement_18_midi": "branche claude/project-thread-x16n2y, reseau/*_ep06.mp4, URL raw par SHA 5ee91f6",
+ "note_J3_tactiques": "Midi 18/11 : votes tactiques J3 ouverts (option OFFENSIVE = Real B, PdB A, Sieste A, Genou A). Lire les comms des reels du midi 18 (et du soir 18) avant match.py jeudi soir.",
+ "abonnes_18_soir": {
+  "votre_station": 22,
+  "real.madrimanche": 83,
+  "as.pas.de.bol": 75,
+  "olympique.de.la.sieste": 16,
+  "fc.genou.en.vrac": 32
+ },
+ "hebergement_18_soir": "branche claude/project-thread-rl21kb, reseau/*_ep06_soir_dyn.mp4, URL raw par SHA",
+ "note_J3_tactiques_soir": "Soir 18/11 (veilles) : votes en tête = Real A (prudent, tactiqueOff=0), PdB A (tiki-taka, offensif=1), Sieste A (après le café, offensif=1), Genou A (défendre debout, offensif=1). Relire les comms des reels du soir 18 avant match.py jeudi 19/11.",
+ "abonnes_19_midi": {
+  "votre_station": 21,
+  "real.madrimanche": 84,
+  "as.pas.de.bol": 76,
+  "olympique.de.la.sieste": 16,
+  "fc.genou.en.vrac": 32
+ },
+ "hebergement_19_midi": "branche claude/project-thread-4sr6fr, reseau/*_ep07_dyn.mp4, URL raw par SHA",
+ "tactiques_J3": {
+  "real.madrimanche": 1,
+  "as.pas.de.bol": 1,
+  "olympique.de.la.sieste": 1,
+  "fc.genou.en.vrac": 1,
+  "note": "décidé au midi 19/11 d'après les comms les plus likés (Real : elegant_bnd 6 likes passe à 'tous en attaque'). À revérifier sur les comms du midi 19 avant match.py ce soir."
+ },
+ "classement_apres_J3": [
+  [
+   "as.pas.de.bol",
+   6,
+   "7-4"
+  ],
+  [
+   "fc.genou.en.vrac",
+   6,
+   "7-6"
+  ],
+  [
+   "olympique.de.la.sieste",
+   3,
+   "6-8"
+  ],
+  [
+   "real.madrimanche",
+   3,
+   "5-7"
+  ]
+ ],
+ "abonnes_19_soir": {
+  "votre_station": 39,
+  "real.madrimanche": 84,
+  "as.pas.de.bol": 77,
+  "olympique.de.la.sieste": 16,
+  "fc.genou.en.vrac": 32
+ },
+ "hebergement_19_soir": "branche claude/project-thread-nwf4kd, reseau/*_ep07_soir_dyn.mp4, URL raw par SHA",
+ "note_J4": "Match J4 samedi 21/11 : PdB vs Real, Genou vs Sieste. Croissance depuis abonnes_dernier_match (Real 84, PdB 77, Sieste 16, Genou 32). Votes tactiques à ouvrir au midi 20/11.",
+ "abonnes_20_midi": {
+  "votre_station": 48,
+  "real.madrimanche": 84,
+  "as.pas.de.bol": 77,
+  "olympique.de.la.sieste": 16,
+  "fc.genou.en.vrac": 32
+ },
+ "hebergement_20_midi": "branche claude/project-thread-l38noq, reseau/*_ep08_dyn.mp4, URL raw par SHA",
+ "note_J4_tactiques": "Midi 20/11 : votes tactiques J4 ouverts (option OFFENSIVE = Real B, PdB A, Sieste A, Genou A). Relire les comms des reels midi 20 + soir 20 avant match.py samedi 21/11.",
+ "abonnes_20_soir": {
+  "votre_station": 48,
+  "real.madrimanche": 83,
+  "as.pas.de.bol": 77,
+  "olympique.de.la.sieste": 16,
+  "fc.genou.en.vrac": 33
+ },
+ "hebergement_20_soir": "branche claude/project-thread-noymj6, reseau/*_ep08_soir_dyn.mp4, URL raw par SHA",
+ "abonnes_21_midi": {
+  "votre_station": 48,
+  "real.madrimanche": 84,
+  "as.pas.de.bol": 78,
+  "olympique.de.la.sieste": 16,
+  "fc.genou.en.vrac": 35
+ },
+ "hebergement_21_midi": "branche claude/project-thread-w78b0z, reseau/*_ep09_dyn.mp4, URL raw par SHA",
+ "tactiques_J4": {
+  "real.madrimanche": 0,
+  "as.pas.de.bol": 1,
+  "olympique.de.la.sieste": 1,
+  "fc.genou.en.vrac": 1,
+  "note": "annoncé au midi 21/11 d'après les comms les plus likés (Real A bus elegant_bnd 4 likes ; PdB A tiki-taka + Kanty titulaire tilio.dmg 3 likes ; Sieste A café raphaelpoujade/natgito4/ilyas ; Genou A défendre debout). Croissance depuis abonnes_dernier_match au midi : Real 84->84 (+0), PdB 77->78 (+1), Sieste 16->16 (+0), Genou 32->35 (+3). Relire les abonnés au moment du match.py ce soir."
+ },
+ "abonnes_21_soir": {
+  "votre_station": 49,
+  "real.madrimanche": 84,
+  "as.pas.de.bol": 79,
+  "olympique.de.la.sieste": 16,
+  "fc.genou.en.vrac": 35
+ },
+ "hebergement_21_soir": "branche claude/project-thread-4ita3r, reseau/*_ep09_soir_dyn.mp4, URL raw par SHA",
+ "classement_apres_J4": [
+  [
+   "as.pas.de.bol",
+   9,
+   "9-4"
+  ],
+  [
+   "fc.genou.en.vrac",
+   9,
+   "9-7"
+  ],
+  [
+   "olympique.de.la.sieste",
+   3,
+   "7-10"
+  ],
+  [
+   "real.madrimanche",
+   3,
+   "5-9"
+  ]
+ ],
+ "note_J5": "Match J5 lundi 23/11 : Sieste vs Real, Genou vs PdB. Croissance depuis abonnes_dernier_match (Real 84, PdB 79, Sieste 16, Genou 35). Votes tactiques à ouvrir au midi 22/11.",
+ "abonnes_22_midi": {
+  "votre_station": 49,
+  "real.madrimanche": 84,
+  "as.pas.de.bol": 79,
+  "olympique.de.la.sieste": 16,
+  "fc.genou.en.vrac": 35
+ },
+ "hebergement_22_midi": "branche claude/project-thread-09h3rp, reseau/*_ep10_dyn.mp4, URL raw par SHA",
+ "note_J5_tactiques": "Midi 22/11 : votes tactiques J5 ouverts (option OFFENSIVE = A pour les 4 clubs). Relire les comms des reels midi 22 + soir 22 avant match.py lundi 23/11. Croissance depuis abonnes_dernier_match (Real 84, PdB 79, Sieste 16, Genou 35).",
+ "abonnes_22_soir": {
+  "votre_station": 50,
+  "real.madrimanche": 85,
+  "as.pas.de.bol": 79,
+  "olympique.de.la.sieste": 16,
+  "fc.genou.en.vrac": 35
+ },
+ "hebergement_22_soir": "branche claude/project-thread-yg8nxl, reseau/*_ep10_soir_dyn.mp4, URL raw par SHA",
+ "note_J5_tactiques_soir": "Soir 22/11 : comms connus -> Genou A (offensif 1), PdB A (tilio.dmg, offensif 1), Real aucun vote, Sieste aucun vote (midi : natgito/A café la veille). Relire les comms des reels soir 22 avant match.py lundi 23/11. Croissance depuis abonnes_dernier_match (Real 84, PdB 79, Sieste 16, Genou 35).",
+ "abonnes_23_midi": {
+  "votre_station": 50,
+  "real.madrimanche": 87,
+  "as.pas.de.bol": 79,
+  "olympique.de.la.sieste": 23,
+  "fc.genou.en.vrac": 35
+ },
+ "hebergement_23_midi": "branche claude/project-thread-0199p5, reseau/*_ep11_dyn.mp4, URL raw par SHA",
+ "tactiques_J5": {
+  "real.madrimanche": 0,
+  "as.pas.de.bol": 1,
+  "olympique.de.la.sieste": 1,
+  "fc.genou.en.vrac": 1,
+  "note": "annoncé au midi 23/11 d'après les comms (Real B bus égalité gaetan/elegant ; PdB A ; Sieste A ; Genou A). Croissance depuis abonnes_dernier_match au midi : Real 84->87, Sieste 16->23, PdB 79->79, Genou 35->35. Relire les abonnés au moment du match.py ce soir."
+ },
+ "abonnes_23_soir": {
+  "votre_station": 50,
+  "real.madrimanche": 87,
+  "as.pas.de.bol": 80,
+  "olympique.de.la.sieste": 24,
+  "fc.genou.en.vrac": 35
+ },
+ "hebergement_23_soir": "branche claude/project-thread-jgnurb, reseau/*_ep11_soir_dyn.mp4, URL raw par SHA",
+ "classement_apres_J5": [
+  [
+   "as.pas.de.bol",
+   10,
+   "11-6"
+  ],
+  [
+   "fc.genou.en.vrac",
+   10,
+   "11-9"
+  ],
+  [
+   "olympique.de.la.sieste",
+   6,
+   "10-11"
+  ],
+  [
+   "real.madrimanche",
+   3,
+   "6-12"
+  ]
+ ],
+ "note_J6": "J6 mercredi 25/11 : Genou vs Real, Sieste vs PdB. PdB et Genou (10 pts) sont DÉJÀ QUALIFIÉS pour la finale du 27/11 (Sieste max 9, Real max 6) ; J6 décide qui finit 1er. Croissance depuis abonnes_dernier_match (Real 87, PdB 80, Sieste 24, Genou 35). Votes achat ouverts ce soir (A/B/C).",
+ "abonnes_24_midi": {
+  "votre_station": 50,
+  "real.madrimanche": 87,
+  "as.pas.de.bol": 81,
+  "olympique.de.la.sieste": 24,
+  "fc.genou.en.vrac": 36
+ },
+ "hebergement_24_midi": "branche claude/project-thread-pgd1oj, reseau/*_ep12_dyn.mp4, URL raw par SHA",
+ "note_J6_tactiques": "Midi 24/11 : votes tactiques J6 ouverts (option OFFENSIVE = A pour les 4 clubs). Relire les comms des reels midi 24 + soir 24 avant match.py mercredi 25/11. Croissance depuis abonnes_dernier_match (Real 87, PdB 80, Sieste 24, Genou 35).",
+ "abonnes_24_soir": {
+  "votre_station": 50,
+  "real.madrimanche": 87,
+  "as.pas.de.bol": 79,
+  "olympique.de.la.sieste": 23,
+  "fc.genou.en.vrac": 35
+ },
+ "hebergement_24_soir": "branche claude/project-thread-wbbr7v, reseau/*_ep12_soir_dyn.mp4, URL raw par SHA",
+ "note_J6_tactiques_soir": "Soir 24/11 : comms midi 24 = Real A (marietherique, elegant_bnd) ; PdB A (st_ephane7341 4 likes, garder l'équipe type) ; Sieste A (x_yanis.dz_x) ; Genou A (antoine_grd1005). Croissance depuis dernier match au 24 soir : Real +0, Genou +0, PdB -1 (79), Sieste -1 (23). Crédits Gemini épuisés ~19:48 : vidéos Genou/PdB/Sieste ep12_soir prêtes mais non vérifiées -> non publiées (sauf si mention contraire)."
+}
