@@ -1,0 +1,13 @@
+telephone:-
+stade:wave
+prochain:-
+plan:-
+pointe:-
+banc:-
+bus:-
+zero:-
+mannequins:-
+caisse:-
+vote:-
+tague:-
+stade:wave
