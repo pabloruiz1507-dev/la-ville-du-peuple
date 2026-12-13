@@ -1,0 +1,16 @@
+bus:-
+stade:wave
+comm_vote:-
+location:-
+panne:-
+pied:-
+coupe:-
+comm_jormiche:-
+brassard:-
+comm_tilio:-
+prochain:-
+caisse:-
+zero:-
+vote:-
+tague:-
+stade:wave
