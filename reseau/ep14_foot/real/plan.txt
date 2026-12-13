@@ -1,0 +1,16 @@
+dimanche:-
+stade:wave
+lundi:-
+comm_marie:-
+equipe:-
+comm_baba:-
+pointe:-
+maillot:-
+banc:-
+abonnes:-
+caisse:-
+prochain:-
+sieste:-
+vote:-
+tague:-
+stade:wave
