@@ -1,0 +1,17 @@
+livreur:-
+stade:wave
+voteb:-
+comm_oyan:-
+retard:-
+comm_jerem:-
+penalties:-
+gardien:-
+fournisseur:-
+comm_studio:-
+sifflet:-
+comm_rayan:-
+caisse:-
+comm_tilio:-
+vote:-
+tague:-
+stade:wave
