@@ -1,0 +1,7 @@
+[{"out":"/tmp/gen/juge_O.png","w":576,"h":1024,"seed":5,"ref":["/tmp/gen/juge.png"],"prompt":"Exact same image, same pose, same lighting: the only change is that the bulldog judge's mouth forms a small round O shape, as if saying 'oh'"},
+{"out":"/tmp/gen/juge_yeux.png","w":576,"h":1024,"seed":5,"ref":["/tmp/gen/juge.png"],"prompt":"Exact same image, same pose, same lighting: the only change is that the bulldog judge's eyes are closed (blinking)"},
+{"out":"/tmp/gen/juge_parle_ferme.png","w":576,"h":1024,"seed":5,"ref":["/tmp/gen/juge_parle.png"],"prompt":"Exact same image, same pose, same lighting: the only change is that the bulldog judge's mouth is closed, lips pressed together, still angry"},
+{"out":"/tmp/gen/vote_bouche.png","w":576,"h":1024,"seed":5,"ref":["/tmp/gen/vote.png"],"prompt":"Exact same image, same pose, same signs, same lighting: the only change is that the bulldog judge's mouth is wide open as if speaking"},
+{"out":"/tmp/gen/accuse_yeux.png","w":576,"h":1024,"seed":5,"ref":["/tmp/gen/accuse.png"],"prompt":"Exact same image, same pose, same lighting: the only change is that the boy's eyes are closed (blinking)"},
+{"out":"/tmp/gen/lea_yeux.png","w":576,"h":1024,"seed":5,"ref":["/tmp/gen/lea.png"],"prompt":"Exact same image, same pose, same lighting: the only change is that the girl's eyes are closed (blinking)"},
+{"out":"/tmp/gen/serveur_yeux.png","w":576,"h":1024,"seed":5,"ref":["/tmp/gen/serveur.png"],"prompt":"Exact same image, same pose, same lighting: the only change is that the waiter's eyes are closed (blinking)"}]
