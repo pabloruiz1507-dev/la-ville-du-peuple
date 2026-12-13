@@ -1,0 +1,121 @@
+{
+ "resultats_S1": [
+  {
+   "date": "2026-11-23",
+   "journee": 5,
+   "matchs": [
+    {
+     "dom": "olympique.de.la.sieste",
+     "ext": "real.madrimanche",
+     "score": "3-1",
+     "buts": [
+      "11' elegant_bnd (Real)",
+      "12' x_yanis.dz_x (Sieste)",
+      "29' ilyas.n81 (Sieste, passe natgito4)",
+      "33' x_yanis.dz_x (Sieste)"
+     ],
+     "croissance_utilisee": "Sieste 16->24 (50 %, plafonné 15), Real 84->87 (3.57 %), tactiques 1/0"
+    },
+    {
+     "dom": "fc.genou.en.vrac",
+     "ext": "as.pas.de.bol",
+     "score": "2-2",
+     "buts": [
+      "32' oyan_fp (Genou, tête sur centre benjip648)",
+      "42' snow_1.o (PdB, plongée devant le coach)",
+      "78' studiotest_yt (Genou, entré ailier gauche)",
+      "85' lefebvre.titouan (PdB, tête sur corner de jormiche)"
+     ],
+     "croissance_utilisee": "Genou 35->35 (0 %), PdB 79->80 (1.27 %), tactiques 1/1"
+    }
+   ],
+   "recettes": {
+    "olympique.de.la.sieste": "24 x 5 = 120 €",
+    "real.madrimanche": "87 x 5 = 435 €",
+    "fc.genou.en.vrac": "35 x 5 = 175 €",
+    "as.pas.de.bol": "80 x 5 = 400 €"
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "journee": 6,
+   "matchs": [
+    {
+     "dom": "fc.genou.en.vrac",
+     "ext": "real.madrimanche",
+     "score": "2-0",
+     "buts": [
+      "29' goat_rayan_10 (Genou, « je joue pour deux », Cherki pas venu)",
+      "30' antoine_grd1005 (Genou)"
+     ],
+     "croissance_utilisee": "Genou 35->34 (-2.86 %), Real 87->80 (-8.05 %), tactiques 1/1"
+    },
+    {
+     "dom": "olympique.de.la.sieste",
+     "ext": "as.pas.de.bol",
+     "score": "4-3",
+     "buts": [
+      "5' x_yanis.dz_x (Sieste)",
+      "24' snow_1.o (PdB, maillot chat noir)",
+      "43' ilyas.n81 (Sieste)",
+      "47' x_yanis.dz_x (Sieste, après le café)",
+      "50' natgito4 (Sieste)",
+      "73' jormiche_theking (PdB)",
+      "90' lefebvre.titouan (PdB, tête)"
+     ],
+     "croissance_utilisee": "Sieste 24->23 (-4.17 %), PdB 80->74 (-7.5 %), tactiques 1/1"
+    }
+   ],
+   "recettes": {
+    "fc.genou.en.vrac": "34 x 5 = 170 €",
+    "real.madrimanche": "80 x 5 = 400 €",
+    "olympique.de.la.sieste": "23 x 5 = 115 €",
+    "as.pas.de.bol": "74 x 5 = 370 €"
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "journee": "FINALE",
+   "matchs": [
+    {
+     "dom": "fc.genou.en.vrac",
+     "ext": "as.pas.de.bol",
+     "score": "1-2",
+     "buts": [
+      "20' snow_1.o (PdB)",
+      "44' oyan_fp (Genou)",
+      "68' boylitlleking (PdB)"
+     ],
+     "croissance_utilisee": "Genou 34->34, PdB 74->74 (0/0), tactiques 0/1"
+    }
+   ],
+   "recettes": {
+    "as.pas.de.bol": "74 x 5 = 370 €",
+    "fc.genou.en.vrac": "34 x 5 = 170 €"
+   },
+   "champion": "as.pas.de.bol"
+  }
+ ],
+ "classement_apres_J6": [
+  [
+   "fc.genou.en.vrac",
+   13,
+   "13-9"
+  ],
+  [
+   "as.pas.de.bol",
+   10,
+   "14-10"
+  ],
+  [
+   "olympique.de.la.sieste",
+   9,
+   "14-14"
+  ],
+  [
+   "real.madrimanche",
+   3,
+   "6-14"
+  ]
+ ]
+}
