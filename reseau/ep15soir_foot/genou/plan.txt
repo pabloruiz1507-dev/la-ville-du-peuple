@@ -1,0 +1,16 @@
+revanche:-
+stade:wave
+tactique:-
+but1:-
+mitemps:-
+but2:-
+comm_rayan:-
+but3:-
+but4:-
+score:-
+classement:-
+recette:-
+comm_raphael:-
+vote:-
+tague:-
+stade:wave
