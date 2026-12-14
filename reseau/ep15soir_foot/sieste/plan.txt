@@ -1,0 +1,15 @@
+reveil:-
+stade:wave
+tactique:-
+but1:-
+but2:-
+but3:-
+mitemps:-
+but4:-
+score:-
+classement:-
+recette:-
+prochain:-
+vote:-
+tague:-
+stade:wave
