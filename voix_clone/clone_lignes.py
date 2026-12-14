@@ -28,7 +28,7 @@ for mot in sorted({j['moteur'] for j in jobs}):
         lt = l if re.search(r'[.!?…»]$', l) else l + '.'
         best = None
         for essai in range(3):
-            w, sr = M.generate_voice_clone(text=lt, language='French', voice_clone_prompt=prompts[ref])
+            w, sr = M.generate_voice_clone(text=lt, language='French', voice_clone_prompt=prompts[ref], max_new_tokens=int(40+len(lt)*1.2))
             a = np.asarray(w[0], dtype=np.float32)
             idx = np.where(np.abs(a) > 0.01)[0]
             if len(idx): a = a[max(0, idx[0] - int(0.03 * sr)): min(len(a), idx[-1] + int(0.08 * sr))]
