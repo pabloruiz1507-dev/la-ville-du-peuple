@@ -1,0 +1,14 @@
+fracture:-
+stade:wave
+comm_jor:-
+coachbeq:-
+honte:-
+comm_boy:-
+capitaine:-
+comm_tilio:-
+chat:-
+caisse:-
+prochain:-
+vote:-
+tague:-
+stade:wave
