@@ -1,0 +1,13 @@
+espion:-
+stade:wave
+defaite:-
+comm_nat:-
+signe:-
+secret:-
+crampons:-
+achat:-
+caisse:-
+prochain:-
+vote:-
+tague:-
+stade:wave
