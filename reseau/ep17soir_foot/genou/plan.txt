@@ -1,0 +1,14 @@
+victoire:-
+stade:wave
+tactique:-
+but1:-
+but2:-
+mitemps:-
+but3:-
+debout:-
+but4:-
+classement:-
+recette:-
+vote:-
+tague:-
+stade:wave
