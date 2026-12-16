@@ -1,0 +1,12 @@
+dodo:-
+stade:wave
+personne:-
+comm_yanis:-
+votea:-
+comm_nat:-
+programme:-
+prochain:-
+caisse:-
+vote:-
+tague:-
+stade:wave
