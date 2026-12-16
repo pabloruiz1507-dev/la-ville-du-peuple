@@ -1,0 +1,19 @@
+Type : HISTOIRE — numéro 26 (soir du Jour 27, mercredi 16/12/2026, vidéo de 20h00). Tâche automatique de 18h23. PUBLIÉ (programmé).
+Habitants : 352 (compteur gardé). Interface : JOUR 27. Commentaires : aucun nouveau fichier → improvisation.
+Ce qui s'est passé : le postier a livré la lettre n°12 « au chalet du Père Noël, évidemment » (marché de Noël). 22h, chalet fermé, cheminée
+qui fume ; le maire entre par la fenêtre. Lettre 12 ouverte et VIDE (plus de clé). Costume de Père Noël + bottes taille 46 ; boîte de
+mouchoirs presque vide (quelqu'un éternue) ; indices : bonbon rose (Arsène), pelote de laine rouge (Madame A), tasse « Meilleur papa du
+monde » (banquier, 6 enfants). Talkie dans le costume : LULU « Chef ? Le maire est dans le chalet ! » — chef : « Laisse-le chercher.
+À minuit, il comprendra… ou presque. » Minuit : le MANÈGE s'allume tout seul, sur 3 chevaux 3 masques (banquier, Madame A, Arsène) ;
+haut-parleurs du karaoké : « Devine lequel est moi. Tu as jusqu'au 24. » ATCHOUM : le détecteur sonne DANS LE CHALET que le maire vient de quitter.
+Vote : qui est le chef ? A le banquier / B Madame A / C Arsène (même vote que Jour 27 → Jour 28 compte les deux).
+Fils ouverts : identité du CHEF (caché dans le chalet ? 4e cheval vide du manège) ; 12e clé toujours chez le chef ; menace 24/12 minuit ;
+Lulu travaille pour le chef ; « plus que 8 jours ».
+Voix : clonée qwen charon, 21 lignes, 238 mots, 94 s (789 s de calcul). Vidéo histoire26_dyn 88,1 s. SHAKE="atchoum" BANDEAU="Chef".
+Dynamiser --hook "QUI A VIDE\nLA LETTRE 12 ?" --cta "COMMENTE A, B OU C" --cta2 "TAGUE TON ENQUETEUR" --teaser "ATTENDS MINUIT...". Images vérifiées, fin silencieuse (-91 dB).
+Décors : outils/draw_hist26.py (réutilisables : masque_tete(banquier/madame_a/arsene), chalet_pn, costume_pn, boite_mouchoirs, tasse_papa, postier).
+Fichiers dans git : branche claude/project-thread-vmx99r (episodes/histoire26.mp4, episodes_txt/hist26/, outils/ = kit complet + draw_hist26).
+Hébergement : https://raw.githubusercontent.com/pabloruiz1507-dev/la-ville-du-peuple/851565249127f70d2b5452a1ad9d1baa86ebde8b/episodes/histoire26.mp4 (200 OK)
+Publication : TikTok programmé le 16/12/2026 à 20h00 (Metricool post 471563292).
+Planner : https://app.metricool.com/planner/calendar?blogId=8039635&openWithPostUuid=-1661494914345578801
+Instagram : à publier par l'utilisateur avec la vidéo raw ci-dessus + legende.txt.
