@@ -1,0 +1,11 @@
+debout:-
+stade:wave
+voteb:-
+genoux:-
+infirm:-
+lits:-
+prochain:-
+recette:-
+vote:-
+tague:-
+stade:wave
