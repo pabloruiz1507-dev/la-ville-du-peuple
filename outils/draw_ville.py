@@ -223,6 +223,7 @@ BATIMENTS=[
     ("MARCHÉ NOËL",-14,-1,3,2,(200,80,70),25),
     ("PATINOIRE",-17,-5,3,2,(180,230,255),26),
     ("POSTE",-17,-1,3,2,(255,215,70),26),
+    ("MANÈGE",12,-1,2,2,(255,170,200),27),
 ]
 def scene_plan():
     n=HAB; jour=int(os.environ.get('JOUR','99'))
