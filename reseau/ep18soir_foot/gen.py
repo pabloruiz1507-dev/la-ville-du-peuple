@@ -26,7 +26,7 @@ C={
   "recette":K("DEMAIN",["75 SPECTATEURS × 5 EUROS","= 375 EUROS"],"1 ABONNÉ = 1 SPECTATEUR","stade"),
   "vote":V("PAS DE BOL"),"tague":T("QUI N'A JAMAIS","DE BOL")}},
  "zero:- stade:wave comm_jor:- comm_boy:- plan:- comm_yanis:- espion:- prochain:- chat:- recette:- vote:- tague:-"),
-"sieste":("olympique.de.la.sieste",26,{"prochain":["DEMAIN SOIR · CHEZ PAS DE BOL","as.pas.de.bol"],
+"sieste":("olympique.de.la.sieste",26,{"prochain":["DEMAIN · CHEZ PAS DE BOL","as.pas.de.bol"],
  "comms":{"comm_yanis":["x_yanis.dz_x","ON VA GAGNER","VIVE LA SIESTE","(CHEZ PAS DE BOL)"]},
  "cartes":{"gardien":K("DEMAIN",["LE GARDIEN","S'ENDORT EN 1ER"],"VOUS L'AVEZ VOTÉ","nuit"),
   "votea":K("VOTE A · 2 VOIX",["YANIS + NAT","CHOISISSENT THÉO"],"NOTRE GARDIEN","stade"),
