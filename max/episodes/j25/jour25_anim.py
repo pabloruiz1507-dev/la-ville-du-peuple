@@ -4,7 +4,7 @@ import anim
 from decors import rayons2, _defs
 
 ICI = os.path.dirname(os.path.abspath(__file__))
-TRAVAIL = "/tmp/max_rendu_j24"
+TRAVAIL = "/tmp/max_rendu_j25"
 shutil.rmtree(TRAVAIL, ignore_errors=True)
 
 
@@ -79,67 +79,94 @@ def skis_epaule():
     return s
 
 
+
+def ligne_arrivee():
+    """Banderole d'arrivée ARRIVÉE (premier plan, en haut)."""
+    s = '<rect x="60" y="560" width="22" height="700" fill="#1b1b1f"/><rect x="998" y="560" width="22" height="700" fill="#1b1b1f"/>'
+    s += '<rect x="60" y="560" width="960" height="110" fill="#E8343A" stroke="#1b1b1f" stroke-width="8"/>'
+    s += '<text x="540" y="640" text-anchor="middle" font-family="Anton" font-size="78" fill="#fff" stroke="#1b1b1f" stroke-width="3">ARRIVÉE</text>'
+    for i in range(12):
+        s += f'<rect x="{60+i*80}" y="1500" width="40" height="40" fill="#1b1b1f"/><rect x="{100+i*80}" y="1540" width="40" height="40" fill="#1b1b1f"/>'
+    return s
+
+
 CHOIX = ('<div style="position:absolute;left:70px;right:70px;top:330px;background:#16161c;border:7px solid #F7C52B;border-radius:30px;padding:22px 30px;color:#fff;text-align:center">'
-         '<div style="font-family:Anton;font-size:62px;color:#B8F51F">B 🟢 COMBINAISON FLUO</div>'
-         '<div style="font-family:Nunito;font-weight:900;font-size:40px;margin-top:6px">0 commentaire hier : on a pris le plus drôle 😅</div></div>')
-BUDGET = tampon("💰 29 € − 10 € = 19 €", "#2E7D32", 640, 3, 64)
-FLUO = tampon("🟢 VISIBLE DE L'ESPACE", "#5B9E0F", 330, -3, 70)
-MUSEE = tampon("🪵 SKIS DE 1964", "#B5652E", 330, 3, 72)
-DEFI = tampon("⚫ PISTE NOIRE · DEMAIN", "#1b1b1f", 330, -3, 66)
-PARI = tampon("LE PERDANT PORTE LA COMBI 🟢", "#E8343A", 470, 3, 52)
-SOS = tampon("🚁 « BALISE DE DÉTRESSE ? »", "#E8343A", 330, -3, 62)
+         '<div style="font-family:Anton;font-size:62px;color:#4FC3F7">B 🎿 COURS AVEC UN MONITEUR</div>'
+         '<div style="font-family:Nunito;font-weight:900;font-size:40px;margin-top:6px">merci @lagneaux_arthur07 💛</div></div>')
+BUDGET = tampon("💰 34 € + 1 € − 15 € = 20 €", "#2E7D32", 640, 3, 60)
+MONITEUR = tampon("🎿 MONITEUR MOMO", "#4FC3F7", 330, -3, 72)
+OEUF = tampon("🥚 LA POSITION DE L'ŒUF", "#F7C52B", 330, 3, 66)
+DEPART = tampon("⚫ PISTE NOIRE · DÉPART", "#1b1b1f", 330, -3, 66)
+AILERON = tampon("🍌 BANANE = AILERON", "#E8343A", 330, 3, 70)
+PHOTO = tampon("📸 PHOTO-FINISH", "#1b1b1f", 300, -3, 70)
+GAGNE = tampon("🏆 MAX GAGNE !", "#2E7D32", 440, 3, 76)
+KYFLUO = tampon("🟢 KYLIAN EN COMBI FLUO", "#5B9E0F", 300, -3, 60)
+FLAMBEAUX = tampon("🔥 CE SOIR : DESCENTE AUX FLAMBEAUX", "#E8343A", 330, 3, 50)
 
 
 def opt(e, t, prix):
     return (f'<div style="display:flex;align-items:center;gap:22px;margin:12px 0"><span style="font-size:72px">{e}</span>'
             f'<span style="flex:1;font-family:Anton;font-size:44px">{t}</span><span style="font-family:Anton;background:#F7C52B;color:#1b1b1f;border-radius:14px;padding:0 18px;font-size:54px">{prix}</span></div>')
 VOTE = ('<div style="position:absolute;left:60px;right:60px;top:400px;background:#16161c;border:7px solid #F7C52B;border-radius:34px;padding:22px 36px;color:#fff">'
-        '<div style="text-align:center;font-family:Anton;font-size:50px;color:#F7C52B;margin-bottom:6px">19 € · LA COURSE CONTRE KYLIAN</div>'
-        + opt("A", "⚫ FONCER SUR LES SKIS DE MAMIE", "0 €") + opt("B", "🎿 COURS AVEC UN MONITEUR", "15 €") + opt("C", "👵 FAIRE VENIR MAMIE (CAR)", "8 €")
+        '<div style="text-align:center;font-family:Anton;font-size:50px;color:#F7C52B;margin-bottom:6px">20 € · LA SOIRÉE AUX FLAMBEAUX</div>'
+        + opt("A", "🔥 FLAMBEAU DORÉ POUR INÈS", "6 €") + opt("B", "☕ CHOCOLAT AU CHALET", "8 €") + opt("C", "🤝 INVITER KYLIAN (LA PAIX)", "0 €")
         + '<div style="text-align:center;font-family:Nunito;font-weight:900;font-size:42px;color:#F7C52B;margin-top:8px">commente A, B ou C 👇</div></div>')
 
 MS = dict(type="max", cheveux="star", monosourcil=False, boutons=2, odeur=False, tenue="fluo", brille=True)
 plans = [
     # 1. accroche
-    dict(bg=lambda: rayons2("#3F8A12", "#245A08"), cam=(1.0, 1.1, 540, 1000), bandeau="JOUR 24", intro=0.2,
-         titre=('LA COMBI<br>QUI SE VOIT DE <span class="r">L\'ESPACE</span>', 0.0, 3.0),
-         persos={"max": dict(MS, x=540, y=1000, s=1.0, expr="joie")},
-         lignes=[("narr", "Max arrive au ski habillé comme un surligneur géant !", {"nosub": True}),
-                 ("max", "Avec ça, Inès ne pourra jamais me perdre de vue !", {"geste": {"max": "pouce"}})]),
-    # 2. le choix + budget
-    dict(bg=lambda: rayons2("#5B2A86", "#3A1A5C"), cam=(1.0, 1.06, 540, 1000),
+    dict(bg=lambda: rayons2("#1b1b1f", "#3A3A44"), cam=(1.0, 1.1, 540, 1000), bandeau="JOUR 25", intro=0.2,
+         titre=('LA COURSE SUR<br>LA PISTE <span class="r">NOIRE</span>', 0.0, 3.0),
+         persos={"max": dict(MS, x=540, y=1000, s=1.0, expr="peur")},
+         lignes=[("narr", "Course sur la piste noire contre le champion, et le perdant porte la combinaison fluo !", {"nosub": True}),
+                 ("max", "Moi, je sais seulement faire la pizza, c'est fichu !", {})]),
+    # 2. choix + budget
+    dict(bg=lambda: rayons2("#2E5BB0", "#1E3C7A"), cam=(1.0, 1.06, 540, 1000),
          persos={"max": dict(MS, x=540, y=1000, s=1.0, expr="fier")},
-         lignes=[("narr", "Personne n'a commenté hier, alors on a pris le plus drôle, la combinaison fluo !", {"ov": [CHOIX]}),
-                 ("narr", "Dix euros, il reste dix-neuf euros dans la tirelire, et les skis de Mamie.", {"ov": [BUDGET], "hud": (19, 100), "float": "-10 €"})]),
-    # 3. arrivée à la station, Inès
-    dict(bg=lambda: station(car=True), fg=skis_epaule(), cam=(1.0, 1.08, 540, 1000),
+         lignes=[("narr", "Vous avez choisi B, un cours avec un moniteur, merci Arthur !", {"ov": [CHOIX], "hud": (35, 100), "float": "+1 €"}),
+                 ("narr", "Un nouvel abonné, plus un euro, moins quinze pour le moniteur, il reste vingt euros.", {"ov": [BUDGET], "hud": (20, 100), "float": "-15 €"})]),
+    # 3. moniteur Momo
+    dict(bg=station, fg=skis_epaule(), cam=(1.0, 1.08, 540, 1000),
+         persos={"max": dict(MS, x=300, y=1060, s=0.8, expr="choc", regard=12),
+                 "momo": dict(type="momo", x=1500, y=1060, s=0.8, expr="joie", regard=-12)},
+         lignes=[("narr", "Et le moniteur, surprise, c'est Momo, coiffeur l'été, moniteur l'hiver !", {"ov": [MONITEUR], "move": {"momo": (790, 1060, 0.8)}}),
+                 ("momo", "Mon garçon, oublie la pizza, aujourd'hui on fait l'œuf !", {"ov": [OEUF], "geste": {"momo": "explique"}}),
+                 ("max", "L'œuf, comme le petit déjeuner de Mamie ?", {"expr": {"max": "gene"}}),
+                 ("momo", "Tu te plies en deux, et ta banane devient un aileron de course !", {"ov": [AILERON], "expr": {"max": "determine"}})]),
+    # 4. départ
+    dict(bg=station, cam=(1.0, 1.1, 560, 1000),
+         persos={"max": dict(MS, x=250, y=1060, s=0.76, expr="peur", regard=12),
+                 "ines": dict(type="ines", x=540, y=1090, s=0.72, expr="joie", regard=12),
+                 "kylian": dict(type="kylian", x=830, y=1060, s=0.78, expr="frime", regard=-12)},
+         lignes=[("narr", "Midi, sommet de la piste noire, Inès donne le départ.", {"ov": [DEPART]}),
+                 ("ines", "Trois, deux, un, partez, et que le meilleur gagne !", {"geste": {"ines": "hourra"}}),
+                 ("kylian", "Profite de la vue, tu ne me reverras qu'en bas !", {"expr": {"max": "determine"}})]),
+    # 5. la course
+    dict(bg=station, cam=(1.05, 1.2, 540, 1000),
+         persos={"kylian": dict(type="kylian", x=700, y=1080, s=0.78, expr="joie", regard=-12),
+                 "max": dict(MS, x=-300, y=1080, s=0.78, expr="determine", regard=12)},
+         lignes=[("narr", "Kylian file devant, mais Max fait l'œuf, et sa banane laquée fend le vent !", {"ov": [AILERON], "move": {"max": (330, 1080, 0.78)}}),
+                 ("max", "Je ne sais pas freiner, mais je vais très très vite !", {"expr": {"max": "choc"}, "move": {"max": (600, 1080, 0.82), "kylian": (900, 1080, 0.78)}}),
+                 ("kylian", "C'est impossible, il me double avec ses skis de musée !", {"expr": {"kylian": "choc"}, "move": {"max": (820, 1080, 0.85)}})]),
+    # 6. photo-finish
+    dict(bg=station, fg=ligne_arrivee(), cam=(1.0, 1.08, 540, 1000),
+         persos={"max": dict(MS, x=330, y=1080, s=0.8, expr="joie", regard=12),
+                 "kylian": dict(type="kylian", x=760, y=1080, s=0.8, expr="choc", regard=-12)},
+         lignes=[("narr", "Photo-finish, la banane de Max passe la ligne avant le nez de Kylian !", {"ov": [PHOTO, GAGNE], "geste": {"max": "hourra"}}),
+                 ("kylian", "Bon, d'accord, mais le vert fluo, ça ne va pas avec mes yeux !", {"ov": [KYFLUO], "expr": {"kylian": "colere"}}),
+                 ("max", "Mamie, tes skis de 1964 viennent de battre un champion !", {"ov": [KYFLUO], "geste": {"max": "pouce"}})]),
+    # 7. Inès + cliffhanger
+    dict(bg=station, cam=(1.0, 1.1, 540, 1000),
          persos={"max": dict(MS, x=330, y=1060, s=0.8, expr="joie", regard=12),
-                 "ines": dict(type="ines", x=780, y=1060, s=0.8, expr="rire", regard=-12)},
-         lignes=[("narr", "Sept heures, le car arrive à la station, et Inès l'attend déjà.", {}),
-                 ("ines", "Max, je t'ai repéré depuis le car, tu brilles comme un sapin de Noël !", {"ov": [FLUO]}),
-                 ("max", "C'est exprès, je suis une décoration de Noël vivante !", {"ov": [FLUO], "expr": {"max": "fier"}})]),
-    # 4. Kylian
-    dict(bg=station, cam=(1.0, 1.1, 600, 1000),
-         persos={"max": dict(MS, x=260, y=1060, s=0.78, expr="gene", regard=12),
-                 "ines": dict(type="ines", x=540, y=1090, s=0.72, expr="neutre", regard=12),
-                 "kylian": dict(type="kylian", x=1500, y=1060, s=0.8, expr="frime", regard=-12)},
-         lignes=[("narr", "Mais voilà Kylian, le champion, en combinaison de pro.", {"move": {"kylian": (830, 1060, 0.8)}}),
-                 ("kylian", "Des skis en bois, tu les as volés dans un musée ou quoi ?", {"ov": [MUSEE], "expr": {"max": "choc", "kylian": "frime"}}),
-                 ("max", "Non, ce sont les skis de ma grand-mère, championne du quartier !", {"ov": [MUSEE], "expr": {"max": "determine"}}),
-                 ("kylian", "Alors demain, course sur la piste noire, et le perdant porte ta combinaison fluo !", {"ov": [DEFI, PARI], "expr": {"kylian": "joie", "max": "peur"}})]),
-    # 5. gag + cliffhanger
-    dict(bg=lambda: station(helico=True), cam=(1.05, 1.15, 560, 1000),
-         persos={"max": dict(MS, x=330, y=1080, s=0.8, expr="choc", regard=12),
-                 "ines": dict(type="ines", x=760, y=1080, s=0.8, expr="joie", regard=-12)},
-         lignes=[("narr", "Même l'hélicoptère de secours prend Max pour une balise de détresse.", {"ov": [SOS]}),
-                 ("ines", "Moi, je trouve ça mignon, je viendrai t'encourager demain !", {"expr": {"max": "joie"}}),
-                 ("max", "La piste noire, mais moi, je sais juste faire la pizza !", {"expr": {"max": "peur"}})]),
-    # 6. vote
-    dict(bg=lambda: rayons2("#2E5BB0", "#1E3C7A"), cam=(1.0, 1.03, 540, 900), sub_y=1080,
+                 "ines": dict(type="ines", x=770, y=1060, s=0.8, expr="rire", regard=-12)},
+         lignes=[("ines", "Bravo Max, ce soir il y a une descente aux flambeaux, tu viens avec moi ?", {"ov": [FLAMBEAUX]}),
+                 ("max", "Oui, mais cette fois, je descends tout doucement !", {"ov": [FLAMBEAUX], "expr": {"max": "fier"}})]),
+    # 8. vote
+    dict(bg=lambda: rayons2("#B0452E", "#7A2A1E"), cam=(1.0, 1.03, 540, 900), sub_y=1080,
          persos={"max": dict(MS, x=540, y=1380, s=0.5, expr="determine")},
-         lignes=[("narr", "Max a dix-neuf euros pour battre Kylian, commente A, B ou C !", {"ov": [VOTE]}),
-                 ("max", "Aidez-moi, je ne veux pas finir en sapin fluo devant Inès !", {"ov": [VOTE], "geste": {"max": "coucou"}}),
+         lignes=[("narr", "Max a vingt euros pour la soirée aux flambeaux, commente A, B ou C !", {"ov": [VOTE]}),
+                 ("max", "Votez vite, c'est peut-être le plus beau soir de ma vie !", {"ov": [VOTE], "geste": {"max": "coucou"}}),
                  ("narr", "Abonne-toi pour donner un euro à Max, et tague un pote !", {"ov": [VOTE], "pause": 0.5})]),
 ]
 
-anim.construire(plans, os.path.join(ICI, "jour24.mp4"), hud0=(24, 29, 100), pill="JOUR 24 · VOUS AVEZ CHOISI B", travail=TRAVAIL)
+anim.construire(plans, os.path.join(ICI, "jour25.mp4"), hud0=(25, 34, 100), pill="JOUR 25 · VOUS AVEZ CHOISI B", travail=TRAVAIL)
