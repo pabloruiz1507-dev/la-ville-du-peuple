@@ -1,0 +1,13 @@
+victoire:-
+stade:wave
+but1:-
+but2:-
+but3:-
+but4:-
+but5:-
+but6:-
+classement:-
+recette:-
+vote:-
+tague:-
+stade:wave
