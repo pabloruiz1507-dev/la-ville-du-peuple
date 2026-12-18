@@ -225,6 +225,7 @@ BATIMENTS=[
     ("POSTE",-17,-1,3,2,(255,215,70),26),
     ("MANÈGE",12,-1,2,2,(255,170,200),27),
     ("MÉDECIN",12,-9,3,2,(235,250,240),28),
+    ("BIBLIOTHÈQUE",12,-13,3,2,(190,150,110),29),
 ]
 def scene_plan():
     n=HAB; jour=int(os.environ.get('JOUR','99'))
