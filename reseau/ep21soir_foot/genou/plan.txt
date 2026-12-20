@@ -1,0 +1,12 @@
+gardien:-
+stade:wave
+but1:-
+tremble:-
+corner:-
+but2:-
+votec:-
+classement:-
+recette:-
+vote:-
+tague:-
+stade:wave
