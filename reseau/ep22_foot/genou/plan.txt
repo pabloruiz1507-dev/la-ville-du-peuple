@@ -1,0 +1,12 @@
+penalty:-
+stade:wave
+votes:-
+comm_oyan:-
+comm_raph:-
+teteor:-
+lit:-
+choc:-
+prochain:-
+vote:-
+tague:-
+stade:happy
