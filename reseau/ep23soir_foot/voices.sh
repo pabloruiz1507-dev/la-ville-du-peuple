@@ -1,0 +1,10 @@
+#!/bin/bash
+export SSL_CERT_FILE=$HOME/.ccr/ca-bundle.crt REQUESTS_CA_BUNDLE=$HOME/.ccr/ca-bundle.crt
+until /tmp/qwv/bin/python -c "import qwen_tts,faster_whisper" 2>/dev/null; do sleep 15; done
+echo "start $(date +%T)" >> /tmp/w/voices.done
+for p in "real real" "sieste sieste" "genou genou" "pasdebol pasdebol"; do set -- $p
+  for t in 1 2; do
+    /tmp/qwv/bin/python /tmp/voix_clone/voix_clone.py /tmp/w/ep/$1/ qwen $2 > /tmp/w/voix_$1.log 2>&1 </dev/null && [ -s /tmp/w/ep/$1/voix.mp3 ] && { echo "$1 OK $(date +%T)" >> /tmp/w/voices.done; break; }
+    echo "$1 FAIL $t $(date +%T)" >> /tmp/w/voices.done
+  done
+done
