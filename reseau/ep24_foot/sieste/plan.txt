@@ -1,0 +1,11 @@
+premiers:-
+stade:wave
+finale:-
+comm_nat:-
+comm_yanis:-
+buteurs:-
+comm_fan:-
+prochain:-
+vote:-
+tague:-
+stade:happy
