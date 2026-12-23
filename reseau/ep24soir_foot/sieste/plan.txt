@@ -1,0 +1,10 @@
+vote_a:-
+stade:wave
+comm_nat:-
+comm_yanis:-
+prochain:-
+classement:-
+finale:-
+vote:-
+tague:-
+stade:happy
