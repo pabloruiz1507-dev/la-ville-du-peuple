@@ -230,6 +230,7 @@ BATIMENTS=[
     ("FORGE",-17,5,3,2,(120,110,110),31),
     ("BOUCHERIE",-14,3,3,2,(240,140,140),32),
     ("CHAUSSURES",12,3,3,2,(240,170,220),33),
+    ("PHARMACIE",-14,5,3,2,(150,230,170),34),
 ]
 def scene_plan():
     n=HAB; jour=int(os.environ.get('JOUR','99'))
