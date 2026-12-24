@@ -1,6 +1,6 @@
 import json,os,subprocess,sys
 W='/tmp/w'; FONT=W+'/LuckiestGuy.ttf'
-G=[{"min":45,"club":"real.madrimanche","num":21,"nom":"loris.gaba","txt":"LORIS EN CONTRE !"},
+G=[{"min":45,"club":"real.madrimanche","num":21,"nom":"loris.gaba","txt":"LORIS !"},
    {"min":61,"club":"fc.genou.en.vrac","num":5,"nom":"oyan_fp","txt":"OYAN !"},
    {"min":70,"club":"fc.genou.en.vrac","num":7,"nom":"goat_rayan_10","txt":"RAYAN !"},
    {"min":75,"club":"fc.genou.en.vrac","num":6,"nom":"jerem64160","txt":"LE GARDIEN !"}]
