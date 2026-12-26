@@ -1,0 +1,10 @@
+numero:-
+stade:wave
+score:-
+toit:-
+tirage:-
+boy:-
+steph:-
+prochain:-
+vote:-
+tague:-
