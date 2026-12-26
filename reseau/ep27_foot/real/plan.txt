@@ -1,0 +1,10 @@
+detections:-
+stade:wave
+personne:-
+trois:-
+penaltys:-
+saucisse:-
+boue:-
+finale:-
+vote:-
+tague:-
