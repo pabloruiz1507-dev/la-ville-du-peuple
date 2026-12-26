@@ -1,0 +1,20 @@
+Type : JOUR — numéro 37 (samedi 26/12/2026, vidéo de 12h00). Tâche automatique de 10h23. PUBLIÉ (programmé).
+Habitants : 352 (compteur gardé ; Metricool TikTok followers = 0). Commentaires : aucun nouveau fichier → improvisation (votes « vrai chéri » et « marié 46 » laissés ouverts).
+Ce qui s'est passé : le maire grimpe sur la statue de Mireille (échelle), récupère son écharpe GELÉE. De nouveau maire ; décret n°1 : interdit d'écrire au stylo bleu.
+Caisse 4 840 + 3 520 = 8 360. Construit : PARLOIR 800 (prison, vitre + téléphones), DÉTECTEUR D'ATCHOUM 600 (« atchoum-o-mètre », sonne sur le maire = farine),
+MUSÉE DES INDICES 2 500 (couronne, enveloppes, film) → RESTE 4 460 €.
+Au parloir, Alphonse ouvre l'enveloppe fermée : 13e clé de la mairie + photo du mariage EN COULEUR : marié = bottes 46 + cravate rouge brodée d'un grand A (tête hors cadre).
+Banquier en pyjama : « Ma cravate de mariage ! A comme… Amour ! » — Alphonse : « Ou A comme… Alphonse. » Police + gendarmes se disputent le carnet.
+Lulu : la couronne a disparu du musée ; mot au stylo bleu « Ce soir, minuit, au cinéma. Venez tous les deux. M. »
+Vote : qui a dit oui à Mireille ? A banquier / B Alphonse / C les deux jumeaux, chacun son tour.
+Fils ouverts : Histoire 36 ce soir = minuit au cinéma, banquier + Alphonse convoqués par M. (Mireille ?) ; qui a écrit au stylo bleu malgré le décret ; 13e clé maintenant chez Alphonse ;
+qui éternue (le détecteur existe maintenant) ; montre « pour le futur maire » ; sirop « pour Mireille et pour A. ».
+Voix : clonée qwen charon, 23 lignes, 262 mots, 98,2 s (971 s). Vidéo jour37_dyn 91,9 s. SHAKE="atchoum" BANDEAU="Alphonse." (ligne 17).
+Dynamiser --hook "A COMME AMOUR...\nOU A COMME ALPHONSE ?" --cta "COMMENTE A, B OU C" --cta2 "TAGUE TON ENQUETEUR" --teaser "ATTENDS LA CRAVATE...". Images vérifiées, fin silencieuse (-91 dB).
+GOTCHA : régénérer ui.png avec JOUR=37 HABITANTS=352 dans l'env (sinon « JOUR 1 / HABITANTS : 0 »).
+Décors : outils/draw_jour37.py (réutilisables : echelle, parloir, detecteur_atchoum, musee, photo_mariage, cravate_a, carnet) ; draw_ville.py + PARLOIR (-17,7) et MUSÉE (12,7), jour 37.
+Fichiers dans git : branche claude/project-thread-jdxg9m (blc2fz + episodes/jour37.mp4, episodes_txt/ep37/, outils/draw_jour37.py + draw_ville.py).
+Hébergement : https://raw.githubusercontent.com/pabloruiz1507-dev/la-ville-du-peuple/03305d3ed12d6013c626495c3cd5424576fc93de/episodes/jour37.mp4 (200 OK)
+Publication : TikTok programmé le 26/12/2026 à 12h00 (Metricool post 486550301).
+Planner : https://app.metricool.com/planner/calendar?blogId=8039635&openWithPostUuid=-4620106530485614429
+Instagram : à publier par l'utilisateur avec la vidéo raw ci-dessus + legende.txt.
