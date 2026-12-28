@@ -13,7 +13,7 @@ C={
   "vote":P("1 - 0","2 - 2","3 - 1 POUR NOUS","TON SCORE EXACT ?"),
   "tague":T("QUI A LES GENOUX","EN VRAC")}},
  "soir:- stade:wave comm_benji:- bus:- debout:- recette:- cage:- vote:- prochain:- tague:-",
- dict(SHAKE="sept A",BANDEAU="Trente-six spectateurs",HOOK="1ER MATCH CE SOIR !",CTA="TON SCORE : A, B OU C ?",CTA2="TAGUE UN POTE QUI A LES GENOUX EN VRAC",TEASER="ATTENDS LA COUPE...")),
+ dict(SHAKE="sept A",BANDEAU="Et la coupe",HOOK="1ER MATCH CE SOIR !",CTA="TON SCORE : A, B OU C ?",CTA2="TAGUE UN POTE QUI A LES GENOUX EN VRAC",TEASER="ATTENDS LA COUPE...")),
 "sieste":("olympique.de.la.sieste",25,{"prochain":["CE SOIR · SAISON 3","as.pas.de.bol"],
  "comms":{"comm_nat":["natgito4","A","LA SIESTE GAGNE",""],
           "comm_elk":["nz.elk","C","JE MARQUE PUIS JE DORS",""]},
@@ -23,7 +23,7 @@ C={
   "vote":P("1 - 0 POUR NOUS","2 - 2","0 - 0, TOUT LE MONDE DORT","TON SCORE EXACT ?"),
   "tague":T("QUI DORT","PARTOUT")}},
  "elk:- stade:wave comm_nat:- comm_elk:- oreiller:- toit:- recette:- vote:- prochain:- tague:-",
- dict(SHAKE="Pendant le match",BANDEAU="Vingt-cinq spectateurs",HOOK="ELK VA MARQUER...",CTA="TON SCORE : A, B OU C ?",CTA2="TAGUE UN POTE QUI DORT PARTOUT",TEASER="ATTENDS L'OREILLER...")),
+ dict(SHAKE="Pendant le match",BANDEAU="Ce soir, on joue chez",HOOK="ELK VA MARQUER...",CTA="TON SCORE : A, B OU C ?",CTA2="TAGUE UN POTE QUI DORT PARTOUT",TEASER="ATTENDS L'OREILLER...")),
 "pasdebol":("as.pas.de.bol",73,{"prochain":["CE SOIR · SAISON 3","olympique.de.la.sieste"],
  "comms":{"comm_boy":["boylitlleking","A ... ET NUMÉRO 8","STP",""],
           "comm_steph":["st_ephane7341","C JORMICHE","C'EST LE GOAT",""]},
@@ -33,7 +33,7 @@ C={
   "vote":P("2 - 1 POUR NOUS","1 - 1","0 - 1, PAS DE BOL","TON SCORE EXACT ?"),
   "tague":T("QUI N'A JAMAIS","DE BOL")}},
  "huit:- stade:wave comm_boy:- comm_steph:- feutre:- plan:- recette:- vote:- prochain:- tague:-",
- dict(SHAKE="au feutre",BANDEAU="Soixante-treize spectateurs",HOOK="IL VEUT LE 8 !",CTA="TON SCORE : A, B OU C ?",CTA2="TAGUE UN POTE QUI N'A JAMAIS DE BOL",TEASER="ATTENDS LE FEUTRE...")),
+ dict(SHAKE="au feutre",BANDEAU="Le plan :",HOOK="IL VEUT LE 8 !",CTA="TON SCORE : A, B OU C ?",CTA2="TAGUE UN POTE QUI N'A JAMAIS DE BOL",TEASER="ATTENDS LE FEUTRE...")),
 "real":("real.madrimanche",78,{"prochain":["CE SOIR · SAISON 3","fc.genou.en.vrac"],
  "comms":{"comm_noah":["noah.maury.792","A : LE REAL GAGNE","C : SARR MARQUE",""]},
  "cartes":{"lundi":K("CE SOIR",["LUNDI ?","NON : DIMANCHE"],"DÉCRET DU PRÉSIDENT","nuit"),
@@ -43,7 +43,7 @@ C={
   "vote":P("1 - 0, BUT DE SARR","0 - 0, LE BUS TIENT","0 - 3, PAS DE DIMANCHE","TON SCORE EXACT ?"),
   "tague":T("QUI NE JOUE","QUE LE DIMANCHE")}},
  "lundi:- stade:wave comm_noah:- bus:- lunettes:- genou:- recette:- vote:- prochain:- tague:-",
- dict(SHAKE="Même de nuit",BANDEAU="Soixante-dix-huit spectateurs",HOOK="LUNDI = DIMANCHE ?!",CTA="TON SCORE : A, B OU C ?",CTA2="TAGUE UN POTE QUI NE JOUE QUE LE DIMANCHE",TEASER="ATTENDS LE PLAN...")),
+ dict(SHAKE="Même de nuit",BANDEAU="En face, le Genou",HOOK="LUNDI = DIMANCHE ?!",CTA="TON SCORE : A, B OU C ?",CTA2="TAGUE UN POTE QUI NE JOUE QUE LE DIMANCHE",TEASER="ATTENDS LE PLAN...")),
 }
 BASE={"dom":"x","ext_":"y","score":[0,0],"buts":[],"spectateurs":0,"classement":[]}
 for d in sys.argv[1:]:
