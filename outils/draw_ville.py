@@ -236,6 +236,7 @@ BATIMENTS=[
     ("CINÉMA",-14,7,3,2,(170,130,210),36),
     ("PARLOIR",-17,7,3,2,(150,155,170),37),
     ("MUSÉE",12,7,3,2,(235,230,215),37),
+    ("EXPERT ÉCRITURE",-14,9,3,2,(200,215,255),39),
 ]
 def scene_plan():
     n=HAB; jour=int(os.environ.get('JOUR','99'))
