@@ -1,6 +1,7 @@
 # Ville qui grandit (réutilisable d'un jour à l'autre). usage: JOUR=N HABITANTS=N python3 draw_ville.py SCENES_DIR/ [noms...]
 # Éléments réutilisables : grande_roue(), auto_tamponneuse(), stand_barbe(), coffre(), billet(), batiment_banque(), facade_pmu(),
 # plan de la ville (scene_plan) avec la liste CUMULATIVE des bâtiments publics BATIMENTS (ajouter les nouveaux chaque jour).
+# Jour 40 (29/12) : école, piste de danse ; scènes dans draw_jour40.py.
 # Jour 37 (26/12) : parloir, musée des indices ; scènes dans draw_jour37.py.
 # Jour 26 (15/12) : patinoire, poste (+ cadenas cellule) ; scènes dans draw_jour26.py.
 # Jour 25 (14/12) : garderie, marché de Noël ; scènes dans draw_jour25.py.
@@ -237,6 +238,8 @@ BATIMENTS=[
     ("PARLOIR",-17,7,3,2,(150,155,170),37),
     ("MUSÉE",12,7,3,2,(235,230,215),37),
     ("EXPERT ÉCRITURE",-14,9,3,2,(200,215,255),39),
+    ("ÉCOLE",-17,9,3,2,(245,215,170),40),
+    ("PISTE DE DANSE",12,9,3,2,(255,150,200),40),
 ]
 def scene_plan():
     n=HAB; jour=int(os.environ.get('JOUR','99'))
