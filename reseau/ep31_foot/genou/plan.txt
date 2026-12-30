@@ -1,0 +1,10 @@
+choc:-
+stade:wave
+comm_cherki:-
+comm_jerem:-
+oreiller:-
+cage:-
+recette:-
+vote:-
+prochain:-
+tague:-
