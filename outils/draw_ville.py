@@ -240,6 +240,8 @@ BATIMENTS=[
     ("EXPERT ÉCRITURE",-14,9,3,2,(200,215,255),39),
     ("ÉCOLE",-17,9,3,2,(245,215,170),40),
     ("PISTE DE DANSE",12,9,3,2,(255,150,200),40),
+    ("BANQUET",-14,11,3,2,(240,170,60),41),
+    ("ARCHE FLEURS",12,11,3,2,(255,190,210),41),
 ]
 def scene_plan():
     n=HAB; jour=int(os.environ.get('JOUR','99'))
