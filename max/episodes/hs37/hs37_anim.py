@@ -1,4 +1,4 @@
-# HORS-SÉRIE 36 (perte) : « La tombola truquée » — Ginette vend 5 tickets à Max, le gros lot = dîner avec Robert, tous les papiers portent le n°7
+# HORS-SÉRIE 37 (gain) : « Le béret envolé » — tempête, le béret de Robert coincé en haut du lampadaire, Kylian glisse, la banane de Max le récupère, +7 €
 import sys, os, shutil
 sys.path.insert(0, "/tmp/maxw/outils")
 import anim, persos
@@ -7,7 +7,7 @@ from decors import rayons2, salon2, parc2
 import random
 
 ICI = os.path.dirname(os.path.abspath(__file__))
-TRAVAIL = "/tmp/max_rendu_hs36"
+TRAVAIL = "/tmp/max_rendu_hs37"
 shutil.rmtree(TRAVAIL, ignore_errors=True)
 
 _img = anim.image
@@ -105,6 +105,21 @@ def neige():
     return s
 
 
+def lampadaire(beret=True):
+    """Lampadaire du club (fond, au centre) avec le béret rouge accroché en haut."""
+    s = ('<rect x="522" y="560" width="36" height="1000" fill="#2E3440" stroke="#1b1b1f" stroke-width="8"/>'
+         '<path d="M470 560 L610 560 L585 500 L495 500 Z" fill="#3B4252" stroke="#1b1b1f" stroke-width="8"/>'
+         '<ellipse cx="540" cy="575" rx="70" ry="18" fill="#FFE9A0" opacity=".8"/><circle cx="540" cy="600" r="120" fill="#FFE9A0" opacity=".18"/>')
+    if beret:
+        s += ('<g transform="rotate(-14 545 485)"><path d="M470 500 Q462 440 545 432 Q630 430 640 478 Q642 500 610 498 Q545 488 490 510 Q470 515 470 500 Z" fill="#D2232E" stroke="#1b1b1f" stroke-width="8"/>'
+              '<text x="590" y="478" font-family="Anton" font-size="34" fill="#F7C52B">R.</text></g>')
+    return s
+
+
+def club_lampe(beret=True):
+    return club() + lampadaire(beret)
+
+
 def club():
     """Parc enneigé devant le club des aînés (enseigne)."""
     return parc2() + neige() + ('<g><rect x="250" y="250" width="580" height="110" rx="20" fill="#7A3E1E" stroke="#1b1b1f" stroke-width="8"/>'
@@ -125,49 +140,52 @@ def carte(emoji, l1, l2, top=420, rot=-2, fond="#FFF8E1", c2="#C8202A"):
 
 
 
-TICKETS = carte("🎟️", "5 TICKETS DE TOMBOLA", "−5 EUROS")
-LOT = carte("🏆", "GROS LOT :", "UN DÎNER AVEC ROBERT", rot=2)
-SEPT = tampon("N°7 = GINETTE 😱", "#E8343A", 420, 3, 80)
-TRUQUE = carte("🎩", "DANS LE CHAPEAU :", "QUE DES N°7 !", rot=-2)
-COEUR = tampon("❤️ CŒUR DE MAMIE : 82 → 85/100", "#E8343A", 420, 2, 58)
+
+RECOMP = tampon("🎁 RÉCOMPENSE : 7 EUROS", "#2E9E4F", 620, -3, 70)
+RATE = tampon("KYLIAN : RATÉ 😂", "#E8343A", 620, 3, 76)
+BANANE = tampon("BANANE ANTI-TEMPÊTE 💪", "#F2A10F", 620, -2, 70)
+GAGNE = carte("💶", "ROBERT PAIE :", "+7 EUROS", top=380, rot=2, c2="#1E8A3E")
+COEUR = tampon("❤️ CŒUR DE MAMIE : 90 → 93/100", "#E8343A", 620, -2, 58)
 BILAN = ('<div style="position:absolute;left:70px;right:70px;top:330px;background:#16161c;border:7px solid #F7C52B;border-radius:30px;padding:22px 30px;color:#fff;text-align:center">'
-         '<div style="font-family:Anton;font-size:62px;color:#FF7A7A">💰 13 € − 5 € = 8 €</div>'
-         '<div style="font-family:Nunito;font-weight:900;font-size:40px;margin:8px 0">Le vote du JOUR 8 est ouvert :</div>'
-         '<div style="font-family:Nunito;font-weight:900;font-size:40px">A 🕵️ Espionner Kylian le DJ · 0 €<br>B 💇 Relooking de Mamie chez Momo · 10 €<br>C 💿 Disque de rock 1964 · 8 €</div>'
+         '<div style="font-family:Anton;font-size:62px;color:#7CF29A">💰 8 € + 7 € = 15 €</div>'
+         '<div style="font-family:Nunito;font-weight:900;font-size:40px;margin:8px 0">Le vote du JOUR 9 est ouvert :</div>'
+         '<div style="font-family:Nunito;font-weight:900;font-size:40px">A 💿 Disque de rock 1964 · 8 €<br>B 💇 Relooking de Mamie chez Momo · 10 €<br>C ✂️ Petit boulot chez Momo · gain</div>'
          '<div style="font-family:Nunito;font-weight:900;font-size:40px;color:#F7C52B;margin-top:10px">Commente A, B ou C 👇</div></div>')
 
 MS = dict(type="max", cheveux="star", monosourcil=False, boutons=2, odeur=False, tenue="sweat_bleu", brille=True)
-GI = dict(type="ginette")
 RO = dict(type="robert")
+KY = dict(type="kylian")
 plans = [
-    dict(bg=lambda: rayons2("#7A1E3A", "#2A0A14"), cam=(1.0, 1.12, 540, 1000), bandeau="HORS-SÉRIE", intro=0.2,
-         titre=('MAX ACHÈTE<br>5 TICKETS ET<br>GINETTE <span class="r">TRICHE</span>', 0.0, 3.0),
-         persos={"max": dict(MS, x=540, y=1000, s=1.1, expr="fier")},
-         lignes=[("narr", "Ce soir, Ginette organise une tombola au club des aînés, et Max casse sa tirelire.", {"nosub": True}),
-                 ("max", "Cinq tickets à un euro, si je gagne, j'offre le gros lot à Mamie pour le bal !", {"ov": [TICKETS], "float": "−5 €", "hud": (8, 82), "geste": {"max": "explique"}, "expr": {"max": "joie"}})]),
-    dict(bg=club, cam=(1.0, 1.1, 540, 1050),
-         persos={"max": dict(MS, x=230, y=1080, s=0.8, expr="joie", regard=14),
-                 "ginette": dict(GI, x=1500, y=1080, s=0.8, expr="frime", regard=-14)},
-         lignes=[("ginette", "Et le gros lot de ma tombola, c'est un dîner aux chandelles avec Robert, rien que ça !", {"move": {"ginette": (850, 1080, 0.8)}, "ov": [LOT], "expr": {"max": "choc"}}),
-                 ("max", "Quoi, mais Robert a promis sa première danse à Mamie !", {"geste": {"max": "explique"}, "expr": {"max": "choc"}}),
-                 ]),
-    dict(bg=club, cam=(1.04, 1.14, 540, 1050),
-         persos={"max": dict(MS, x=230, y=1080, s=0.8, expr="choc", regard=14),
-                 "ginette": dict(GI, x=850, y=1080, s=0.8, expr="frime", regard=-14)},
-         lignes=[("ginette", "Tirage au sort, numéro sept, oh, quelle surprise, c'est mon ticket à moi !", {"ov": [SEPT], "expr": {"ginette": "joie", "max": "choc"}})]),
-    dict(bg=club, cam=(1.0, 1.12, 540, 1050),
-         persos={"max": dict(MS, x=200, y=1080, s=0.8, expr="triste", regard=14),
-                 "robert": dict(RO, x=1500, y=1080, s=0.8, expr="normal", regard=-14)},
-         lignes=[("robert", "Une minute, Ginette, pourquoi tous les papiers de ton chapeau portent le numéro sept ?", {"move": {"robert": (850, 1080, 0.8)}, "ov": [TRUQUE], "expr": {"max": "choc"}}),
-                 ("max", "La tombola était truquée, mes cinq euros sont partis dans le chapeau de Ginette !", {"geste": {"max": "explique"}, "expr": {"max": "triste"}})]),
-    dict(bg=club, cam=(1.04, 1.14, 540, 1050),
-         persos={"max": dict(MS, x=200, y=1080, s=0.8, expr="triste", regard=14),
-                 "robert": dict(RO, x=850, y=1080, s=0.8, expr="joie", regard=-14)},
-         lignes=[("robert", "Et puis je ne suis pas un lot de tombola, moi, je ne dîne qu'avec Josette !", {"ov": [COEUR], "hud": (8, 85), "expr": {"max": "joie", "robert": "joie"}})]),
-    dict(bg=lambda: rayons2("#5E1F3A", "#240A14"), cam=(1.0, 1.04, 540, 900), sub_y=1020,
-         persos={"max": dict(MS, x=540, y=1150, s=0.48, expr="triste")},
-         lignes=[("narr", "Bilan, cinq euros perdus, la tirelire tombe à huit euros, mais le cœur de Mamie grimpe à quatre-vingt-cinq.", {"ov": [BILAN]}),
-                 ("narr", "Le vote du jour huit est ouvert, A espionner Kylian le DJ, B relooking chez Momo, C disque de rock, commente une lettre, et abonne-toi, un abonné égale un euro pour Max.", {"ov": [BILAN], "pause": 0.5})]),
+    dict(bg=lambda: rayons2("#1E5A7A", "#0A1E2A"), cam=(1.0, 1.12, 540, 1000), bandeau="HORS-SÉRIE", intro=0.2,
+         titre=('LE BÉRET DE<br>ROBERT <span class="r">S\'ENVOLE</span><br>DANS LA TEMPÊTE', 0.0, 3.0),
+         persos={"max": dict(MS, x=540, y=1000, s=1.1, expr="choc")},
+         lignes=[("narr", "Ce soir, une tempête de neige souffle devant le club des aînés, et le béret de Robert s'envole.", {"nosub": True}),
+                 ("max", "Il est coincé tout en haut du lampadaire, je m'en occupe !", {"geste": {"max": "explique"}, "expr": {"max": "fier"}})]),
+    dict(bg=club_lampe, cam=(1.0, 1.08, 540, 980),
+         persos={"max": dict(MS, x=200, y=1120, s=0.75, expr="choc", regard=14),
+                 "robert": dict(RO, x=1500, y=1120, s=0.75, expr="triste", regard=-14)},
+         lignes=[("robert", "Mon béret de mille neuf cent soixante-quatre, je donne sept euros à celui qui me le rapporte !", {"move": {"robert": (880, 1120, 0.75)}, "ov": [RECOMP], "expr": {"max": "joie"}})]),
+    dict(bg=club_lampe, cam=(1.0, 1.1, 540, 980),
+         persos={"max": dict(MS, x=200, y=1120, s=0.75, expr="joie", regard=14),
+                 "kylian": dict(KY, x=1500, y=1120, s=0.75, expr="frime", regard=-14)},
+         lignes=[("kylian", "Laisse faire le champion, je grimpe en deux secondes, regarde mes muscles !", {"move": {"kylian": (880, 1120, 0.75)}, "geste": {"kylian": "hourra"}}),
+                 ("kylian", "Oh non, je glisse, il est complètement gelé ce lampadaire !", {"ov": [RATE], "expr": {"kylian": "peur", "max": "joie"}, "geste": {"kylian": "toupie"}})]),
+    dict(bg=club_lampe, cam=(1.04, 1.16, 540, 900),
+         persos={"max": dict(MS, x=540, y=1150, s=0.8, expr="fier")},
+         lignes=[("max", "Pas besoin de grimper, je saute, et ma banane laquée attrape le béret !", {"ov": [BANANE], "geste": {"max": "hourra"}, "expr": {"max": "joie"}})]),
+    dict(bg=lambda: club_lampe(False), cam=(1.0, 1.1, 540, 1000),
+         persos={"max": dict(MS, x=200, y=1120, s=0.75, expr="joie", regard=14),
+                 "robert": dict(RO, x=880, y=1120, s=0.75, expr="joie", regard=-14)},
+         lignes=[("robert", "Bravo petit, voilà tes sept euros, et dis à Josette que je l'attends au bal !", {"ov": [GAGNE], "float": "+7 €", "hud": (15, 90), "expr": {"max": "joie"}}),
+                 ("max", "Promis Robert, et avec ça, Mamie peut enfin se faire relooker chez Momo !", {"geste": {"max": "pouce"}})]),
+    dict(bg=lambda: club_lampe(False), cam=(1.04, 1.14, 540, 1000),
+         persos={"max": dict(MS, x=200, y=1120, s=0.75, expr="joie", regard=14),
+                 "kylian": dict(KY, x=880, y=1120, s=0.75, expr="choc", regard=-14)},
+         lignes=[("narr", "Et Kylian, lui, reste collé au lampadaire jusqu'à l'arrivée des pompiers.", {"ov": [COEUR], "hud": (15, 93), "expr": {"kylian": "peur"}})]),
+    dict(bg=lambda: rayons2("#1F5E3A", "#0A2414"), cam=(1.0, 1.04, 540, 900), sub_y=1020,
+         persos={"max": dict(MS, x=540, y=1150, s=0.48, expr="joie")},
+         lignes=[("narr", "Bilan, sept euros gagnés, la tirelire remonte à quinze euros, et le cœur de Mamie grimpe à quatre-vingt-treize.", {"ov": [BILAN]}),
+                 ("narr", "Le vote du jour neuf est ouvert, A disque de rock, B relooking chez Momo, C petit boulot chez Momo, commente une lettre, et abonne-toi, un abonné égale un euro pour Max.", {"ov": [BILAN], "pause": 0.5})]),
 ]
 
-anim.construire(plans, os.path.join(ICI, "hs36.mp4"), hud0=(7, 13, 82), pill="HORS-SÉRIE · LA TOMBOLA TRUQUÉE", travail=TRAVAIL)
+anim.construire(plans, os.path.join(ICI, "hs37.mp4"), hud0=(8, 8, 90), pill="HORS-SÉRIE · LE BÉRET ENVOLÉ", travail=TRAVAIL)

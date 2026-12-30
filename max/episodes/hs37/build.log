@@ -1,0 +1,38 @@
+voix clonées : 7 répliques à générer (~30 s chacune)
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+/bin/sh: 1: sox: not found
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+1/7 max_max (0.92) 33s : Il est coincé tout en haut du lampadaire, je m'en 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+2/7 max_max (0.92) 65s : Pas besoin de grimper, je saute, et ma banane laqu
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+3/7 max_max (0.85) 95s : Promis Robert, et avec ça, Mamie peut enfin se fai
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+4/7 charon (1.00) 128s : Ce soir, une tempête de neige souffle devant le cl
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+5/7 charon (0.80) 145s : Et Kylian, lui, reste collé au lampadaire jusqu'à 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  charon relue à 0.62, nouvel essai
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  charon relue à 0.70, nouvel essai
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  charon relue à 0.65, nouvel essai
+6/7 charon (0.70) 223s : Bilan, sept euros gagnés, la tirelire remonte à qu
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+7/7 charon (0.91) 268s : Le vote du jour neuf est ouvert, A disque de rock,
+ok 7 répliques en 269 s
+durée totale 60.2s, 11 répliques
+images 1806
+ok /tmp/repo/max/episodes/hs37/hs37.mp4 60.2s (voix clone)
