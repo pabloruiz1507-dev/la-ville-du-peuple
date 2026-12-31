@@ -1,0 +1,18 @@
+Type : JOUR — numéro 42 (jeudi 31/12/2026, vidéo de 12h00). Tâche automatique de 10h23. PUBLIÉ (programmé).
+Habitants : 352 (compteur gardé). Commentaires : aucun nouveau fichier → improvisation (votes J41/H40 tranchés par l'histoire).
+Ce qui s'est passé : LE MARIAGE. Caisse 5 440 + 3 520 = 8 960. Construit : CALÈCHE 1 000, PHOTOGRAPHE 500, FEU D'ARTIFICE (réveillon) 2 000 → RESTE 5 460 €.
+Midi pile : enveloppe 1 = nom TRICOTÉ en laine rouge « Alphonse » → FAUSSE. Alphonse avoue : horloge, cravate, fausse enveloppe (« une minute de plus ») ;
+c'est lui qui a crié « Arrêtez tout ! » en 76 et qui est parti avec la bague. Enveloppe 2 au stylo bleu : « AIMÉ ». Teinture qui coule → cheveux gris :
+AIMÉ = le maître de CP du maire (1976), devenu banquier, écrit à Mireille depuis 50 ans ; ALPHONSE (jumeau) = son facteur. NOCES D'OR : ils disent oui,
+Alphonse témoin, Arsène pleure dans ses bonbons. Bouquet attrapé par police + gendarmes → déchiré en deux. Carte au STYLO VERT : « Ce soir, à minuit, j'arrive dans votre ville. Signé : Z. »
+Vote : qui est Z ? A un touriste perdu / B un voleur de feu d'artifice / C un ancien maire.
+Fils ouverts : Histoire 41 ce soir = RÉVEILLON + feu d'artifice + arrivée de Z à minuit (nouvel arc, l'arc « A » est bouclé) ; caisse 5 460 €.
+Voix : clonée qwen charon, 25 lignes, 309 mots, 118,5 s (896 s de calcul). Vidéo jour42_dyn 110,8 s (vitesse 1,08). SHAKE="Alphonse" BANDEAU="cheveux gris".
+Dynamiser --hook "DEUX ENVELOPPES\nUN SEUL MARIÉ" --cta "COMMENTE A, B OU C" --cta2 "TAGUE TON TEMOIN" --teaser "ATTENDS LA 2E ENVELOPPE...". Images vérifiées, 5 premières s relues (whisper OK), fin silencieuse.
+Décors : outils/draw_jour42.py (réutilisables : caleche, appareil_photo, feu_artifice, nom_tricote, carte_verte, stylo_vert, cheveux_gris_tete, alliances). Base images ep20/scenes.
+Fichiers dans git : branche claude/project-thread-v6kq9r (vzzo09 + episodes/jour42.mp4, episodes_txt/ep42/, outils/draw_jour42.py).
+Hébergement : https://raw.githubusercontent.com/pabloruiz1507-dev/la-ville-du-peuple/d1a4ca477218b86693d3738f70e3aa45667bac29/episodes/jour42.mp4 (200 OK)
+Publication : TikTok programmé le 31/12/2026 à 12h00 (Metricool post 495832999).
+Planner : https://app.metricool.com/planner/calendar?blogId=8039635&openWithPostUuid=2298096055228714642
+ATTENTION : TOUS les posts TikTok depuis le Jour 25 (14/12) sont en ERREUR « You have reached your Metricool account limit » (36 posts non publiés) → celui-ci risque d'échouer pareil.
+Instagram : à publier par l'utilisateur avec la vidéo raw ci-dessus + legende.txt.
