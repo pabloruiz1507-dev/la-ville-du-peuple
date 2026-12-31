@@ -36,7 +36,7 @@ C={
  "feu:- stade:wave comm_pep:- comm_boy:- messi:- melange:- champion:- vote:- tague:-",
  dict(SHAKE="pressing à fond",BANDEAU="En face, le champion",HOOK="MÊME LE FEU D'ARTIFICE...",CTA="ON SOUHAITE : A, B OU C ?",CTA2="TAGUE UN POTE QUI N'A JAMAIS DE BOL",TEASER="ATTENDS LE VŒU...")),
 "real":("real.madrimanche",77,{"prochain":["DEMAIN SOIR · 1ER JANVIER","olympique.de.la.sieste"],
- "comms":{"comm_faye":["faye_7_sn","À","",""],
+ "comms":{"comm_faye":["faye_7_sn","A","",""],
           "comm_diag":["diag.ana9","ON VA GAGNER","",""]},
  "cartes":{"plan":K("RÉVEILLON",["LE PRÉSIDENT","A UN PLAN DORÉ"],"31 DÉCEMBRE","nuit"),
   "decret":K("NOUVEAU DÉCRET",["LE 1ER JANVIER","C'EST DIMANCHE"],"SIGNÉ DON DIMANCHE","violet"),
