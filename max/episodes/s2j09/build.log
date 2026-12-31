@@ -1,0 +1,51 @@
+voix clonées : 11 répliques à générer (~30 s chacune)
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+/bin/sh: 1: sox: not found
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+1/11 max_momo (1.00) 38s : Bienvenue Josette, assieds-toi, Momo va te rendre 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  max_mamie relue à 0.71, nouvel essai
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  max_mamie relue à 0.71, nouvel essai
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  max_mamie relue à 0.71, nouvel essai
+2/11 max_mamie (0.71) 168s : Je veux la choucroute de mille neuf cent soixante-
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+3/11 max_max (0.94) 208s : Et pour qu'elle tienne toute la nuit, on met la la
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+4/11 max_momo (0.93) 242s : Mon chef-d'œuvre, même une tempête ne la décoiffe 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+5/11 max_mamie (1.00) 277s : Oh là là, je me reconnais, j'ai vingt ans dans ce 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+6/11 max_mamie (1.00) 308s : Alors Robert, tu me la gardes, ta première danse ?
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+7/11 charon (0.87) 350s : Saison deux, jour neuf, personne n'a commenté, alo
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  charon relue à 0.74, nouvel essai
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  charon relue à 0.74, nouvel essai
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+  charon relue à 0.74, nouvel essai
+8/11 charon (0.74) 427s : Une heure, quatre bombes de laque, et soixante-deu
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+9/11 charon (1.00) 450s : Et là, devinez qui passe devant la vitrine, Robert
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+10/11 charon (0.85) 502s : Un concours de rock, il faut s'entraîner, à vous d
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+11/11 charon (0.82) 529s : Commente A, B ou C, et abonne-toi, un abonné égale
+ok 11 répliques en 529 s
+durée totale 71.4s, 13 répliques
+images 2141
+ok /tmp/maxw/episodes/s2j09/s2jour09.mp4 71.4s (voix clone)
