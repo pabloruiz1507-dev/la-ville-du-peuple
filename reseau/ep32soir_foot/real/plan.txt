@@ -1,0 +1,8 @@
+minuit:-
+stade:wave
+comm_noah:-
+pouet:-
+decret:-
+prochain:-
+vote:-
+tague:-
